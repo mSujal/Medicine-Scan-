@@ -1,0 +1,43 @@
+strips with a back photo and a stored front: 17
+read correctly at 100%: ['r002', 'r007', 'r008', 'r009', 'r010', 'r011', 'r012', 'r013', 'r014', 'r015', 'r016']
+  r002: 37 word boxes 
+  r007: 2 word boxes (too few, dropped)
+  r008: 16 word boxes 
+  r009: 46 word boxes 
+  r010: 67 word boxes 
+  r011: 33 word boxes 
+  r012: 49 word boxes 
+  r013: 6 word boxes (too few, dropped)
+  r014: 40 word boxes 
+  r015: 33 word boxes 
+  r016: 61 word boxes 
+packs used: 9
+text runs: 81 (running, several minutes)
+
+== exp 1 (synthetic; front rows = upper bound / stress test) ==
+                      condition  legibility    n  top1_argmax  confident_correct  confident_wrong  possible_correct  possible_wrong  abstain
+front_edited_copy (UPPER BOUND)         100  9.0        1.000              0.556            0.000             0.444           0.000    0.000
+front_edited_copy (UPPER BOUND)          75 27.0        1.000              0.481            0.000             0.444           0.000    0.074
+front_edited_copy (UPPER BOUND)          50 27.0        0.963              0.519            0.000             0.333           0.000    0.148
+front_edited_copy (UPPER BOUND)          25 27.0        0.926              0.296            0.037             0.519           0.000    0.148
+                      text_only         100  9.0        1.000              0.556            0.000             0.444           0.000    0.000
+                      text_only          75 27.0        0.963              0.481            0.000             0.370           0.037    0.111
+                      text_only          50 27.0        0.852              0.519            0.000             0.222           0.037    0.222
+                      text_only          25 27.0        0.741              0.296            0.037             0.222           0.000    0.444
+      wrong_front (stress test)         100  9.0        1.000              0.556            0.000             0.333           0.000    0.111
+      wrong_front (stress test)          75 27.0        0.815              0.481            0.000             0.111           0.074    0.333
+      wrong_front (stress test)          50 27.0        0.741              0.519            0.000             0.074           0.111    0.296
+      wrong_front (stress test)          25 27.0        0.556              0.296            0.037             0.037           0.185    0.444
+
+text-only top-1 per pack (mean over seeds):
+legibility   25    50    75   100
+strip_id                         
+r002        0.00  0.67  1.00  1.0
+r008        0.33  0.33  0.67  1.0
+r009        1.00  1.00  1.00  1.0
+r010        0.67  0.67  1.00  1.0
+r011        1.00  1.00  1.00  1.0
+r012        1.00  1.00  1.00  1.0
+r014        1.00  1.00  1.00  1.0
+r015        1.00  1.00  1.00  1.0
+r016        0.67  1.00  1.00  1.0

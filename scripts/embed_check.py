@@ -4,7 +4,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image
 
-from src.embedder import embed_batch
+from src.vision.embedder import embed_batch
 
 EXTS = {".jpg", ".jpeg", ".png", ".webp"}
 

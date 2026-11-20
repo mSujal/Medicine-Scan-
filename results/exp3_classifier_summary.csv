@@ -1,0 +1,9 @@
+model,macro_f1,accuracy,n_packs
+random_forest,0.533,0.6,15
+tree,0.505,0.6,15
+knn_k3,0.478,0.667,15
+svm_linear,0.464,0.6,15
+logreg,0.443,0.6,15
+vote_lr_nb_svm,0.443,0.6,15
+naive_bayes,0.429,0.6,15
+majority_baseline,0.0,0.0,15

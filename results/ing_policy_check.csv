@@ -1,0 +1,11 @@
+policy,form,ing_found,ing_total,ing_extra,extra_ocr_calls
+clahe only (no extra pass),strip,13,29,0,0
+clahe only (no extra pass),bottle,5,20,0,0
++ gray p11 at best rotation,strip,20,29,0,1
++ gray p11 at best rotation,bottle,6,20,0,1
++ gray p11 all 4 rotations,strip,20,29,0,4
++ gray p11 all 4 rotations,bottle,7,20,0,4
+gray p11 all 4 (alone),strip,20,29,0,4
+gray p11 all 4 (alone),bottle,5,20,0,4
+"+ gray p11 and p6, all 4",strip,21,29,0,8
+"+ gray p11 and p6, all 4",bottle,9,20,0,8

@@ -5,7 +5,7 @@ from PIL import Image
 
 from src.config import load_config, resolve_path
 from src.matcher import extract_strengths, load_name_index, text_scores
-from src.ocr import read_text 
+from src.preprocess.B1_OCR import read_text 
 
 def main(folder: str):
     cfg = load_config()

@@ -1,0 +1,25 @@
+strip_id,brand,form,n_images,sides,status,category_raw,n_ingredients,ingredients_missing_from_reference_db,readable,notes
+r001,allegra,strip,2,back+front,paired,allergy,1,,yes,
+r002,almox,strip,2,back+front,paired,antibiotic,1,amoxicillin,yes,out_of_scope
+r003,armetro,strip,2,back+front,paired,antibiotic,1,metronidazole,yes,out_of_scope
+b001,arsil-dx,bottle,2,bottle+bottle,bottle_views,cough,3,dextromethorphan hbr|chlorpheniramine maleate|phenylephrine hcl,yes,devanagari_and_english
+b002,aryadine,bottle,2,bottle+bottle,bottle_views,cold?,2,povidone-iodine|absolute alcohol,yes,not_explicit_scope
+r004,cetamol,strip,1,back,back_only,fever| pain,1,,yes,
+r005,chymoral forte,strip,2,back+front,paired,inflammation,1,trypsin-chymotypsin,yes,not_explicit_scope
+r006,d-pain,strip,1,back,back_only,fever|pain,2,,yes,devanagari_and_english
+r007,eldoper,strip,2,back+front,paired,diarrhea,1,loperamide hydrochloride,yes,not_explicit_scope
+r008,etoret,strip,2,back+front,paired,inflammation,1,etoricoxib,yes,devanagari_and_english
+r009,flexon,strip,2,back+front,paired,fever/pain,2,ibiprofen,yes,cluttered_text
+r010,levokast,strip,2,back+front,paired,allergy,2,montelukast sodium,yes,devanagari_and_english
+r011,lowflam,strip,2,back+front,paired,pain|inflamation,1,aceclofenac,partial,devanagari_and_english| not_explicit_scope
+r012,neuro b forte,strip,2,back+front,paired,vitamin deficiency,1,methylcobalamin,yes,out_of_scope
+r013,nims,strip,2,back+front,paired,pain|inflammation,1,nimesulide,partial,devanagari_and_english
+r014,odipan,strip,2,back+front,paired,gastric,1,pantaprazole sodium sesquihydrate,yes,devanagari_and_english
+r015,pantop,strip,2,back+front,paired,gastric,1,pantaprazole sodium,partial,devanagari_and_english| low_quality
+r016,pazocid-d sr,strip,2,back+front,paired,gastric,2,pantaprazole sodium sesquihydrate,yes,
+r017,primol,strip,2,back+front,paired,fever|pain,1,,yes,
+r018,set,strip,2,back+front,paired,allergy,3,chlorpheniramine maleate|phenylephrine hcl,yes,glossy
+r019,sinex,strip,1,back,back_only,cold,3,chlorpheniramine maleate|phenylephrine hcl,yes,glossy
+b003,tusq-dm,bottle,2,bottle+bottle,bottle_views,cough,3,dextromethorphan hbr|chlorpheniramine maleate|phenylephrine hcl,yes,devanagari_and_english
+b004,tusq-x,bottle,2,bottle+bottle,bottle_views,TODO,2,terbutaline sulphate|bromhexine hcl,parial,blurry
+r020,zoxafen,strip,2,back+front,paired,pain|inflamation,2,chlorzoxazone|praracetamol,partial,blurry|glossy

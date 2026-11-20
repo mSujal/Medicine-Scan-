@@ -1,7 +1,7 @@
 import numpy as np
 from PIL import Image
 
-from src.embedder import embed, embed_batch
+from src.vision.embedder import embed, embed_batch
 
 
 def _img(color):

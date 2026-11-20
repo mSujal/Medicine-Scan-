@@ -1,0 +1,38 @@
+front references: 21 packs
+
+== front open-set check (own reference removed): max prob given to a WRONG pack ==
+T=0.02: mean 0.88  false-accept >=0.5: 21  >=0.8: 16  >=0.9: 11  of 21
+T=0.05: mean 0.67  false-accept >=0.5: 15  >=0.8: 6  >=0.9: 4  of 21
+T=0.1: mean 0.41  false-accept >=0.5: 7  >=0.8: 0  >=0.9: 0  of 21
+
+== exp 2 (front/fused rows: perturbed reference images = UPPER BOUND; text rows: real back photos) ==
+        n  top1_argmax  confident  confident_wrong  possible  possible_wrong  abstain
+mode                                                                                 
+front  84           82          0                0        68               0       16
+fused  84           78         30                0        46               2        8
+text   21           13          7                0         7               1        7
+
+per-pack text-only vs fused (variant none / all four front variants summed):
+mode      front  fused  text
+strip_id                    
+b001          4      4     1
+b002          4      4     1
+b003          3      3     0
+b004          4      2     0
+r001          4      4     0
+r002          4      4     1
+r003          4      4     0
+r005          4      4     0
+r007          4      4     1
+r008          4      4     1
+r009          4      4     1
+r010          4      4     1
+r011          4      4     1
+r012          4      4     1
+r013          4      4     1
+r014          4      4     1
+r015          4      4     1
+r016          4      4     1
+r017          4      3     0
+r018          4      3     0
+r020          3      3     0

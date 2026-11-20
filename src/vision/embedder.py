@@ -1,5 +1,5 @@
-""" Visual branch
-    image -> 1280 dim L2 normalized embedding (pretrained MobileNetV2)
+"""Visual branch
+image -> 1280 dim L2 normalized embedding (pretrained MobileNetV2)
 """
 
 import numpy as np
@@ -7,12 +7,17 @@ from PIL import Image
 
 _model = None
 
+
 def _get_model():
     global _model
     if _model is None:
-        import tensorflow as tf     # lazy import
+        import tensorflow as tf  # lazy import
+
         _model = tf.keras.applications.MobileNetV2(
-            include_top=False, weights="imagenet", pooling="avg", input_shape=(224, 224, 3)
+            include_top=False,
+            weights="imagenet",
+            pooling="avg",
+            input_shape=(224, 224, 3),
         )
 
     return _model

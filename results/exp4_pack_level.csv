@@ -1,0 +1,241 @@
+variant,res,strip_id,form,brand,rank,has_gold_ing,tp,fp,fn,top1,top3
+bicubic,500,b001,bottle,arsildx,1.0,True,3,0,0,True,True
+bicubic,500,b002,bottle,aryadine,1.0,True,1,0,1,True,True
+bicubic,500,b003,bottle,tusqdm,,True,0,0,3,False,False
+bicubic,500,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+bicubic,500,r001,strip,allegra,,True,0,0,1,False,False
+bicubic,500,r002,strip,almox,,True,0,0,1,False,False
+bicubic,500,r003,strip,armetro,1.0,True,1,0,0,True,True
+bicubic,500,r004,strip,cetamol,1.0,True,1,1,0,True,True
+bicubic,500,r005,strip,chymoral forte,,True,1,0,0,False,False
+bicubic,500,r006,strip,dpain,1.0,True,1,1,1,True,True
+bicubic,500,r007,strip,eldoper,,True,0,0,1,False,False
+bicubic,500,r008,strip,etoret,,True,0,0,1,False,False
+bicubic,500,r009,strip,flexon,1.0,True,1,3,1,True,True
+bicubic,500,r010,strip,levokast,1.0,True,2,0,0,True,True
+bicubic,500,r011,strip,lowflam,1.0,True,1,0,0,True,True
+bicubic,500,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+bicubic,500,r013,strip,nims,1.0,True,0,0,1,True,True
+bicubic,500,r014,strip,odipan,1.0,True,1,0,0,True,True
+bicubic,500,r015,strip,pantop,1.0,True,0,0,1,True,True
+bicubic,500,r016,strip,pazocidd sr,1.0,True,1,0,1,True,True
+bicubic,500,r017,strip,primol,1.0,True,0,0,1,True,True
+bicubic,500,r018,strip,set,,True,1,1,2,False,False
+bicubic,500,r019,strip,sinex,,True,0,0,3,False,False
+bicubic,500,r020,strip,zoxafen,,True,0,0,2,False,False
+bicubic,700,b001,bottle,arsildx,1.0,True,2,0,1,True,True
+bicubic,700,b002,bottle,aryadine,1.0,True,2,0,0,True,True
+bicubic,700,b003,bottle,tusqdm,,True,0,0,3,False,False
+bicubic,700,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+bicubic,700,r001,strip,allegra,,True,0,0,1,False,False
+bicubic,700,r002,strip,almox,,True,1,0,0,False,False
+bicubic,700,r003,strip,armetro,1.0,True,1,0,0,True,True
+bicubic,700,r004,strip,cetamol,1.0,True,1,1,0,True,True
+bicubic,700,r005,strip,chymoral forte,,True,0,0,1,False,False
+bicubic,700,r006,strip,dpain,1.0,True,1,1,1,True,True
+bicubic,700,r007,strip,eldoper,1.0,True,0,0,1,True,True
+bicubic,700,r008,strip,etoret,,True,1,0,0,False,False
+bicubic,700,r009,strip,flexon,1.0,True,1,3,1,True,True
+bicubic,700,r010,strip,levokast,1.0,True,2,0,0,True,True
+bicubic,700,r011,strip,lowflam,1.0,True,1,0,0,True,True
+bicubic,700,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+bicubic,700,r013,strip,nims,1.0,True,1,0,0,True,True
+bicubic,700,r014,strip,odipan,1.0,True,1,0,0,True,True
+bicubic,700,r015,strip,pantop,1.0,True,0,0,1,True,True
+bicubic,700,r016,strip,pazocidd sr,2.0,True,2,0,0,False,True
+bicubic,700,r017,strip,primol,,True,0,0,1,False,False
+bicubic,700,r018,strip,set,,True,1,1,2,False,False
+bicubic,700,r019,strip,sinex,1.0,True,0,0,3,True,True
+bicubic,700,r020,strip,zoxafen,,True,0,0,2,False,False
+bicubic+sharpen,500,b001,bottle,arsildx,1.0,True,3,0,0,True,True
+bicubic+sharpen,500,b002,bottle,aryadine,1.0,True,1,0,1,True,True
+bicubic+sharpen,500,b003,bottle,tusqdm,,True,0,0,3,False,False
+bicubic+sharpen,500,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+bicubic+sharpen,500,r001,strip,allegra,,True,0,0,1,False,False
+bicubic+sharpen,500,r002,strip,almox,,True,1,0,0,False,False
+bicubic+sharpen,500,r003,strip,armetro,1.0,True,1,0,0,True,True
+bicubic+sharpen,500,r004,strip,cetamol,1.0,True,1,1,0,True,True
+bicubic+sharpen,500,r005,strip,chymoral forte,,True,0,0,1,False,False
+bicubic+sharpen,500,r006,strip,dpain,1.0,True,1,1,1,True,True
+bicubic+sharpen,500,r007,strip,eldoper,,True,0,0,1,False,False
+bicubic+sharpen,500,r008,strip,etoret,,True,0,0,1,False,False
+bicubic+sharpen,500,r009,strip,flexon,1.0,True,1,3,1,True,True
+bicubic+sharpen,500,r010,strip,levokast,1.0,True,2,0,0,True,True
+bicubic+sharpen,500,r011,strip,lowflam,,True,1,0,0,False,False
+bicubic+sharpen,500,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+bicubic+sharpen,500,r013,strip,nims,1.0,True,1,0,0,True,True
+bicubic+sharpen,500,r014,strip,odipan,1.0,True,1,0,0,True,True
+bicubic+sharpen,500,r015,strip,pantop,1.0,True,0,0,1,True,True
+bicubic+sharpen,500,r016,strip,pazocidd sr,1.0,True,1,0,1,True,True
+bicubic+sharpen,500,r017,strip,primol,,True,0,0,1,False,False
+bicubic+sharpen,500,r018,strip,set,,True,1,1,2,False,False
+bicubic+sharpen,500,r019,strip,sinex,1.0,True,0,0,3,True,True
+bicubic+sharpen,500,r020,strip,zoxafen,,True,0,0,2,False,False
+bicubic+sharpen,700,b001,bottle,arsildx,1.0,True,2,0,1,True,True
+bicubic+sharpen,700,b002,bottle,aryadine,1.0,True,2,0,0,True,True
+bicubic+sharpen,700,b003,bottle,tusqdm,,True,0,0,3,False,False
+bicubic+sharpen,700,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+bicubic+sharpen,700,r001,strip,allegra,,True,0,0,1,False,False
+bicubic+sharpen,700,r002,strip,almox,,True,1,0,0,False,False
+bicubic+sharpen,700,r003,strip,armetro,1.0,True,1,0,0,True,True
+bicubic+sharpen,700,r004,strip,cetamol,1.0,True,1,1,0,True,True
+bicubic+sharpen,700,r005,strip,chymoral forte,,True,0,0,1,False,False
+bicubic+sharpen,700,r006,strip,dpain,1.0,True,1,1,1,True,True
+bicubic+sharpen,700,r007,strip,eldoper,1.0,True,0,0,1,True,True
+bicubic+sharpen,700,r008,strip,etoret,,True,1,0,0,False,False
+bicubic+sharpen,700,r009,strip,flexon,1.0,True,2,3,0,True,True
+bicubic+sharpen,700,r010,strip,levokast,,True,2,0,0,False,False
+bicubic+sharpen,700,r011,strip,lowflam,1.0,True,1,0,0,True,True
+bicubic+sharpen,700,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+bicubic+sharpen,700,r013,strip,nims,1.0,True,1,0,0,True,True
+bicubic+sharpen,700,r014,strip,odipan,1.0,True,1,0,0,True,True
+bicubic+sharpen,700,r015,strip,pantop,1.0,True,0,0,1,True,True
+bicubic+sharpen,700,r016,strip,pazocidd sr,1.0,True,2,0,0,True,True
+bicubic+sharpen,700,r017,strip,primol,,True,0,0,1,False,False
+bicubic+sharpen,700,r018,strip,set,,True,2,1,1,False,False
+bicubic+sharpen,700,r019,strip,sinex,,True,0,0,3,False,False
+bicubic+sharpen,700,r020,strip,zoxafen,,True,0,0,2,False,False
+lanczos+sharpen,500,b001,bottle,arsildx,1.0,True,3,0,0,True,True
+lanczos+sharpen,500,b002,bottle,aryadine,1.0,True,2,0,0,True,True
+lanczos+sharpen,500,b003,bottle,tusqdm,,True,0,0,3,False,False
+lanczos+sharpen,500,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+lanczos+sharpen,500,r001,strip,allegra,,True,0,0,1,False,False
+lanczos+sharpen,500,r002,strip,almox,,True,1,0,0,False,False
+lanczos+sharpen,500,r003,strip,armetro,1.0,True,1,0,0,True,True
+lanczos+sharpen,500,r004,strip,cetamol,1.0,True,1,1,0,True,True
+lanczos+sharpen,500,r005,strip,chymoral forte,,True,0,0,1,False,False
+lanczos+sharpen,500,r006,strip,dpain,1.0,True,1,1,1,True,True
+lanczos+sharpen,500,r007,strip,eldoper,1.0,True,0,0,1,True,True
+lanczos+sharpen,500,r008,strip,etoret,,True,0,0,1,False,False
+lanczos+sharpen,500,r009,strip,flexon,1.0,True,1,2,1,True,True
+lanczos+sharpen,500,r010,strip,levokast,1.0,True,2,0,0,True,True
+lanczos+sharpen,500,r011,strip,lowflam,,True,1,0,0,False,False
+lanczos+sharpen,500,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+lanczos+sharpen,500,r013,strip,nims,1.0,True,1,0,0,True,True
+lanczos+sharpen,500,r014,strip,odipan,1.0,True,1,0,0,True,True
+lanczos+sharpen,500,r015,strip,pantop,1.0,True,0,0,1,True,True
+lanczos+sharpen,500,r016,strip,pazocidd sr,1.0,True,1,1,1,True,True
+lanczos+sharpen,500,r017,strip,primol,1.0,True,0,0,1,True,True
+lanczos+sharpen,500,r018,strip,set,,True,1,0,2,False,False
+lanczos+sharpen,500,r019,strip,sinex,1.0,True,0,0,3,True,True
+lanczos+sharpen,500,r020,strip,zoxafen,,True,0,0,2,False,False
+lanczos+sharpen,700,b001,bottle,arsildx,1.0,True,2,0,1,True,True
+lanczos+sharpen,700,b002,bottle,aryadine,,True,2,0,0,False,False
+lanczos+sharpen,700,b003,bottle,tusqdm,,True,0,0,3,False,False
+lanczos+sharpen,700,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+lanczos+sharpen,700,r001,strip,allegra,,True,0,0,1,False,False
+lanczos+sharpen,700,r002,strip,almox,,True,1,0,0,False,False
+lanczos+sharpen,700,r003,strip,armetro,1.0,True,1,0,0,True,True
+lanczos+sharpen,700,r004,strip,cetamol,1.0,True,1,1,0,True,True
+lanczos+sharpen,700,r005,strip,chymoral forte,,True,1,0,0,False,False
+lanczos+sharpen,700,r006,strip,dpain,1.0,True,1,1,1,True,True
+lanczos+sharpen,700,r007,strip,eldoper,,True,0,0,1,False,False
+lanczos+sharpen,700,r008,strip,etoret,,True,0,0,1,False,False
+lanczos+sharpen,700,r009,strip,flexon,1.0,True,1,2,1,True,True
+lanczos+sharpen,700,r010,strip,levokast,1.0,True,2,0,0,True,True
+lanczos+sharpen,700,r011,strip,lowflam,1.0,True,1,0,0,True,True
+lanczos+sharpen,700,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+lanczos+sharpen,700,r013,strip,nims,1.0,True,1,0,0,True,True
+lanczos+sharpen,700,r014,strip,odipan,,True,1,0,0,False,False
+lanczos+sharpen,700,r015,strip,pantop,1.0,True,0,0,1,True,True
+lanczos+sharpen,700,r016,strip,pazocidd sr,1.0,True,2,0,0,True,True
+lanczos+sharpen,700,r017,strip,primol,,True,0,0,1,False,False
+lanczos+sharpen,700,r018,strip,set,,True,2,1,1,False,False
+lanczos+sharpen,700,r019,strip,sinex,,True,0,0,3,False,False
+lanczos+sharpen,700,r020,strip,zoxafen,,True,0,0,2,False,False
+raw,500,b001,bottle,arsildx,1.0,True,3,0,0,True,True
+raw,500,b002,bottle,aryadine,1.0,True,1,0,1,True,True
+raw,500,b003,bottle,tusqdm,,True,0,0,3,False,False
+raw,500,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+raw,500,r001,strip,allegra,,True,0,0,1,False,False
+raw,500,r002,strip,almox,,True,0,0,1,False,False
+raw,500,r003,strip,armetro,,True,0,0,1,False,False
+raw,500,r004,strip,cetamol,1.0,True,0,0,1,True,True
+raw,500,r005,strip,chymoral forte,,True,0,0,1,False,False
+raw,500,r006,strip,dpain,1.0,True,1,1,1,True,True
+raw,500,r007,strip,eldoper,,True,0,0,1,False,False
+raw,500,r008,strip,etoret,1.0,True,1,0,0,True,True
+raw,500,r009,strip,flexon,1.0,True,1,1,1,True,True
+raw,500,r010,strip,levokast,,True,2,0,0,False,False
+raw,500,r011,strip,lowflam,,True,1,0,0,False,False
+raw,500,r012,strip,neuro b forte,1.0,True,0,0,1,True,True
+raw,500,r013,strip,nims,1.0,True,0,0,1,True,True
+raw,500,r014,strip,odipan,,True,0,0,1,False,False
+raw,500,r015,strip,pantop,,True,0,0,1,False,False
+raw,500,r016,strip,pazocidd sr,1.0,True,0,0,2,True,True
+raw,500,r017,strip,primol,,True,0,0,1,False,False
+raw,500,r018,strip,set,,True,0,0,3,False,False
+raw,500,r019,strip,sinex,,True,0,0,3,False,False
+raw,500,r020,strip,zoxafen,,True,0,0,2,False,False
+raw,700,b001,bottle,arsildx,1.0,True,2,0,1,True,True
+raw,700,b002,bottle,aryadine,1.0,True,1,0,1,True,True
+raw,700,b003,bottle,tusqdm,,True,0,0,3,False,False
+raw,700,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+raw,700,r001,strip,allegra,,True,0,0,1,False,False
+raw,700,r002,strip,almox,,True,0,0,1,False,False
+raw,700,r003,strip,armetro,1.0,True,0,0,1,True,True
+raw,700,r004,strip,cetamol,1.0,True,1,1,0,True,True
+raw,700,r005,strip,chymoral forte,,True,0,0,1,False,False
+raw,700,r006,strip,dpain,1.0,True,1,1,1,True,True
+raw,700,r007,strip,eldoper,1.0,True,0,0,1,True,True
+raw,700,r008,strip,etoret,,True,1,0,0,False,False
+raw,700,r009,strip,flexon,1.0,True,1,3,1,True,True
+raw,700,r010,strip,levokast,1.0,True,2,0,0,True,True
+raw,700,r011,strip,lowflam,,True,1,0,0,False,False
+raw,700,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+raw,700,r013,strip,nims,1.0,True,1,0,0,True,True
+raw,700,r014,strip,odipan,,True,1,0,0,False,False
+raw,700,r015,strip,pantop,1.0,True,0,0,1,True,True
+raw,700,r016,strip,pazocidd sr,1.0,True,2,0,0,True,True
+raw,700,r017,strip,primol,,True,0,0,1,False,False
+raw,700,r018,strip,set,,True,1,0,2,False,False
+raw,700,r019,strip,sinex,,True,0,0,3,False,False
+raw,700,r020,strip,zoxafen,,True,0,0,2,False,False
+sharpen_only,500,b001,bottle,arsildx,1.0,True,2,0,1,True,True
+sharpen_only,500,b002,bottle,aryadine,1.0,True,0,0,2,True,True
+sharpen_only,500,b003,bottle,tusqdm,,True,0,0,3,False,False
+sharpen_only,500,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+sharpen_only,500,r001,strip,allegra,,True,0,0,1,False,False
+sharpen_only,500,r002,strip,almox,,True,0,0,1,False,False
+sharpen_only,500,r003,strip,armetro,1.0,True,1,0,0,True,True
+sharpen_only,500,r004,strip,cetamol,1.0,True,1,1,0,True,True
+sharpen_only,500,r005,strip,chymoral forte,1.0,True,0,0,1,True,True
+sharpen_only,500,r006,strip,dpain,1.0,True,1,1,1,True,True
+sharpen_only,500,r007,strip,eldoper,1.0,True,0,0,1,True,True
+sharpen_only,500,r008,strip,etoret,1.0,True,1,0,0,True,True
+sharpen_only,500,r009,strip,flexon,1.0,True,1,2,1,True,True
+sharpen_only,500,r010,strip,levokast,1.0,True,0,0,2,True,True
+sharpen_only,500,r011,strip,lowflam,,True,1,0,0,False,False
+sharpen_only,500,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+sharpen_only,500,r013,strip,nims,1.0,True,1,0,0,True,True
+sharpen_only,500,r014,strip,odipan,1.0,True,0,0,1,True,True
+sharpen_only,500,r015,strip,pantop,,True,0,0,1,False,False
+sharpen_only,500,r016,strip,pazocidd sr,1.0,True,0,0,2,True,True
+sharpen_only,500,r017,strip,primol,,True,0,0,1,False,False
+sharpen_only,500,r018,strip,set,,True,0,0,3,False,False
+sharpen_only,500,r019,strip,sinex,1.0,True,0,0,3,True,True
+sharpen_only,500,r020,strip,zoxafen,,True,0,0,2,False,False
+sharpen_only,700,b001,bottle,arsildx,1.0,True,1,0,2,True,True
+sharpen_only,700,b002,bottle,aryadine,1.0,True,2,0,0,True,True
+sharpen_only,700,b003,bottle,tusqdm,,True,0,0,3,False,False
+sharpen_only,700,b004,bottle,tusqx,1.0,True,0,0,2,True,True
+sharpen_only,700,r001,strip,allegra,1.0,True,1,0,0,True,True
+sharpen_only,700,r002,strip,almox,,True,0,0,1,False,False
+sharpen_only,700,r003,strip,armetro,1.0,True,1,0,0,True,True
+sharpen_only,700,r004,strip,cetamol,1.0,True,1,1,0,True,True
+sharpen_only,700,r005,strip,chymoral forte,,True,0,0,1,False,False
+sharpen_only,700,r006,strip,dpain,1.0,True,1,1,1,True,True
+sharpen_only,700,r007,strip,eldoper,,True,0,0,1,False,False
+sharpen_only,700,r008,strip,etoret,,True,1,0,0,False,False
+sharpen_only,700,r009,strip,flexon,1.0,True,1,2,1,True,True
+sharpen_only,700,r010,strip,levokast,1.0,True,2,0,0,True,True
+sharpen_only,700,r011,strip,lowflam,,True,1,0,0,False,False
+sharpen_only,700,r012,strip,neuro b forte,1.0,True,1,0,0,True,True
+sharpen_only,700,r013,strip,nims,1.0,True,0,0,1,True,True
+sharpen_only,700,r014,strip,odipan,,True,1,0,0,False,False
+sharpen_only,700,r015,strip,pantop,1.0,True,0,0,1,True,True
+sharpen_only,700,r016,strip,pazocidd sr,1.0,True,1,0,1,True,True
+sharpen_only,700,r017,strip,primol,,True,0,0,1,False,False
+sharpen_only,700,r018,strip,set,,True,0,0,3,False,False
+sharpen_only,700,r019,strip,sinex,,True,0,0,3,False,False
+sharpen_only,700,r020,strip,zoxafen,,True,0,0,2,False,False

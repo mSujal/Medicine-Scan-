@@ -24,3 +24,10 @@ __pycache__/
 
 # Raw photos
 data/raw/
+
+# generated artifacts
+data/front_ref.npz
+results/front_embeddings.npz
+
+# caches
+.cache/

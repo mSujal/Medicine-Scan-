@@ -1,0 +1,25 @@
+strip_id,brand,ingredients,category_old,purpose_on_pack,notes,auto_category,auto_reason,review_flags,status,decision,final
+r001,allegra,fexofenadine hydrochloride,allergy,none,,Allergy,direct synonym,,AUTO,,Allergy
+r002,almox,amoxicillin,antibiotic,none,out_of_scope,Antibiotic,direct synonym,notes says out_of_scope,AUTO+REVIEW,,Antibiotic
+r003,armetro,metronidazole,antibiotic,none,out_of_scope,Antibiotic,direct synonym,notes says out_of_scope,AUTO+REVIEW,,Antibiotic
+b001,arsil-dx,dextromethorphan hbr|chlorpheniramine maleate|phenylephrine hcl,cough,dry cough,devanagari_and_english,Cough / Cold,direct synonym,combination product,AUTO+REVIEW,,Cough / Cold
+b002,aryadine,povidone-iodine|absolute alcohol,cold?,gargle,not_explicit_scope,,no direct match for: ['cold?'],notes says not_explicit_scope; combination product,NEEDS_DECISION,,
+r004,cetamol,paracetamol,fever| pain,none,,Fever / Pain relief,direct synonym,,AUTO,,Fever / Pain relief
+r005,chymoral forte,trypsin-chymotypsin,inflammation,none,not_explicit_scope,,no direct match for: ['inflammation'],notes says not_explicit_scope,NEEDS_DECISION,,
+r006,d-pain,ibuprofen|paracetamol,fever|pain,none,devanagari_and_english,Fever / Pain relief,direct synonym,combination product,AUTO+REVIEW,,Fever / Pain relief
+r007,eldoper,loperamide hydrochloride,diarrhea,none,not_explicit_scope,,no direct match for: ['diarrhea'],notes says not_explicit_scope,NEEDS_DECISION,,
+r008,etoret,etoricoxib,inflammation,none,devanagari_and_english,,no direct match for: ['inflammation'],,NEEDS_DECISION,,
+r009,flexon,ibiprofen|paracetamol,fever/pain,inflammation|,cluttered_text,Fever / Pain relief,direct synonym,combination product,AUTO+REVIEW,,Fever / Pain relief
+r010,levokast,levocetirizine hcl|montelukast sodium,allergy,none,devanagari_and_english,Allergy,direct synonym,combination product,AUTO+REVIEW,,Allergy
+r011,lowflam,aceclofenac,pain|inflamation,none,devanagari_and_english| not_explicit_scope,,no direct match for: ['inflamation'],notes says not_explicit_scope,NEEDS_DECISION,,
+r012,neuro b forte,methylcobalamin,vitamin deficiency,none,out_of_scope,,no direct match for: ['vitamin deficiency'],notes says out_of_scope,NEEDS_DECISION,,
+r013,nims,nimesulide,pain|inflammation,none,devanagari_and_english,,no direct match for: ['inflammation'],,NEEDS_DECISION,,
+r014,odipan,pantaprazole sodium sesquihydrate,gastric,none,devanagari_and_english,Gastric / Antacid,direct synonym,,AUTO,,Gastric / Antacid
+r015,pantop,pantaprazole sodium,gastric,none,devanagari_and_english| low_quality,Gastric / Antacid,direct synonym,,AUTO,,Gastric / Antacid
+r016,pazocid-d sr,pantaprazole sodium sesquihydrate|domperidone,gastric,none,,Gastric / Antacid,direct synonym,combination product,AUTO+REVIEW,,Gastric / Antacid
+r017,primol,paracetamol,fever|pain,none,,Fever / Pain relief,direct synonym,,AUTO,,Fever / Pain relief
+r018,set,paracetamol|chlorpheniramine maleate|phenylephrine hcl,allergy,anti-pyretic|anti-allergic|decongestant,glossy,Allergy,direct synonym,pack lists several purposes: anti-pyretic|anti-allergic|decongestant; combination product,AUTO+REVIEW,,Allergy
+r019,sinex,paracetamol|chlorpheniramine maleate|phenylephrine hcl,cold,anti-cold,glossy,Cough / Cold,direct synonym,combination product,AUTO+REVIEW,,Cough / Cold
+b003,tusq-dm,dextromethorphan hbr|chlorpheniramine maleate|phenylephrine hcl,cough,dry cough,devanagari_and_english,Cough / Cold,direct synonym,combination product,AUTO+REVIEW,,Cough / Cold
+b004,tusq-x,terbutaline sulphate|bromhexine hcl,TODO,none,blurry,,no direct match for: ['todo'],combination product,NEEDS_DECISION,,
+r020,zoxafen,chlorzoxazone|praracetamol,pain|inflamation,none,blurry|glossy,,no direct match for: ['inflamation'],combination product,NEEDS_DECISION,,

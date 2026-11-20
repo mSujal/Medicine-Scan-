@@ -1,0 +1,13 @@
+psm,form,mode,n_packs,top1,top3,found_any
+11,bottle,rot0,1,1,1,1
+11,bottle,auto_rotation,1,1,1,1
+11,bottle,oracle_rotation(upper bound),1,1,1,1
+11,strip,rot0,3,1,1,1
+11,strip,auto_rotation,3,1,1,1
+11,strip,oracle_rotation(upper bound),3,1,1,1
+6,bottle,rot0,1,0,0,0
+6,bottle,auto_rotation,1,0,0,0
+6,bottle,oracle_rotation(upper bound),1,0,0,0
+6,strip,rot0,3,0,0,0
+6,strip,auto_rotation,3,0,0,0
+6,strip,oracle_rotation(upper bound),3,1,1,1

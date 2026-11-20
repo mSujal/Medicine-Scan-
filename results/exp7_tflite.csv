@@ -1,0 +1,6 @@
+variant,threads,size_kb,latency_ms_median,latency_ms_p95,rss_delta_mb,cos_vs_keras_min,cos_vs_keras_mean
+keras float32 (reference),tf default,,92.5,103.2,,1.0,1.0
+tflite float32,1,8668.0,6.1,6.7,3.0,1.0,1.0
+tflite float32,4,8668.0,2.0,2.5,0.0,1.0,1.0
+tflite dynamic-range int8 weights,1,2459.0,8.9,9.2,-11.7,0.9854,0.9935
+tflite dynamic-range int8 weights,4,2459.0,3.8,4.2,0.0,0.9854,0.9935

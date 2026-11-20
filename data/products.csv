@@ -1,0 +1,25 @@
+strip_id,brand,manufacturer,form,ingredients,strengths,category,purpose_on_pack,readable,notes
+r001,allegra,TODO,strip,fexofenadine hydrochloride,180 mg,allergy,none,yes,
+r002,almox,alkem,strip,amoxicillin,500 mg,antibiotic,none,yes,out_of_scope
+r003,armetro,arya pharma,strip,metronidazole,400 mg,antibiotic,none,yes,out_of_scope
+b001,arsil-dx,TODO,bottle,dextromethorphan hbr|chlorpheniramine maleate|phenylephrine hcl,15 mg/5 ml|2 mg/5 ml|5 mg/5 ml,cough,dry cough,yes,devanagari_and_english
+b002,aryadine,arya pharma,bottle,povidone-iodine|absolute alcohol,1 % w/v|8.35 % v/v,cold?,gargle,yes,not_explicit_scope
+r004,cetamol,nepal ausadhi,strip,paracetamol,500 mg,fever| pain,none,yes,
+r005,chymoral forte,torrent pharma,strip,trypsin-chymotrypsin,TODO,inflammation,none,yes,not_explicit_scope
+r006,d-pain,asian pharma,strip,ibuprofen|paracetamol,400 mg|325 mg," fever|pain",none,yes,devanagari_and_english
+r007,eldoper,micro labs,strip,loperamide hydrochloride,2 mg,diarrhea,none,yes,not_explicit_scope
+r008,etoret,prime pharma,strip,etoricoxib,60 mg,inflammation,none,yes,devanagari_and_english
+r009,flexon,aristo pharma,strip,ibuprofen|paracetamol," 400 mg|325 mg",fever/pain,inflammation|," yes"," cluttered_text"
+r010,levokast,arya pharma,strip,levocetirizine hcl|montelukast sodium," 5 mg|10 mg"," allergy"," none"," yes"," devanagari_and_english"
+r011,lowflam,royal sasa,strip,aceclofenac,100 mg,pain|inflamation,none,partial,devanagari_and_english| not_explicit_scope
+r012,neuro b forte,royal sasa,strip,methylcobalamin,1500 mcg,vitamin deficiency,none,yes,out_of_scope
+r013,nims,asian pharma,strip,nimesulide,100 mg,pain|inflammation,none,partial,devanagari_and_english
+r014,odipan,royal sasa,strip,pantoprazole sodium sesquihydrate,40 mg,gastric,none,yes,devanagari_and_english
+r015,pantop,asian pharma,strip,pantoprazole sodium,40 mg,gastric,none,partial,devanagari_and_english| low_quality
+r016,pazocid-d sr,prime pharma,strip,pantoprazole sodium sesquihydrate|domperidone,40mg| 30mg,gastric,none,yes,
+r017,primol,prime pharma,strip,paracetamol,500 mg,fever|pain,none,yes,
+r018,set,arya pharma,strip,paracetamol|chlorpheniramine maleate|phenylephrine hcl,500 mg|4 mg|7.5 mg,allergy,anti-pyretic|anti-allergic|decongestant,yes,glossy
+r019,sinex,arya pharma,strip,paracetamol|chlorpheniramine maleate|phenylephrine hcl,500 mg|4 mg|10 mg,cold,anti-cold,yes,glossy
+b003,tusq-dm,blue cross lab,bottle,dextromethorphan hbr|chlorpheniramine maleate|phenylephrine hcl,15 mg/5 ml|2 mg/5 ml|5 mg/5 ml,cough,dry cough,yes,devanagari_and_english
+b004,tusq-x,blue cross lab,bottle,terbutaline sulphate|bromhexine hcl," 1.25 mg/5 ml|4 mg/5 ml",TODO,none,partial,blurry
+r020,zoxafen,deurali-janta,strip,chlorzoxazone|paracetamol,250 mg|500 mg,pain|inflamation,none,partial,blurry|glossy

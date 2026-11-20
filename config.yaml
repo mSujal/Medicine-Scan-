@@ -1,39 +1,66 @@
-ocr: 
+seed: 42
+
+categories:
+  - Fever / Pain relief
+  - Cough / Cold
+  - Gastric / Antacid
+  - Antibiotic
+  - Allergy
+
+ocr:
   engine: tesseract
-  languages: [eng]    
+  languages: [eng]
   psm: 11
 
 
-preprocess: 
-  clahe: false 
+preprocess:
+  clahe: false
   clip_limit: 2.5
-  upscale: true 
-  min_long_side: 1600   # upscale smaller images before OCR 
-  deskew: true      
+  upscale: true
+  min_long_side: 1600   # upscale smaller images before OCR
+  deskew: true
   denoise: false
 
+upscale:
+  method: bicubic
+  min_long_side: 1600
+  max_long_side: 2400
+  max_scale: 3.0
+  sharpen:
+    enabled: true
+    amount: 0.6
+    sigma: 1.2
+  sr_models:
+    espcn: models/sr/ESPCN_x3.pb
+    edsr: models/sr/EDSR_x3.pb
+  sr_scale: 3
 
-embedder: 
+
+embedder:
   name: mobilenetv2
   input_size: 224
 
 
-fusion: 
+fusion:
   w_text: 0.7
   w_img: 0.3
 
 
-decision: 
-  min_score: 0.5      # placeholder, to be calibrated on validation set 
+decision:
+  min_score: 0.9         # confident tier, text-only, dev-tuned; re-tune after fusion
+  possible_score: 0.75   # shown as possible, never the final answer
   min_margin: 0.1
 
-
-matcher: 
+matcher:
   min_ratio: 80
   min_len: 4
   max_ngram: 3
 
 
-paths: 
+paths:
   reference_db: data/reference_db.csv
   index: data/index.npz
+  results: results
+
+front:
+  temperature: 0.07   # dev calibration: 0/21 open-set false accepts at 0.07, 5/21 at 0.05

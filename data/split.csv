@@ -1,0 +1,25 @@
+strip_id,category,split
+b001,Cough / Cold,test
+b002,,no_category
+b003,Cough / Cold,train
+b004,,no_category
+r001,Allergy,test
+r002,Antibiotic,train
+r003,Antibiotic,train
+r004,Fever / Pain relief,train
+r005,,no_category
+r006,Fever / Pain relief,test
+r007,,no_category
+r008,,no_category
+r009,Fever / Pain relief,val
+r010,Allergy,train
+r011,,no_category
+r012,,no_category
+r013,,no_category
+r014,Gastric / Antacid,train
+r015,Gastric / Antacid,test
+r016,Gastric / Antacid,train
+r017,Fever / Pain relief,train
+r018,Allergy,train
+r019,Cough / Cold,train
+r020,,no_category
