@@ -4,7 +4,7 @@
 # python
 __pycache__/ 
 .pytest_cache/ 
-*.pyc 
+*.pyc
 
 # Notebooks 
 .ipynb_checkpoints/
@@ -31,3 +31,6 @@ results/front_embeddings.npz
 
 # caches
 .cache/
+
+# Coding agents 
+AGENTS.md
