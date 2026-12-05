@@ -1,0 +1,449 @@
+Unnamed: 0,short_composition1,short_composition2,short_composition3,short_composition4,usage,usage_prim,usage_both
+0,Aceclofenac (100mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+1,Camylofin (25mg),Paracetamol (300mg),,,Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+2,Paracetamol (300mg),Paracetamol (700mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+3,Paracetamol/Acetaminophen (325mg),Tramadol (37.5mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+4,Chlorpheniramine Maleate (0.5mg/5ml),Paracetamol (125mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+5,Camylofin (12.5mg/5ml),Paracetamol (125mg/5ml),,,Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+6,Aceclofenac (100mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+7,Cetirizine (5mg),Paracetamol (325mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+8,Caffeine (30mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+9,Chlorpheniramine Maleate (2mg),Paracetamol (325mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+10,Cetirizine (5mg),Paracetamol (500mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+11,Chlorpheniramine Maleate (2mg/5ml),Paracetamol (125mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+12,Chlorpheniramine Maleate (1mg/5ml),Paracetamol (125mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+13,Diclofenac (50mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+14,Ibuprofen (400mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+15,Ibuprofen (400mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+16,Paracetamol (1000mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+17,Paracetamol (325mg),Thiocolchicoside (4mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+18,Diclofenac (46.5mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+19,Paracetamol (650mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+20,Paracetamol (NA),Caffeine (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+21,Paracetamol (650mg),Pseudoephedrine (60mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+22,Paracetamol (500mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+23,Domperidone (10mg),Paracetamol (500mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+24,Diclofenac (50mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+25,Chlorpheniramine Maleate (2mg),Paracetamol (500mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+26,Nimesulide (100mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+27,Paracetamol (125mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+28,Dicyclomine (20mg),Paracetamol (500mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+29,Domperidone (10mg),Paracetamol (325mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+30,Paracetamol/Acetaminophen (NA),Tramadol (NA),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+31,Caffeine (30mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+32,Ibuprofen (200mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+33,Ibuprofen (100mg),Paracetamol (15mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+34,Paracetamol (NA),Phenylpropanolamine (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+35,Chlorpheniramine Maleate (2mg),Paracetamol (125mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+36,Caffeine (50mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+37,Aceclofenac (100mg),Paracetamol (325 mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+38,Aceclofenac (NA),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+39,Nimesulide (100mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+40,Tramadol (37.5mg),Paracetamol (325mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+41,Paracetamol (250mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+42,Ibuprofen (100mg),Paracetamol (125mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+43,Paracetamol (500mg),Chlorzoxazone (250mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+44,Aceclofenac (100mg),Paracetamol (250mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+45,Cetirizine (NA),Paracetamol (NA),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+46,Flupirtine (100mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+47,Paracetamol (500mg),Serratiopeptidase (15mg),,,Fever / Pain relief + Pain / Swelling reduction,Fever / Pain,Fever / Pain
+48,Paracetamol/Acetaminophen (500mg),Tramadol (37.5mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+49,Nimesulide (50mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+50,Aceclofenac (50mg/5ml),Paracetamol (125mg/5ml),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+51,Paracetamol (250mg),Promethazine (2.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+52,Caffeine (50mg),Paracetamol (650mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+53,Paracetamol (125mg/5ml),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+54,Aceclofenac (50mg),Paracetamol (125mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+55,Etoricoxib (60mg),Paracetamol (325mg),,,Fever / Pain relief / Arthritis,Fever / Pain,Fever / Pain
+56,Nimesulide (100mg),Paracetamol (350mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+57,Chlorpheniramine Maleate (1mg),Paracetamol (125mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+58,Lornoxicam (4mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+59,Chlorpheniramine Maleate (2mg),Paracetamol (250mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+60,Aceclofenac (100mcg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+61,Diclofenac (NA),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+62,Aceclofenac (50mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+63,Cetirizine (10mg),Paracetamol (500mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+64,Chlorpheniramine Maleate (NA),Paracetamol (NA),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+65,Ibuprofen (400mg),Paracetamol (650mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+66,Aceclofenac (500mg),Paracetamol (100mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+67,Aceclofenac (100mg),Paracetamol (650mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+68,Ibuprofen (400mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+69,Mefenamic Acid (50mg),Paracetamol (125mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+70,Paracetamol (250mg/5ml),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+71,Loratadine (5mg),Paracetamol (500mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+72,Paracetamol/Acetaminophen (325mg),Tramadol (50mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+73,Etoricoxib (60mg),Paracetamol (500mg),,,Fever / Pain relief / Arthritis,Fever / Pain,Fever / Pain
+74,Paracetamol (500mg),Phenylpropanolamine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+75,Paracetamol (125mg/5ml),Pseudoephedrine (15mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+76,Nimesulide (50mg),Paracetamol (125mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+77,Paracetamol (120mg/5ml),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+78,Mefenamic Acid (500mg),Paracetamol (325mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+79,Paracetamol (325mg),Tramadol (37.5mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+80,Aceclofenac (100mg),Paracetamol (225mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+81,Mefenamic Acid (500mg),Paracetamol (450mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+82,Tramadol (50mg),Paracetamol (500mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+83,Chlorpheniramine Maleate (4mg),Paracetamol (500mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+84,Paracetamol (125mg),Promethazine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+85,Tramadol (37.5mg),Paracetamol (500mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+86,Tramadol (50mg),Paracetamol (325mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+87,Tramadol (18.75mg),Paracetamol (162.5mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+88,Chlorpheniramine Maleate (2mg/5ml),Paracetamol (250mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+89,Paracetamol (500mg),Racemethionine (50mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+90,Paracetamol (125mg/5ml),Promethazine (5mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+91,Diclofenac (75mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+92,Etodolac (300mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+93,Paracetamol (500mg),Phenylpropanolamine (12.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+94,Paracetamol (325mg),Pamabrom (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+95,Mefenamic Acid (100mg),Paracetamol (250mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+96,Aceclofenac (250mg),Paracetamol (100mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+97,Ibuprofen (NA),Paracetamol (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+98,Nimesulide (NA),Paracetamol (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+99,Paracetamol (325mg),Chlorzoxazone (250mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+100,Dicyclomine (20mg),Paracetamol (325mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+101,Cetirizine (2.5mg/5ml),Paracetamol (125mg/5ml),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+102,Domperidone (15mg),Paracetamol (500mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+103,Dicyclomine (NA),Paracetamol (NA),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+104,Aceclofenac (50mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+105,Paracetamol (500mg),Caffeine (32mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+106,Paracetamol (125mg),Promethazine (2.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+107,Lornoxicam (8mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+108,Mefenamic Acid (250mg),Paracetamol (325mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+109,Domperidone (20mg),Paracetamol (325mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+110,Chlorpheniramine Maleate (1mg),Paracetamol (125mg/0.5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+111,Aceclofenac (100mg),Paracetamol (350mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+112,Paracetamol/Acetaminophen (375mg),Tramadol (37.5mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+113,Diclofenac (100mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+114,Chlorpheniramine Maleate (4mg),Paracetamol (325mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+115,Chlorpheniramine Maleate (0.5mg),Paracetamol (125mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+116,Paracetamol (100mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+117,Paracetamol/Acetaminophen (500mg),Tramadol (50mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+118,Aceclofenac (50mg),Paracetamol (250mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+119,Paracetamol (500mg),Chlorpheniramine Maleate (4mg),,,Allergies / Common cold + Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+120,Ibuprofen (400mg),Paracetamol (400mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+121,Ibuprofen (400mg),Paracetamol (125mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+122,Aceclofenac (100gm),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+123,Nimesulide (50mg/5ml),Paracetamol (125mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+124,Paracetamol (500mg),Caffeine (50mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+125,Chlorpheniramine Maleate (1mg/5ml),Paracetamol (250mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+126,Chlorpheniramine Maleate (500mg),Paracetamol (4mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+127,Cetirizine (2.5mg),Paracetamol (125mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+128,Etodolac (400mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+129,Ibuprofen (600mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+130,Camylofin (50mg),Paracetamol (325mg),,,Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+131,Hyoscine butylbromide (10mg),Paracetamol (325mg),,,Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+132,Ibuprofen (400mg),Paracetamol (600mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+133,Ibuprofen (325mg),Paracetamol (400mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+134,Mefenamic Acid (100mg/5ml),Paracetamol (250mg/5ml),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+135,Ibuprofen (400mg),Paracetamol (300mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+136,Dicyclomine (10mg),Paracetamol (500mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+137,Hyoscine butylbromide (10mg),Paracetamol (500mg),,,Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+138,Ibuprofen (50mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+139,Diclofenac (50mg),Paracetamol (10mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+140,Ibuprofen (100mg/5ml),Paracetamol (162.5mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+141,Paracetamol (NA),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+142,Mefenamic Acid (50mg/5ml),Paracetamol (125mg/5ml),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+143,Diclofenac (100mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+144,Lornoxicam (8mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+145,Ibuprofen (400mg),Paracetamol (250mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+146,Aceclofenac (100mg),Paracetamol (100mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+147,Cetirizine (2.5mg/5ml),Paracetamol (250mg/5ml),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+148,Cetirizine (5mg),Paracetamol (125mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+149,Cetirizine (2mg),Paracetamol (125mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+150,Chlorpheniramine Maleate (2mg),Paracetamol (650mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+151,Cetirizine (10mg),Paracetamol (325mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+152,Aceclofenac (100mg),Paracetamol (375mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+153,Paracetamol (1.25mg/5ml),Phenylpropanolamine (2.5mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+154,Dicyclomine (10mg),Paracetamol (250mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+155,Cetirizine (2.5mg),Paracetamol (500mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+156,Paracetamol (650mg),Codeine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+157,Domperidone (NA),Paracetamol (NA),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+158,Chlorpheniramine Maleate (2.5mg),Paracetamol (250mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+159,Metoclopramide (5mg),Paracetamol (500mg),,,Fever / Pain relief + Nausea / Vomiting,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+160,Paracetamol (NA),Pseudoephedrine (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+161,Paracetamol (125mg/5ml),Phenylpropanolamine (12.5mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+162,Domperidone (20mg),Paracetamol (500mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+163,Diclofenac (0.05%),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+164,Paracetamol (500mg),Caffeine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+165,Paracetamol (500mg),Dicyclomine (20mg),,,Abdominal cramps / IBS + Fever / Pain relief,Fever / Pain,Fever / Pain + Gastric / Nausea
+166,Paracetamol (500mg),Codeine (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+167,Dicyclomine (20mg),Paracetamol (650mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+168,Caffeine (15mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+169,Ibuprofen (200mg),Pseudoephedrine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+170,Dicyclomine (10mg),Paracetamol (325mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+171,Paracetamol (125mg),Phenylephrine (5mg),,,Fever / Pain relief + Nasal congestion,Fever / Pain,Fever / Pain + Cold / Cough
+172,Paracetamol (500mg),Caffeine (20mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+173,Paracetamol (325mg),Caffeine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+174,Metoclopramide (1.25mg),Paracetamol (125mg),,,Fever / Pain relief + Nausea / Vomiting,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+175,Paracetamol (400mg),Phenylpropanolamine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+176,Caffeine (NA),Paracetamol (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+177,Paracetamol (325mg),Phenylephrine (10mg),,,Fever / Pain relief + Nasal congestion,Fever / Pain,Fever / Pain + Cold / Cough
+178,Caffeine (25mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+179,Valdecoxib (10mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+180,Paracetamol (125mg),Phenylpropanolamine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+181,Lornoxicam (4mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+182,Paracetamol (650mg),Dextropropoxyphene (65mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+183,Dicyclomine (15mg),Paracetamol (325mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+184,Dicyclomine (10mg),Paracetamol (350mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+185,Cetirizine (5mg),Paracetamol (400mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+186,Paracetamol (500mg),Pseudoephedrine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+187,Paracetamol (500mg),Pseudoephedrine (60mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+188,Paracetamol (125mg/5ml),Promethazine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+189,Nimesulide (50mg),Paracetamol (250mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+190,Paracetamol (300mg),Caffeine (50mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+191,Drotaverine (80mg),Paracetamol (500mg),,,Abdominal pain / Spasms + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+192,Diclofenac (50mg),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+193,Diclofenac (50mg),Paracetamol (350mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+194,Diclofenac (500mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+195,Paracetamol (300mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+196,Mefenamic Acid (100mg),Paracetamol (125mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+197,Paracetamol (325mg),Diclofenac (50mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+198,Nimesulide (100mg),Paracetamol (400mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+199,Drotaverine (80mg),Paracetamol (325mg),,,Abdominal pain / Spasms + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+200,Mefenamic Acid (500mg),Paracetamol (500mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+201,Paracetamol (325mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+202,Paracetamol/Acetaminophen (400mg),Tramadol (500mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+203,Ibuprofen (400mg),Methionine (50mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+204,Paracetamol (650mg),Racemethionine (65mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+205,Ibuprofen (100mg),Paracetamol (162.4mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+206,Paracetamol (250mg),Phenylpropanolamine (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+207,Ibuprofen (NA),Pseudoephedrine (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+208,Dexibuprofen (300mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+209,Aspirin (250mg),Paracetamol (250mg),,,Fever / Pain relief + Pain relief / Heart attack prevention,Fever / Pain,Fever / Pain
+210,Caffeine (25mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+211,Diclofenac (50mg),Paracetamol (250mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+212,Diclofenac (50mg),Paracetamol (320mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+213,Drotaverine (40mg),Paracetamol (500mg),,,Abdominal pain / Spasms + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+214,Nimesulide (100mg),Paracetamol (375mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+215,Diclofenac (500mg),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+216,Diclofenac (50mg),Paracetamol (15mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+217,Diclofenac (25mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+218,Dexketoprofen (25mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+219,Ibuprofen (400mg),Paracetamol (333mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+220,Diclofenac (50mg),Paracetamol (650mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+221,Chlorpheniramine Maleate (1mg),Paracetamol (250mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+222,Paracetamol (325mg),Serratiopeptidase (10mg),,,Fever / Pain relief + Pain / Swelling reduction,Fever / Pain,Fever / Pain
+223,Paracetamol (650mg),Promethazine (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+224,Etodolac (400mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+225,Eperisone (50mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+226,Nimesulide (100mg),Paracetamol (250mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+227,Paracetamol (1gm),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+228,Etoricoxib (90mg),Paracetamol (325mg),,,Fever / Pain relief / Arthritis,Fever / Pain,Fever / Pain
+229,Paracetamol (500mg),Pentazocine (15mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+230,Etodolac (300mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+231,Caffeine (15mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+232,Paracetamol (500mg),Phenylpropanolamine (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+233,Tramadol (37.5mg),Paracetamol (375mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+234,Mefenamic Acid (NA),Paracetamol (NA),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+235,Paracetamol (325mg),Methocarbamol (400mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+236,Paracetamol (500mg),Phenylephrine (10mg),,,Fever / Pain relief + Nasal congestion,Fever / Pain,Fever / Pain + Cold / Cough
+237,Cetirizine (2.5mg),Paracetamol (250mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+238,Paracetamol (500mg),Caffeine (16mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+239,Mefenamic Acid (250mg),Paracetamol (500mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+240,Paracetamol (650mg),Caffeine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+241,Paracetamol (500mg),Oxyphenbutazone (100mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+242,Tramadol (37.5mcg),Paracetamol (325mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+243,Diclofenac (75mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+244,Tolperisone (150mg),Paracetamol (325mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+245,Diclofenac (50mg),Paracetamol (625mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+246,Nimesulide (25mg),Paracetamol (125mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+247,Chlorpheniramine Maleate (50mg),Paracetamol (500mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+248,Paracetamol (500mg),Caffeine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+249,Cetirizine (5mg/5ml),Paracetamol (125mg/5ml),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+250,Chlorpheniramine Maleate (2.5mg),Paracetamol (500mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+251,Paracetamol (325mg),Prochlorperazine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Gastric / Nausea
+252,Chlorpheniramine Maleate (1mg),Paracetamol (500mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+253,Paracetamol (250mg),Promethazine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+254,Paracetamol (500mg),Thiocolchicoside (4mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+255,Paracetamol (125mg),Pseudoephedrine (15mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+256,Paracetamol (125mg),Phenylpropanolamine (12.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+257,Paracetamol (125mg),Racemethionine (12.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+258,Aceclofenac (100mg),Paracetamol (15mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+259,Paracetamol (650mg),Phenylpropanolamine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+260,Ibuprofen (NA),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+261,Ibuprofen (400mg),Methocarbamol (750mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+262,Ibuprofen (400mg),Tramadol (50mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+263,Paracetamol/Acetaminophen (162.5mg),Tramadol (18.75mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+264,Ibuprofen (200mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+265,Aceclofenac (100mg),Paracetamol (200mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+266,Ibuprofen (100mg),Paracetamol (162.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+267,Ibuprofen (200mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+268,Aceclofenac (100mg),Paracetamol (4mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+269,Indomethacin (25mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+270,Paracetamol (250mg),Chlorpheniramine Maleate (2mg),,,Allergies / Common cold + Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+271,Diclofenac (400mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+272,Diclofenac (30mg),Paracetamol (50mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+273,Diclofenac (30mg),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+274,Paracetamol/Acetaminophen (650mg),Tramadol (50mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+275,Aceclofenac (200mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+276,Tramadol (37.5mg),Paracetamol (350mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+277,Cetirizine (5mg),Paracetamol (250mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+278,Paracetamol (500mg),Promethazine (6.25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+279,Paracetamol (300mg),Phenylpropanolamine (25mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+280,Cetirizine (500mg),Paracetamol (15mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+281,Paracetamol (125mg),Triprolidine (0.625mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+282,Chlorpheniramine Maleate (0.5mg/5ml),Paracetamol (250mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+283,Cetirizine (2mg),Paracetamol (250mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+284,Diclofenac (10mg),Paracetamol (15mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+285,Ambroxol (60mg),Paracetamol (500mg),,,Fever / Pain relief + Productive cough (Mucolytic),Cold / Cough,Cold / Cough + Fever / Pain
+286,Ibuprofen (400mg),Tizanidine (2mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+287,Lornoxicam (4 mg),Paracetamol (500 mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+288,Ondansetron (4mg),Paracetamol (500mg),,,Fever / Pain relief + Nausea / Vomiting,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+289,Ibuprofen (200mg),Paracetamol (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+290,Ambroxol (30mg),Paracetamol (500mg),,,Fever / Pain relief + Productive cough (Mucolytic),Cold / Cough,Cold / Cough + Fever / Pain
+291,Paracetamol (500mg),Phenylpropanolamine (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+292,Lornoxicam (NA),Paracetamol (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+293,Diclofenac (500mg),Paracetamol (325mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+294,Paracetamol (350mg),Methocarbamol (350mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+295,Aceclofenac (100mg/5ml),Paracetamol (125mg/5ml),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+296,Mefenamic Acid (250mg/5ml),Paracetamol (100mg/5ml),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+297,Aceclofenac (100mg),Paracetamol (125mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+298,Paracetamol (500mg),Prochlorperazine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Gastric / Nausea
+299,Meloxicam (7.5mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+300,Metoclopramide (5mg),Paracetamol (325mg),,,Fever / Pain relief + Nausea / Vomiting,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+301,Paracetamol (650mg),Prochlorperazine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Gastric / Nausea
+302,Mefenamic Acid (50mg),Paracetamol (250mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+303,Paracetamol (250mg),Methocarbamol (350mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+304,Diclofenac (50mg),Paracetamol (50mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+305,Mefenamic Acid (100mg/5ml),Paracetamol (125mg/5ml),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+306,Paracetamol (250mg),Piroxicam (NA),,,Fever / Pain relief / Arthritis,Fever / Pain,Fever / Pain
+307,Paracetamol (150mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+308,Chlorpheniramine Maleate (1mg),Paracetamol (325mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+309,Nefopam (30mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+310,Paracetamol (325mg),Paracetamol (675mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+311,Nimesulide (500mg),Paracetamol (250mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+312,Chlorpheniramine Maleate (2.5mg),Paracetamol (125mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+313,Naproxen (300mg),Paracetamol (500mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+314,Paracetamol (125mg),Caffeine (60mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+315,Paracetamol (500mg),Methocarbamol (400mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+316,Nimesulide (100mg),Paracetamol (330mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+317,Dexibuprofen (300mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+318,Nimesulide (100mg),Paracetamol (200mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+319,Tramadol (37.5 mg),Paracetamol (325 mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+320,Tapentadol (50mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+321,Nimesulide (50mg),Paracetamol (100mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+322,Chlormezanone (250mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+323,Diclofenac (50mg),Paracetamol (125mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+324,Chlorpheniramine Maleate (2.5mg/5ml),Paracetamol (125mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+325,Aceclofenac (325mg),Paracetamol (100mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+326,Cetirizine (5mg),Paracetamol (60mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+327,Dicyclomine (15mg),Paracetamol (500mg),,,Abdominal cramps / IBS + Fever / Pain relief,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+328,Tramadol (50mg),Paracetamol (350mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+329,Paracetamol (325mg),Codeine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+330,Paracetamol (500mg),Caffeine (15mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+331,Paracetamol (750mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+332,Paracetamol (50mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+333,Paracetamol (350mg),Paracetamol (650mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+334,Paracetamol (325mg),Phenylephrine (5mg),,,Fever / Pain relief + Nasal congestion,Fever / Pain,Fever / Pain + Cold / Cough
+335,Paracetamol (300mg),Chlorzoxazone (250mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+336,Domperidone (20mg),Paracetamol (650mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+337,Chlorpheniramine Maleate (5mg),Paracetamol (500mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+338,Paracetamol (500mg),Cetirizine (2.5mg),,,Allergies + Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+339,Diclofenac (50mg),Paracetamol (100mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+340,Paracetamol (650mg),Racemethionine (50mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+341,Paracetamol (650mg),Oxyphenbutazone (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+342,Caffeine (30mg),Paracetamol (650mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+343,Paracetamol (NA),Chlorpheniramine Maleate (NA),,,Allergies / Common cold + Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+344,Ibuprofen (400mg),Chlorzoxazone (250mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+345,Paracetamol (50mg),Oxyphenbutazone (NA),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+346,Valdecoxib (20mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+347,Paracetamol (500mg),Promethazine (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+348,Paracetamol (500mg),Caffeine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+349,Paracetamol (350mg),Methocarbamol (250mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+350,Diclofenac (0.25mg),Paracetamol (NA),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+351,Paracetamol (500mg),Phenylpropanolamine (2.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+352,Paracetamol (300mg),Caffeine (15mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+353,Paracetamol (650mg),Chlorzoxazone (250mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+354,Chlorpheniramine Maleate (2mg),Paracetamol (325 mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+355,Cetirizine (2mg/5ml),Paracetamol (125mg/5ml),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+356,Paracetamol (500mg),Triprolidine (2.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+357,Paracetamol (500mg),Phenylpropanolamine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+358,Domperidone (10mg),Paracetamol (650mg),,,Fever / Pain relief + Nausea / Vomiting / Indigestion,Gastric / Nausea,Gastric / Nausea + Fever / Pain
+359,Rofecoxib (25mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+360,Paracetamol (120mg),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+361,Paracetamol (125mg/5ml),Triprolidine (0.625mg/5ml),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Allergy
+362,Tramadol (NA),Paracetamol (NA),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+363,Ibuprofen (300mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+364,Paracetamol (125mg),Chlorpheniramine Maleate (1mg),,,Allergies / Common cold + Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+365,Paracetamol (325mg),S-Etodolac (200mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+366,Mefenamic Acid (250mg),Ibuprofen (400mg),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+367,Paracetamol (125mg/5ml),Phenylephrine (5mg/5ml),,,Fever / Pain relief + Nasal congestion,Fever / Pain,Fever / Pain + Cold / Cough
+368,Cetirizine (100mg),Paracetamol (500mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+369,Paracetamol (500mg),Serratiopeptidase (10mg),,,Fever / Pain relief + Pain / Swelling reduction,Fever / Pain,Fever / Pain
+370,Paracetamol (650mg),Chlorzoxazone (500mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+371,Paracetamol (500mg),Phenylpropanolamine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+372,Paracetamol/Acetaminophen (250mg),Chlorpheniramine Maleate (2mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+373,Mefenamic Acid (100mg/5ml),Paracetamol (250mg/ml),,,Fever / Pain relief / Menstrual cramps,Fever / Pain,Fever / Pain
+374,Paracetamol (500mg),Chlorpheniramine Maleate (2mg),,,Allergies / Common cold + Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+375,Chlorpheniramine Maleate (2mg/5ml),Paracetamol (325mg/5ml),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+376,Paracetamol (125mg),Phenylpropanolamine (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+377,Paracetamol (125mg),Pseudoephedrine (2.5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+378,Paracetamol/Acetaminophen (650mg),Tramadol (37.5mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+379,Nimesulide (100mg),Paracetamol (10mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+380,Paracetamol (400mg),Caffeine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+381,Paracetamol (250mg),Caffeine (30mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+382,Ibuprofen (50mg),Paracetamol (500mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+383,Paracetamol (325mg),Chlorpheniramine Maleate (1mg),,,Allergies / Common cold + Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+384,Paracetamol/Acetaminophen (500mg),Tramadol (25mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+385,Paracetamol (325mg),Piroxicam (20mg),,,Fever / Pain relief / Arthritis,Fever / Pain,Fever / Pain
+386,Paracetamol (156.25mg/5ml),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+387,Cetirizine (2mg/5ml),Paracetamol (250mg/5ml),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+388,Tramadol (100mg),Paracetamol (325mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+389,Paracetamol (100mg/ml),,,,Fever / Pain relief,Fever / Pain,Fever / Pain
+390,Paracetamol (325mg),Phenylpropanolamine (5mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain + Cold / Cough
+391,Paracetamol (325mg),Methocarbamol (350mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+392,Paracetamol/Acetaminophen (650mg),Tramadol (75mg),,,Fever / Severe pain relief,Fever / Pain,Fever / Pain
+393,Levocetirizine (2.5mg),Paracetamol (325mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+394,Ibuprofen (425mg),Paracetamol (325mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+395,Chlorpheniramine Maleate (1.5mg),Paracetamol (125mg),,,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+396,Diclofenac (200mg),Paracetamol (400mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+397,Diclofenac (500mg),Paracetamol (50mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+398,Aceclofenac (100mg),Paracetamol (500 mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+399,Diclofenac (100mg),Paracetamol (400mg),,,Fever / Pain relief / Inflammation,Fever / Pain,Fever / Pain
+400,Paracetamol (500mg),Thiocolchicoside (8mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+401,Paracetamol (325mg),Zaltoprofen (80mg),,,Fever / Pain relief,Fever / Pain,Fever / Pain
+402,Levocetirizine (5mg),Paracetamol (500mg),,,Allergies + Fever / Pain relief,Allergy,Allergy + Fever / Pain
+403,Alprazolam (0.25mg),Paracetamol (500mg),,,Anxiety / Panic disorder + Fever / Pain relief,Anxiety,Anxiety + Fever / Pain
+404,Ibuprofen (100mg),Chlorzoxazone (150mg),,,Fever / Pain relief + Muscle spasm,Fever / Pain,Fever / Pain
+405,Trypsin-Chymotrypsin (100 mg),,,,Fever / Pain,Fever / Pain,Fever / Pain
+406,Oxymetazoline (0.025 %),,,,Cold / Cough,Cold / Cough,Cold / Cough
+407,Oxymetazoline (0.05 %),,,,Cold / Cough,Cold / Cough,Cold / Cough
+408,Pheniramine (25 mg),,,,Cold / Cough,Cold / Cough,Cold / Cough
+409,Pheniramine (50 mg),,,,Cold / Cough,Cold / Cough,Cold / Cough
+410,Dextromethorphan (15 mg/5 ml),,,,Cold / Cough,Cold / Cough,Cold / Cough
+411,Terbutaline (1.25 mg/5 ml),,,,Cold / Cough,Cold / Cough,Cold / Cough
+412,Bromhexine (2 mg/5 ml),,,,Cold / Cough,Cold / Cough,Cold / Cough
+413,Guaifenesin (50 mg/5 ml),,,,Cold / Cough,Cold / Cough,Cold / Cough
+414,Menthol (0.5 mg/5 ml),,,,Cold / Cough,Cold / Cough,Cold / Cough
+415,Fexofenadine (30 mg/5 ml),,,,Allergy,Allergy,Allergy
+416,Omeprazole (20 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+417,Esomeprazole (20 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+418,Esomeprazole (40 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+419,Rabeprazole (20 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+420,Ranitidine (150 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+421,Pantoprazole (40 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+422,Loperamide (2 mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+423,Povidone-Iodine (1 % w/v),,,,Antiseptic,Antiseptic,Antiseptic
+424,Methylcobalamin (1500 mcg),,,,Vitamin / Supplement,Vitamin / Supplement,Vitamin / Supplement
+425,Amoxicillin (500 mg),,,,Antibiotic,Antibiotic,Antibiotic
+426,Metronidazole (400 mg),,,,Antibiotic,Antibiotic,Antibiotic
+427,Fexofenadine (180mg),,,,Allergy,Allergy,Allergy
+428,Fexofenadine (120mg),,,,Allergy,Allergy,Allergy
+429,Dextromethorphan (15mg/5ml),Phenylephrine (5mg/5ml),Chlorpheniramine (2mg/5ml),,Cold / Cough,Cold / Cough,Cold / Cough
+430,Azithromycin (500mg),,,,Antibiotic,Antibiotic,Antibiotic
+431,Trypsin-Chymotrypsin (100000AU),,,,Fever / Pain,Fever / Pain,Fever / Pain
+432,Paracetamol (500mg),Phenylephrine (5mg),Chlorpheniramine (2mg),,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+433,Aluminium Hydroxide (300mg),Magnesium Hydroxide (25mg),Simethicone (25mg),,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+434,Domperidone (10mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+435,Etoricoxib (60mg),,,,Fever / Pain,Fever / Pain,Fever / Pain
+436,Terbutaline (1.25mg/5ml),Bromhexine (2mg/5ml),Guaifenesin (50mg/5ml),Menthol (0.5mg/5ml),Cold / Cough,Cold / Cough,Cold / Cough
+437,Paracetamol (500mg),Phenylephrine (10mg),Chlorpheniramine (5mg),,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+438,Cetirizine (10mg),,,,Allergy,Allergy,Allergy
+439,Levocetirizine (5mg),,,,Allergy,Allergy,Allergy
+440,Levocetirizine (5mg),Montelukast (10mg),,,Allergy,Allergy,Allergy
+441,Aceclofenac (100mg),,,,Fever / Pain,Fever / Pain,Fever / Pain
+442,Mefenamic Acid (500mg),,,,Fever / Pain,Fever / Pain,Fever / Pain
+443,Nimesulide (100mg),,,,Fever / Pain,Fever / Pain,Fever / Pain
+444,Pancreatin (192mg),Hemicellulase (50mg),Bile Extract (25mg),,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+445,Famotidine (20mg),,,,Gastric / Nausea,Gastric / Nausea,Gastric / Nausea
+446,Paracetamol (500mg),Phenylephrine (10mg),Pheniramine (7.5mg),,Allergies / Common cold + Fever / Pain relief,Cold / Cough,Cold / Cough + Fever / Pain
+447,Ambroxol (15mg/5ml),Guaifenesin (50mg/5ml),Terbutaline (1.25mg/5ml),,Cold / Cough,Cold / Cough,Cold / Cough

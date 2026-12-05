@@ -2,10 +2,10 @@ from pathlib import Path
 
 import yaml
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT: Path = Path(__file__).resolve().parents[1]
 
-def load_config(path: str = "config.yaml"):
-    """Load YAML config"""
+
+def load_config(path: str = "config.yaml") -> dict:
     p = Path(path)
     if not p.is_absolute() and not p.exists():
         p = PROJECT_ROOT / p
@@ -13,6 +13,5 @@ def load_config(path: str = "config.yaml"):
         return yaml.safe_load(f)
 
 
-def resolve_path(cfg: dict, key: str):
-    """Turn relative path entry under cgf['paths'] into absolute path."""
+def resolve_path(cfg: dict, key: str) -> Path:
     return PROJECT_ROOT / cfg["paths"][key]

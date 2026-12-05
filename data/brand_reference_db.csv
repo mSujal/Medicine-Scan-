@@ -1,0 +1,56 @@
+brand,ingredient,strength,category,aliases,sources
+aciloc,ranitidine,150 mg,gastric,aciloc,collected|online
+aladin,fexofenadine,180 mg,allergy,aladin,online
+alernil,fexofenadine,180 mg,allergy,alernil,online
+allegra,fexofenadine,120 mg,allergy,allegra,collected|online|real
+almox,amoxicillin,500 mg,antibiotic,almox,real
+armetro,metronidazole,400 mg,antibiotic,armetro,real
+arsildx,dextromethorphan+phenylephrine+chlorpheniramine,15 mg/5 ml+5 mg/5 ml+2 mg/5 ml,cough|cold,arsil dx|arsildx,real
+aryadine,povidone-iodine,1 % w/v,cough|cold,aryadine,real
+atm500,azithromycin,500 mg,antibiotic,atm 500|atm500,collected
+c-rantin,ranitidine,150 mg,gastric,c-rantin|crantin,collected
+cetamol,paracetamol,500 mg,fever,cetamol,online|real
+chymoral,trypsin-chymotrypsin,100000 AU,fever|pain,chymoral|chymoral forte,real
+codep-p,paracetamol+codeine,500 mg+10 mg,fever,codep-p|codep p,collected
+codomol,paracetamol+codeine,500 mg+10 mg,fever,codomol,online
+decold,paracetamol+phenylephrine+chlorpheniramine,500 mg+5 mg+2 mg,cough|cold,decold|decold total,online
+digene,aluminium hydroxide+magnesium hydroxide+simethicone,300 mg+25 mg+25 mg,gastric,digene,collected
+domstal,domperidone,10 mg,gastric,domstal,online
+dpain,paracetamol+ibuprofen,325 mg+400 mg,fever,d-pain|dpain,real
+eidoper,loperamide,2 mg,gastric,eidoper,real
+esozol,esomeprazole,40 mg,gastric,esozol,online
+etoret,etoricoxib,60 mg,fever,etoret,real
+ascoril+,terbutaline+bromhexine+guaiphenesin+menthol,1.25 mg/5 ml+2 mg/5 ml+50 mg/5 ml+0.5 mg/5 ml,cough|cold,ascoril|ascoril+|ascoril plus|ascoril expectorant,online
+febexplus,paracetamol+phenylephrine+chlorpheniramine,500 mg+10 mg+5 mg,cold,febex plus|febexplus,collected
+flexon,ibuprofen+paracetamol,400 mg+325 mg,fever|pain,flexon,collected|online|real
+hicet,cetirizine,10 mg,allergy,hicet,collected
+levocet,levocetirizine,5 mg,allergy,levocet,online
+levokast,levocetirizine+montelukast,5 mg+10 mg,allergy,levokast,real
+levrix,levocetirizine,5 mg,allergy,levrix,online
+lowflam,aceclofenac,100 mg,fever|pain,lowflam,real
+medomol,paracetamol,500 mg,fever|pain,medomol,collected|online
+meftal,mefenamic acid,500 mg,fever|pain,meftal,collected
+neurobforte,methylcobalamin,1500 mcg,fever|pain,neurob forte|neurobforte|neuro b forte,real
+nexpro,esomeprazole,20 mg,gastric,nexpro,online
+niko,paracetamol,500 mg,fever|pain,niko,collected|online
+nims,nimesulide,100 mg,fever|pain,nims,real
+odipan,pantoprazole,40 mg,gastric,odipan,real
+omecap,omeprazole,20 mg,gastric,omecap,online
+omepraz,omeprazole,20 mg,gastric,omepraz,online
+painzox,chlorzoxazone+paracetamol,250 mg+500 mg,fever|pain,painzox,collected
+pamol,paracetamol,500 mg,fever|pain,pamol,collected
+panolase,pancreatin+hemicellulase+bile extract,192 mg+50 mg+25 mg,gastric,panolase,collected
+pantafast,pantoprazole,40 mg,gastric,pantafast,online
+pantocid,pantoprazole,40 mg,gastric,pantocid,online
+pantop,pantoprazole,40 mg,gastric,pantop,online|real
+pazocid,pantoprazole,40 mg,gastric,pazocid,collected|real
+pepcia,famotidine,20 mg,gastric,pepcia,online
+primol,paracetamol,500 mg,fever|pain,primol,real
+razo,rabeprazole,20 mg,gastric,razo,online
+rhinex,paracetamol+phenylephrine+pheniramine,500 mg+10 mg+7.5 mg,cough|cold,rhinex,online
+set,cetirizine,10 mg,allergy,set,real
+sinex,oxymetazoline,0.05 %,cough|cold,sinex,collected|online|real
+sompraz,esomeprazole,40 mg,gastric,sompraz,online
+tusqd,dextromethorphan+phenylephrine+chlorpheniramine,15 mg/5 ml+5 mg/5 ml+2 mg/5 ml,cough|cold,tusq-d|tusqd,online|real
+tusqx,ambroxol+guaifenesin+terbutaline,15 mg/5 ml+50 mg/5 ml+1.25 mg/5 ml,cough|cold,tusq-x|tusqx,real
+zoxafen,chlorzoxazone+paracetamol,250 mg+500 mg,fever|pain,zoxafen,real

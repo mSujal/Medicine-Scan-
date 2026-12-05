@@ -1,0 +1,10 @@
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/armetro_front_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/etoret_front_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/dpain_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/eidoper_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/flexon_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/etoret_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/levokast_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/lowflam_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/nims_back_1.jpg
+/home/sujal/Programming/Mediscan-2.0/data/raw/real/pazocid_back_1.jpg

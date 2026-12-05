@@ -1,83 +1,85 @@
-"""MediScan demo (laptop). Run: streamlit run app.py   Dev prototype, not medical advice."""
-import time
-
 import streamlit as st
-import yaml
-from PIL import Image, ImageOps
+from PIL import Image
 
 from src.pipeline import load_resources, predict
-from src.ui_text import banner
 
-st.set_page_config(page_title="MediScan", layout="centered")
+# Page config
+st.set_page_config(page_title="MediScan", page_icon="💊", layout="centered")
+
+# Custom CSS for a clean look
+st.markdown(
+    """
+    <style>
+    .main { background-color: #f8f9fa; }
+    .stButton>button { background-color: #0d6efd; color: white; border-radius: 8px; height: 50px; font-size: 18px; }
+    .result-box { padding: 20px; border-radius: 10px; background-color: white; box-shadow: 0 4px 6px rgba(0,0,0,0.1); margin-top: 20px; }
+    .result-title { font-size: 28px; font-weight: bold; color: #0d6efd; margin-bottom: 10px; }
+    .result-item { font-size: 20px; margin: 10px 0; color: #333; }
+    </style>
+""",
+    unsafe_allow_html=True,
+)
+
+st.title("💊 MediScan")
+st.markdown(
+    "Upload the **front** and **back** of a medicine package to identify it safely."
+)
 
 
+# Load the heavy models once
 @st.cache_resource
-def _cfg():
-    return yaml.safe_load(open("config.yaml"))
+def get_models():
+    return load_resources()
 
 
-@st.cache_resource
-def _res():
-    return load_resources(_cfg())
+cfg, ref_db, brand_db, vis_emb, vis_ids = get_models()
 
+# --- UI Layout ---
+col1, col2 = st.columns(2)
 
-def _img(f):
-    return None if f is None else ImageOps.exif_transpose(Image.open(f)).convert("RGB")
+with col1:
+    st.subheader("Front Image")
+    front_file = st.file_uploader("Upload Front (Box)", type=["jpg", "jpeg", "png"])
+    if front_file:
+        st.image(front_file, use_container_width=True)
 
+with col2:
+    st.subheader("Back Image")
+    back_file = st.file_uploader("Upload Back (Foil/Text)", type=["jpg", "jpeg", "png"])
+    if back_file:
+        st.image(back_file, use_container_width=True)
 
-cfg = _cfg()
-_text = cfg.get("text") or {}
-exp = _text.get("experimental") or {}
+st.markdown("---")
 
-with st.sidebar:
-    st.header("Taking the photos")
-    st.write("- Back: the brand name and the composition in frame, upright, lit evenly.\n"
-             "- Front: the whole pack, filling the frame.\n"
-             "- Tilt the pack to avoid glare on foil.")
-    st.header("Limits")
-    st.write("- It only knows the brands in its dictionary.\n"
-             "- A brand is shown only when it is confident; otherwise it says it is not sure.\n"
-             "- Ingredients read from the pack are support, not proof of a brand.\n"
-             "- Prototype tested on a small set of packs. Not medical advice.")
-
-st.title("MediScan")
-st.caption("Identify a medicine from photos of the back and front of its pack. "
-           "Not medical advice: check with a pharmacist.")
-
-c1, c2 = st.columns(2)
-back_f = c1.file_uploader("Back of pack", type=["jpg", "jpeg", "png"], key="back")
-front_f = c2.file_uploader("Front of pack", type=["jpg", "jpeg", "png"], key="front")
-if back_f:
-    c1.image(back_f, use_container_width=True)
-if front_f:
-    c2.image(front_f, use_container_width=True)
-
-capture_msgs = []
-if back_f and exp.get("capture_guidance"):
-    from src.capture_quality import assess_capture
-    capture_msgs = assess_capture(_img(back_f), _text.get("capture"))["messages"]
-    for m in capture_msgs:
-        c1.warning(m)
-
-if st.button("Identify", type="primary"):
-    if back_f is None and front_f is None:
-        st.info("Upload at least one photo.")
+# Analyze Button
+if st.button("Analyze Medicine", use_container_width=True):
+    if not front_file and not back_file:
+        st.warning("Please upload at least one image.")
     else:
-        with st.spinner("Reading the pack (the back photo can take 10-15 s)..."):
-            t0 = time.perf_counter()
-            r = predict(_img(front_f), _img(back_f), cfg, res=_res())
-            total = time.perf_counter() - t0
-        b = banner(r, back_f is not None, front_f is not None, exp, capture_msgs)
-        getattr(st, {"success": "success", "warning": "warning", "error": "error"}[b["level"]])(b["title"])
-        for tip in b["tips"]:
-            st.write("- " + tip)
-        if r["ingredients"]:
-            st.write("**Ingredients read from the pack:** " + "  ".join(f"`{i}`" for i in r["ingredients"]))
-        if r["category"]:
-            st.write(f"**Likely purpose:** {r['category']}  _(source: {r['category_source']})_")
-        if r["status"] != "abstain" and r["alternatives"]:
-            st.write("**Alternatives:** " + ", ".join(f"{n} ({p}%)" for n, p in r["alternatives"]))
-        st.caption(f"text score {r['text_top']:.2f} | front score {r['front_top']:.2f} | total {total:.1f}s. "
-                   "Scores are heuristic confidences, not calibrated probabilities.")
-        with st.expander("Details"):
-            st.json(r)
+        with st.spinner("Analyzing packaging..."):
+            # Convert files to PIL Images
+            front_img = Image.open(front_file).convert("RGB") if front_file else None
+            back_img = Image.open(back_file).convert("RGB") if back_file else None
+
+            # Run the pipeline
+            result = predict(
+                back_img, front_img, cfg, ref_db, brand_db, vis_emb, vis_ids
+            )
+
+            # Display Result
+            st.success("Analysis Complete!")
+
+            st.markdown(
+                f"""
+                <div class="result-box">
+                    <div class="result-title">Brand: {result["brand"]}</div>
+                    <div class="result-item"><b>Composition:</b> {", ".join(result["composition"])}</div>
+                    <div class="result-item"><b>Use Case:</b> {result["use_case"]}</div>
+                </div>
+            """,
+                unsafe_allow_html=True,
+            )
+
+            st.info(
+                "⚠️ This is an identification aid. Always verify with a pharmacist before taking any medication."
+            )

@@ -1,0 +1,10 @@
+
+============ RUN INFO ============
+started        : 2026-12-02 19:12:19
+images         : 1
+paddle lang    : en
+paddle variants: False
+log file       : results/ocr_test_log_20261202_191219.txt
+
+============ INIT ENGINES (once) ============
+Initializing EasyOCR...

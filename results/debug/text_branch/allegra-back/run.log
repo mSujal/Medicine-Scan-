@@ -1,0 +1,183 @@
+
+============ 0. Config + products ============
+products rows=40 cols=['strip_id', 'brand', 'manufacturer', 'form', 'ingredients', 'strengths', 'category', 'purpose_on_pack', 'readable', 'notes']
+image          : /home/sujal/Programming/Mediscan-2.0/data/raw/real/allegra-back.jpg
+output dir     : /home/sujal/Programming/Mediscan-2.0/results/debug/text_branch/allegra-back
+
+============ 1. Load + crop ============
+input=(2838, 2104)  cropped=(2795, 2026)  (0.94s)
+  saved: results/debug/text_branch/allegra-back/00_original.jpg
+  saved: results/debug/text_branch/allegra-back/01_cropped.jpg
+
+============ 2. Foil variants (sanity check) ============
+  adaptive   shape=(1015, 1400) dtype=uint8 mean=192.3
+  saved: results/debug/text_branch/allegra-back/02_adaptive.png
+  ink_mask   shape=(1015, 1400) dtype=uint8 mean=151.8
+  saved: results/debug/text_branch/allegra-back/02_ink_mask.png
+  tophat     shape=(1015, 1400) dtype=uint8 mean=46.2
+  saved: results/debug/text_branch/allegra-back/02_tophat.png
+  bilateral  shape=(1015, 1400) dtype=uint8 mean=222.9
+  saved: results/debug/text_branch/allegra-back/02_bilateral.png
+
+============ 3a. OCR stage — BOTH engines (engine='both') ============
+Initializing EasyOCR (langs=['en', 'ne'], gpu=False)...
+took 20.20s   ran={'tesseract': True, 'easyocr': True}   backend_chosen=tesseract
+
+-- TESSERACT (719 chars) --
+-
+
+¢ Fexofenadine Hydrachioride Tablets P 180mg g
+
+|
+
+[
+
+AllegraVse sum
+
+FOR SALE M NEPAL OMY Yoo
+
+3 ¢ tHe coated tablet comains
+
+-
+
+&
+
+( - ‘eaaming “wydcochioride P 18N mg
+
+<
+
+ol
+
+9%
+
+[~
+
+-
+
+su° veliGw wan 8x: 38, Red wor ovos
+
+L apegr Cerie ) P
+
+= -
+
+L ege As zcted by the physician.
+
+o -2 al med.sims sut of reach of chidees.
+
+LT
+
+Stcee protecied from moisture st 3
+
+b =
+
+Z temoeraiurs eot excecing 30°C.
+
+4
+
+L3
+
+-
+
+PO SR VA 4 )
+
+e8
+
+PR VAL T TR - e 12 L
+
+=
+
+1,
+
+. K &L VL W
+
+S v e Wt ARG AN
+
+= LU LT e, LW W,
+
+»
+
+Je
+
+o e 74 S BRI
+
+SR WOV
+
+canofi
+
+¥,
+
+A%
+
+ALSQrate way
+
+P
+
+-
+
+s‘r b o
+
+Faduwwnmwmummnmaupmmn,
+
+e
+
+FOR SALE WA, Y
+
+Cavs e muﬂ'
+
+ram
+
+hofn—-“m-r.tﬁhq
+
+H
+
+todtp oo ol kud Aur nde
+
+B (s Lucpes + ¥
+
+I3
+
+3 et
+
+
+-- EASYOCR   (373 chars) --
+Jicy 4फ t rexofenztine Hydrochloride labletsIP Allegra २JृM FOR SALE :H NEPA ZALY coat< taet contains ड् ^oenatne नYOachioride IR २९० mg + -u: !eto+ ४का BxX, Rdd ioi OXG^ है c za +amा AGreee tx rmscinn. # = r- Jlः r2 "isJK र् rezch of chicrel g ३= Strptetc e2lew moiatzixa ड्डू < Asv JःwJ z SALXGA Aiol ड्डै > - - Yr "tX;"  + L% x+;=.{ ईै 3  ठ = ड् ऊX = = r _ =२६ rex १8Um8 
+  saved: results/debug/text_branch/allegra-back/03_tesseract.txt
+  saved: results/debug/text_branch/allegra-back/04_easyocr.txt
+
+============ 3b. OCR stage — production path (engine='auto') ============
+took 0.88s   ran={'tesseract': True, 'easyocr': False}   backend=tesseract
+
+============ 4. Tokenize / n-grams (on tesseract_only for inspection) ============
+tokens (97): ['fexofenadine', 'hydrachioride', 'tablets', 'p', 'mg', 'gallegravse', 'sumfor', 'sale', 'm', 'nepal', 'omy', 'yoo', 'the', 'coated', 'tablet', 'comains', 'eaaming', 'wydcochioride', 'p', 'n', 'mgolsu', 'veligw', 'wan', 'x', 'red', 'wor', 'ovosl', 'apegr', 'cerie', 'p', 'l', 'ege', 'as', 'zcted', 'by', 'the', 'physiciano', 'al', 'medsims', 'sut']
+grams  (288): ['fexofenadine', 'hydrachioride', 'tablets', 'p', 'mg', 'gallegravse', 'sumfor', 'sale', 'm', 'nepal', 'omy', 'yoo', 'the', 'coated', 'tablet']...
+
+============ 5. MATCH stage — for each candidate text ============
+
+[tesseract_only]  chars=719  candidates=0  (0.02s)
+  (no match above min_ratio)
+
+[easyocr_only]  chars=373  candidates=1  (0.01s)
+  r001                  1.0000  allegra
+
+[auto_merged]  chars=719  candidates=0  (0.01s)
+  (no match above min_ratio)
+
+============ SUMMARY ============
+tesseract chars : 719
+easyocr chars   : 373
+auto backend    : tesseract
+tesseract_only   n_candidates= 0  best=0.0000
+easyocr_only     n_candidates= 1  best=1.0000
+auto_merged      n_candidates= 0  best=0.0000
+
+============ INTERMEDIATES SAVED ============
+folder: /home/sujal/Programming/Mediscan-2.0/results/debug/text_branch/allegra-back
+  00_original.jpg            (635.7 KB)
+  01_cropped.jpg             (680.0 KB)
+  02_adaptive.png            (53.4 KB)
+  02_bilateral.png           (72.0 KB)
+  02_ink_mask.png            (67.3 KB)
+  02_tophat.png              (88.2 KB)
+  03_tesseract.txt           (0.7 KB)
+  04_easyocr.txt             (0.4 KB)
+  run.log                    (0.0 KB)

@@ -4,36 +4,33 @@ categories:
   - Fever / Pain relief
   - Cough / Cold
   - Gastric / Antacid
-  - Antibiotic
   - Allergy
 
 ocr:
-  engine: tesseract
-  languages: [eng]
+  primary_engine: tesseract
+  secondary_engine: easyocr
   psm: 11
+  languages: [en, ne] # For EasyOCR
 
+  # Parallel micro-rotation voting (experimental)
+  parallel_voting:
+    enabled: false           # Set true to enable in pipeline
+    angles: [-10, -5, -3, 0, 3, 5, 10]  # Micro-rotations to test
+    variants: [flat, clahe, rgb]         # Variants to run at each angle
+    workers: 4                          # Parallel workers
+    min_conf: 0.10                      # Min OCR line confidence
+    hard_mode: false                    # Include adaptive variants
 
 preprocess:
   clahe: false
-  clip_limit: 2.5
   upscale: true
-  min_long_side: 1600   # upscale smaller images before OCR
-  deskew: true
+  min_long_side: 1600
   denoise: false
 
-upscale:
-  method: bicubic
-  min_long_side: 1600
-  max_long_side: 2400
-  max_scale: 3.0
-  sharpen:
-    enabled: true
-    amount: 0.6
-    sigma: 1.2
-  sr_models:
-    espcn: models/sr/ESPCN_x3.pb
-    edsr: models/sr/EDSR_x3.pb
-  sr_scale: 3
+matcher:
+  min_ratio: 80
+  min_len: 4
+  max_ngram: 3
 
 
 embedder:
@@ -45,22 +42,16 @@ fusion:
   w_text: 0.7
   w_img: 0.3
 
-
 decision:
-  min_score: 0.9         # confident tier, text-only, dev-tuned; re-tune after fusion
-  possible_score: 0.75   # shown as possible, never the final answer
-  min_margin: 0.1
-
-matcher:
-  min_ratio: 80
-  min_len: 4
-  max_ngram: 3
+  min_score: 0.90        # Threshold for confident
+  possible_score: 0.75   # Threshold for possible
+  min_margin: 0.10       # Gap required between #1 and #2
 
 
 paths:
+  reference_images: data/raw/real
+  products: data/products.csv
+  labels: data/labels.csv
   reference_db: data/reference_db.csv
-  index: data/index.npz
+  vision_embeddings: results/vision_embeddings.npz
   results: results
-
-front:
-  temperature: 0.07   # dev calibration: 0/21 open-set false accepts at 0.07, 5/21 at 0.05

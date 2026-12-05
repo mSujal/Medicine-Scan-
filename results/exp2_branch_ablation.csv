@@ -1,4 +1,0 @@
-mode,n,top1_argmax,confident,confident_wrong,possible,possible_wrong,abstain
-front,84,82,0,0,68,0,16
-fused,84,78,30,0,46,2,8
-text,21,13,7,0,7,1,7

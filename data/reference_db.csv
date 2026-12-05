@@ -6,16 +6,40 @@ ibuprofen,200 mg,fever,ibuprofen
 ibuprofen,400 mg,fever,ibuprofen
 ibuprofen,200 mg/5 ml,fever,ibuprofen
 aspirin,500 mg,fever,aspirin|acetylsalicylic acid
+etoricoxib,60 mg,fever,etoricoxib
+aceclofenac,100 mg,fever,aceclofenac
+nimesulide,100 mg,fever,nimesulide
+diclofenac,50 mg,fever,diclofenac|diclofenac sodium
+chlorzoxazone,250 mg,fever,chlorzoxazone
+trypsin-chymotrypsin,100 mg,fever,trypsin-chymotrypsin|trypsin chymotrypsin
 oxymetazoline,0.025 %,cold,oxymetazoline
 oxymetazoline,0.05 %,cold,oxymetazoline
-pheniramine,25 mg,cold,pheniramine
-pheniramine,50 mg,cold,pheniramine
-levocetirizine,5 mg,allergy,levocetirizine|levocetrizine
+pheniramine,25 mg,cold,pheniramine|pheniramine maleate
+pheniramine,50 mg,cold,pheniramine|pheniramine maleate
+chlorpheniramine,4 mg,cold,chlorpheniramine|chlorpheniramine maleate
+phenylephrine,5 mg,cold,phenylephrine|phenylephrine hcl|phenylephrine hydrochloride
+dextromethorphan,15 mg/5 ml,cold,dextromethorphan|dextromethorphan hbr|dextromethorphan hydrobromide
+terbutaline,1.25 mg/5 ml,cold,terbutaline|terbutaline sulphate
+bromhexine,2 mg/5 ml,cold,bromhexine|bromhexine hcl|bromhexine hydrochloride
+guaifenesin,50 mg/5 ml,cold,guaifenesin
+menthol,0.5 mg/5 ml,cold,menthol
+levocetirizine,5 mg,allergy,levocetirizine|levocetrizine|levocetirizine hydrochloride
+cetirizine,10 mg,allergy,cetirizine|cetirizine dihydrochloride
 fexofenadine,30 mg/5 ml,allergy,fexofenadine
 omeprazole,20 mg,gastric,omeprazole
+esomeprazole,20 mg,gastric,esomeprazole
+esomeprazole,40 mg,gastric,esomeprazole
+rabeprazole,20 mg,gastric,rabeprazole|rabeprazole sodium
+ranitidine,150 mg,gastric,ranitidine|ranitidine hydrochloride
+pantoprazole,40 mg,gastric,pantoprazole|pantoprazole sodium|pantoprazole sodium sesquihydrate
 domperidone,10 mg,gastric,domperidone
 ondansetron,2 mg,gastric,ondansetron
 ondansetron,4 mg,gastric,ondansetron
 metoclopramide,10 mg,gastric,metoclopramide
 hyoscine butylbromide,10 mg,gastric,hyoscine butylbromide
 hyoscine butylbromide,20 mg,gastric,hyoscine butylbromide
+loperamide,2 mg,out_of_scope,loperamide|loperamide hydrochloride
+povidone-iodine,1 % w/v,out_of_scope,povidone-iodine|povidone iodine
+methylcobalamin,1500 mcg,out_of_scope,methylcobalamin
+amoxicillin,500 mg,antibiotic,amoxicillin
+metronidazole,400 mg,antibiotic,metronidazole
