@@ -1,0 +1,7 @@
+category_id,display_name,description,supported
+fever_pain,fever / pain relief,"Painkillers, fever reducers, anti-inflammatory and muscle-relaxant combinations",True
+cough_cold,cough / cold,"Cough, cold, congestion, expectorants and bronchodilator cough syrups",True
+gastric_antacid,gastric / acidity,"Acidity, ulcers, nausea, indigestion, gut cramps, diarrhoea, constipation",True
+allergy,allergy,Antihistamines and allergic rhinitis drugs,True
+antibiotic,antibiotic (bacterial infection),"Antibacterials, including anti-TB and nitroimidazoles",True
+other,other (not supported yet),Recognised medicine outside the five supported categories,False

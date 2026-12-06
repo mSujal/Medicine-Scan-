@@ -47,11 +47,19 @@ def _read(reader, img: np.ndarray, min_conf: float) -> tuple[str, float]:
 def _run(reader, img, variant, rot, ocfg, cfg, ref_db) -> dict:
     rotated = np.ascontiguousarray(np.rot90(img, rot // 90)) if rot else img
     text, conf = _read(reader, rotated, ocfg.get("min_conf", 0.10))
-    comp = extract_composition(text, ref_db, cfg) if text else \
-        {"ingredients": [], "category": "unknown"}
+    if text:
+        comp = extract_composition(text, ref_db, cfg)
+    else:
+        comp = {"ingredients": [], "category": "unknown",
+                "scores": {}, "margins": {}, "evidence": {}, "partial_hint": []}
     return {
         "variant": variant, "rot": rot, "text": text, "conf": conf,
-        "ingredients": set(comp["ingredients"]), "category": comp["category"],
+        "ingredients": set(comp["ingredients"]),
+        "category": comp["category"],
+        "scores": comp.get("scores", {}),
+        "margins": comp.get("margins", {}),
+        "evidence": comp.get("evidence", {}),
+        "partial_hint": comp.get("partial_hint", []),
     }
 
 
@@ -109,6 +117,23 @@ def _select(runs: list[dict], ocfg: dict, ref_db) -> dict:
     final = set(best["ingredients"]) | {i for i, v in votes.items() if v >= min_votes}
     same = [r for r in runs if r["rot"] == best["rot"]]
     support = {i: sum(i in r["ingredients"] for r in same) / len(same) for i in final}
+
+    merged_scores: dict[str, float] = {}
+    merged_margins: dict[str, float] = {}
+    merged_evidence: dict[str, list[str]] = {}
+    merged_partial: list[str] = []
+    for r in same:
+        for i, s in r.get("scores", {}).items():
+            if s > merged_scores.get(i, 0.0):
+                merged_scores[i] = s
+                merged_evidence[i] = r["evidence"].get(i, [])
+        for i, m in r.get("margins", {}).items():
+            if m > merged_margins.get(i, 0.0):
+                merged_margins[i] = m
+        for h in r.get("partial_hint", []):
+            if h not in merged_partial:
+                merged_partial.append(h)
+
     return {
         "support": support,
         "ocr_conf": best["conf"],
@@ -117,56 +142,114 @@ def _select(runs: list[dict], ocfg: dict, ref_db) -> dict:
         "raw_text": best["text"],
         "backend": f"easyocr ({best['variant']}, rot {best['rot']}°, "
                    f"{len(runs)} runs)",
+        "scores": {i: merged_scores[i] for i in final if i in merged_scores},
+        "margins": {i: merged_margins[i] for i in final if i in merged_margins},
+        "evidence": {i: merged_evidence[i] for i in final if i in merged_evidence},
+        "partial_hint": merged_partial,
     }
 
 
 def extract_text(img: Image.Image | list[Image.Image], cfg: dict, ref_db) -> dict:
-    ocfg = cfg.get("ocr", {})
+    ocfg = (cfg or {}).get("ocr") or {}
     reader = get_easyocr_reader(ocfg.get("languages", ["en"]))
 
-    rgb, info = prepare_foil(img)
-    print(f"  [prep] crop_found={info['crop_found']} glare={info['glare']*100:.1f}% "
-          f"frame={info['frame_index']} size={rgb.shape[1]}x{rgb.shape[0]}")
+    frames = list(img) if isinstance(img, (list, tuple)) else [img]
+    per_image: list[dict] = []
+    all_ingredients: set[str] = set()
+    merged_support: dict[str, float] = {}
+    merged_scores: dict[str, float] = {}
+    merged_margins: dict[str, float] = {}
+    merged_evidence: dict[str, list[str]] = {}
+    merged_partial: list[str] = []
+    combined_raw: list[str] = []
+    backend_bits: list[str] = []
+    worst_glare = 0.0
+    any_crop = False
+    sharpness_acc = 0.0
 
-    runs = _collect(reader, get_ocr_variants(rgb), ocfg, cfg, ref_db)
-    out = _select(runs, ocfg, ref_db)
-    out.update(crop_found=info["crop_found"], glare=info["glare"],
-               sharpness=info["sharpness"])
-    return out
+    for frame in frames:
+        rgb, info = prepare_foil(frame)
+        print(f"  [prep] crop_found={info['crop_found']} glare={info['glare']*100:.1f}% "
+              f"frame={info['frame_index']} size={rgb.shape[1]}x{rgb.shape[0]}")
+
+        runs = _collect(reader, get_ocr_variants(rgb), ocfg, cfg, ref_db)
+        out = _select(runs, ocfg, ref_db)
+        per_image.append(out)
+        all_ingredients.update(out["ingredients"])
+        for i, s in out["support"].items():
+            merged_support[i] = max(merged_support.get(i, 0.0), s)
+        for i, s in out.get("scores", {}).items():
+            merged_scores[i] = max(merged_scores.get(i, 0.0), s)
+        for i, m in out.get("margins", {}).items():
+            merged_margins[i] = max(merged_margins.get(i, 0.0), m)
+        for i, ev in out.get("evidence", {}).items():
+            if i not in merged_evidence or (ev and len(ev[0]) > len(merged_evidence[i][0] if merged_evidence[i] else "")):
+                merged_evidence[i] = ev
+        for h in out.get("partial_hint", []):
+            if h not in merged_partial:
+                merged_partial.append(h)
+        combined_raw.append(out["raw_text"])
+        backend_bits.append(out["backend"])
+        worst_glare = max(worst_glare, info["glare"])
+        any_crop = any_crop or info["crop_found"]
+        sharpness_acc += info["sharpness"]
+
+    n = max(1, len(frames))
+    return {
+        "ingredients": sorted(all_ingredients),
+        "category": _category_for(all_ingredients, ref_db, "unknown"),
+        "support": merged_support,
+        "ocr_conf": (sum(r["ocr_conf"] for r in per_image) / n) if per_image else 0.0,
+        "raw_text": " ".join(t for t in combined_raw if t),
+        "backend": f"easyocr ({len(frames)} frame(s), merged)",
+        "scores": merged_scores,
+        "margins": merged_margins,
+        "evidence": merged_evidence,
+        "partial_hint": merged_partial,
+        "per_image": per_image,
+        "crop_found": any_crop,
+        "glare": worst_glare,
+        "sharpness": sharpness_acc / n,
+    }
 
 
 def extract_raw_text(img: Image.Image | list[Image.Image], cfg: dict,
                      engine: str = "auto") -> dict:
-    ocfg = cfg.get("ocr", {})
+    ocfg = (cfg or {}).get("ocr") or {}
     reader = get_easyocr_reader(ocfg.get("languages", ["en"]))
-
-    rgb, info = prepare_foil(img)
-    variants = get_ocr_variants(rgb)
-    variants.update(get_hard_variants(variants["flat"]))
-
-    rots = list(ocfg.get("rotations", [0, 90, 180, 270]))
-    min_conf = ocfg.get("min_conf", 0.10)
-    flat_runs = {r: _read(reader, np.ascontiguousarray(np.rot90(variants["flat"], r // 90)),
-                          min_conf) for r in rots}
-    best_rot = max(flat_runs, key=lambda r: len(flat_runs[r][0]) * flat_runs[r][1])
-
-    per_variant = {}
-    for name, v in variants.items():
-        if name == "flat":
-            per_variant[name] = flat_runs[best_rot][0]
-        else:
+    frames = list(img) if isinstance(img, (list, tuple)) else [img]
+    joined_parts = []
+    deskewed = None
+    first_variants: dict = {}
+    first_by_variant: dict = {}
+    for frame_index, frame in enumerate(frames):
+        rgb, info = prepare_foil(frame)
+        variants = get_ocr_variants(rgb)
+        variants.update(get_hard_variants(variants["flat"]))
+        rots = list(ocfg.get("rotations", [0, 90, 180, 270]))
+        min_conf = ocfg.get("min_conf", 0.10)
+        flat_runs = {r: _read(reader, np.ascontiguousarray(np.rot90(variants["flat"], r // 90)),
+                              min_conf) for r in rots}
+        best_rot = max(flat_runs, key=lambda r: len(flat_runs[r][0]) * flat_runs[r][1])
+        per_variant = {"flat": flat_runs[best_rot][0]}
+        for name, v in variants.items():
+            if name == "flat":
+                continue
             rotated = np.ascontiguousarray(np.rot90(v, best_rot // 90))
             per_variant[name] = _read(reader, rotated, min_conf)[0]
-
-    joined = " ".join(t for t in per_variant.values() if t)
+        if frame_index == 0:
+            deskewed, first_variants, first_by_variant = rgb, variants, per_variant
+        joined_parts.append(" ".join(t for t in per_variant.values() if t))
+    joined = " ".join(t for t in joined_parts if t)
     return {
         "easyocr": joined,
         "paddleocr": "",
         "text": joined,
         "backend": "easyocr",
         "ran": ["easyocr"],
-        "best_rotation": best_rot,
-        "deskewed": rgb,
-        "variants": variants,
-        "easyocr_by_variant": per_variant,
+        "best_rotation": 0,
+        "per_variant": {},
+        "deskewed": deskewed,
+        "variants": first_variants,
+        "easyocr_by_variant": first_by_variant,
     }

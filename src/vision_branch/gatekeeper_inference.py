@@ -1,26 +1,36 @@
+from __future__ import annotations
+
+from pathlib import Path
+
 import torch
-from torchvision import transforms
 from PIL import Image
+
+from src.config import load_config, resolve_path
 from src.vision_branch.gatekeeper import GatekeeperModel
+from src.vision_branch.loading import device, load_model as load_cached_model
+from src.vision_branch.transforms import image_to_tensor
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+LABELS = {0: "front", 1: "back", 2: "not_medicine"}
+TRAIN_HINT = "Train it first: python -m scripts.train_gatekeeper"
 
-model = GatekeeperModel().to(device)
-try:
-    model.load_state_dict(torch.load("results/gatekeeper.pth", map_location=device))
-    model.eval()
-except FileNotFoundError:
-    print("WARNING: results/gatekeeper.pth not found.")
 
-transform = transforms.Compose([
-    transforms.Resize(256), transforms.CenterCrop(224), transforms.ToTensor(),
-    transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225]),
-])
+def load_model(path: str | Path | None = None, cfg: dict | None = None) -> GatekeeperModel:
+    if path is None:
+        cfg = cfg if cfg is not None else load_config()
+        path = resolve_path(cfg, "gatekeeper_model")
+    return load_cached_model(path, lambda: GatekeeperModel(pretrained=False),
+                             "Gatekeeper weights", TRAIN_HINT)
+
+
+def classify_with_confidence(img: Image.Image,
+                             model: GatekeeperModel | None = None) -> tuple[int, float]:
+    model = model if model is not None else load_model()
+    x = image_to_tensor(img, autocrop=False).unsqueeze(0).to(device)
+    with torch.no_grad():
+        probs = torch.softmax(model(x), dim=1)[0]
+    label = int(torch.argmax(probs).item())
+    return label, float(probs[label].item())
 
 
 def classify_image_side(img: Image.Image) -> int:
-    img_tensor = transform(img).unsqueeze(0).to(device)
-    with torch.no_grad():
-        logits = model(img_tensor)
-        prediction = torch.argmax(logits, dim=1).item()
-    return prediction
+    return classify_with_confidence(img)[0]

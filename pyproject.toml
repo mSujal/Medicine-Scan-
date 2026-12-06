@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mediscan"
+version = "0.1.0"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["src*", "scripts*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+# test_ocr.py, test_siamese.py and test_gatekeeper.py are CLI harnesses, not pytest
+# modules; they are imported on collection but contain no test functions.
+addopts = "-ra"
+filterwarnings = ["ignore::DeprecationWarning"]

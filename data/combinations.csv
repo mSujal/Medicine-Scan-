@@ -1,0 +1,442 @@
+combination_key,ingredients,n_products,primary_usage,all_usage,includes_unsupported_component,example_brands,common_strengths,label_source,needs_review,review_reason
+aceclofenac+paracetamol,aceclofenac + paracetamol,6422,fever_pain,fever_pain,False,ace|acepar|afenak,100mg+325mg|100mg+500mg,derived_from_ingredients,False,
+amoxicillin+clavulanic acid,amoxicillin + clavulanic acid,5188,antibiotic,antibiotic,False,trimox cv|advent|cledomox,500mg+125mg|200mg+28.5mg,derived_from_ingredients,False,
+levocetirizine+montelukast,levocetirizine + montelukast,3592,allergy,allergy,False,conimont l|l montus|alzero m,5mg+10mg|2.5mg+4mg,derived_from_ingredients,False,
+domperidone+rabeprazole,domperidone + rabeprazole,3296,gastric_antacid,gastric_antacid,False,rabesym d|asidita|adirab d,30mg+20mg|10mg+20mg,derived_from_ingredients,False,
+domperidone+pantoprazole,domperidone + pantoprazole,2858,gastric_antacid,gastric_antacid,False,dompan|inpan d|abipan-dsr,30mg+40mg|10mg+40mg,derived_from_ingredients,False,
+ofloxacin+ornidazole,ofloxacin + ornidazole,2545,antibiotic,antibiotic,False,offer oz|a flox|inflox oz,200mg+500mg|50mg+125mg,derived_from_ingredients,False,
+diclofenac+paracetamol,diclofenac + paracetamol,2021,fever_pain,fever_pain,False,defenac p|activa p|d fresh,50mg+325mg|50mg+500mg,derived_from_ingredients,False,
+nimesulide+paracetamol,nimesulide + paracetamol,1946,fever_pain,fever_pain,False,bestogesic|denim p|nimol,100mg+325mg|100mg+500mg,derived_from_ingredients,False,
+cefixime+ofloxacin,cefixime + ofloxacin,1571,antibiotic,antibiotic,False,cefolac-o|cefo|cefitoss of,200mg+200mg|50mg+50mg,derived_from_ingredients,False,
+chlorpheniramine+phenylephrine,chlorpheniramine + phenylephrine,1387,cough_cold,allergy;cough_cold,False,ambrolite d|alex|asthakind-dx,2mg/5ml+5mg/5ml|2mg+5mg,derived_from_ingredients,True,components span categories
+cefpodoxime+clavulanic acid,cefpodoxime + clavulanic acid,1349,antibiotic,antibiotic,False,cepodem xp|cefoclav|monocef-o cv,200mg+125mg|50mg+31.25mg,derived_from_ingredients,False,
+ambroxol+guaifenesin,ambroxol + guaifenesin,1266,cough_cold,cough_cold,False,cuflift|m-solvin|respinil,15mg/5ml+50mg/5ml|15mg+50mg,derived_from_ingredients,False,
+levosulpiride+rabeprazole,levosulpiride + rabeprazole,1234,gastric_antacid,gastric_antacid,False,rekool-l|rablet l|rabonik,75mg+20mg|75mg+40mg,derived_from_ingredients,False,
+aceclofenac+thiocolchicoside,aceclofenac + thiocolchicoside,1233,fever_pain,fever_pain,False,zerodol th|xpain|asnac th,100mg+4mg|100mg+8mg,derived_from_ingredients,False,
+domperidone+omeprazole,domperidone + omeprazole,1143,gastric_antacid,gastric_antacid,False,ome d|adom|arozole d,10mg+20mg|30mg+20mg,derived_from_ingredients,False,
+cefixime+lactobacillus,cefixime + lactobacillus,1005,antibiotic,antibiotic;gastric_antacid,False,lafix|cefxi o|bevocef,200mg+60millionspores|200mg+2.5billionspores,derived_from_ingredients,True,components span categories
+diclofenac+serratiopeptidase,diclofenac + serratiopeptidase,998,fever_pain,fever_pain,False,triwin|biozobid|croser-d,50mg+10mg|50mg+15mg,derived_from_ingredients,True,low-confidence component: serratiopeptidase
+chlorpheniramine+paracetamol,chlorpheniramine + paracetamol,968,cough_cold,allergy;cough_cold;fever_pain,False,febrex|wikoryl|albicold,2mg/5ml+250mg/5ml|2mg+250mg,derived_from_ingredients,True,components span categories
+chlorzoxazone+diclofenac,chlorzoxazone + diclofenac,956,fever_pain,fever_pain,False,cip-zox|clotak mr|depgesic mr,250mg+50mg|500mg+50mg,derived_from_ingredients,False,
+bromelain+trypsin,bromelain + trypsin,956,fever_pain,fever_pain,False,debrilyse|enzomac|enzoheal,90mg+48mg|180mg+96mg,derived_from_ingredients,True,"low-confidence component: bromelain,trypsin"
+mefenamic acid+paracetamol,mefenamic acid + paracetamol,903,fever_pain,fever_pain,False,mefkind|mef p|mifer,50mg+125mg|100mg+250mg,derived_from_ingredients,False,
+cefixime+clavulanic acid,cefixime + clavulanic acid,872,antibiotic,antibiotic,False,zifi cv|kefclav|sifizaim cv,200mg+125mg|50mg+31.25mg,derived_from_ingredients,False,
+ambroxol+levosalbutamol,ambroxol + levosalbutamol,843,cough_cold,cough_cold,False,brozeet-ls|cheston ls|exil ls,30mg/5ml+1mg/5ml|30mg+1mg,derived_from_ingredients,False,
+cyproheptadine+tricholine citrate,cyproheptadine + tricholine citrate,792,allergy,allergy,True,kemlactin|apitop|cypon g,2mg+275mg|2mg/5ml+275mg/5ml,derived_from_ingredients,False,
+drotaverine+mefenamic acid,drotaverine + mefenamic acid,791,gastric_antacid,gastric_antacid;fever_pain,False,dot m|drotamef|spasmic,80mg+250mg|40mg+250mg,derived_from_ingredients,True,components span categories
+fexofenadine+montelukast,fexofenadine + montelukast,783,allergy,allergy,False,vitaresp fx|spiromont-f|delpodine m,120mg+10mg|60mg/5ml+4mg/5ml,derived_from_ingredients,False,
+paracetamol+tramadol,paracetamol + tramadol,738,fever_pain,fever_pain,False,tramacet|aksitram ef|dolospan p,325mg+37.5mg|500mg+50mg,derived_from_ingredients,False,
+domperidone+esomeprazole,domperidone + esomeprazole,571,gastric_antacid,gastric_antacid,False,esofit d|esomac d|esoz d,30mg+40mg|30mg+20mg,derived_from_ingredients,False,
+etoricoxib+thiocolchicoside,etoricoxib + thiocolchicoside,562,fever_pain,fever_pain,False,bixitor th|coxitif th|coxy th,60mg+4mg|60mg+8mg,derived_from_ingredients,False,
+doxylamine+vitamin b6,doxylamine + vitamin b6,559,cough_cold,cough_cold,True,doxinate|goodmorn|doxyla,10mg+pyridoxine|20mg+pyridoxine,derived_from_ingredients,True,low-confidence component: doxylamine
+magaldrate+simethicone,magaldrate + simethicone,553,gastric_antacid,gastric_antacid,False,ulgel|aedicool|joecool,400mg+20mg|480mg+20mg,derived_from_ingredients,False,
+oxetacaine+sucralfate,oxetacaine + sucralfate,541,gastric_antacid,gastric_antacid,False,gemfate |sufate o|s fate,20mg+1000mg|10mg+1000mg,derived_from_ingredients,False,
+bromhexine+guaifenesin,bromhexine + guaifenesin,511,cough_cold,cough_cold,False,bronex|bycof|brotasin,4mg+50mg|2mg/5ml+50mg/5ml,derived_from_ingredients,False,
+cetirizine+paracetamol,cetirizine + paracetamol,499,allergy,allergy;fever_pain,False,cheston cold|cold|kolq,5mg+325mg|5mg+500mg,derived_from_ingredients,True,components span categories
+azithromycin+cefixime,azithromycin + cefixime,489,antibiotic,antibiotic,False,cefo a-z|cefcol az|tanfix-az,250mg+200mg|100mg/5ml+50mg/5ml,derived_from_ingredients,False,
+ambroxol+levocetirizine,ambroxol + levocetirizine,485,allergy,cough_cold;allergy,False,albicet am|voxol a|amicet,60mg+5mg|75mg+5mg,derived_from_ingredients,True,components span categories
+aspirin+rosuvastatin,aspirin + rosuvastatin,483,fever_pain,fever_pain,True,rosycap-gold|rosycap-asp|rosloy asp,75mg+10mg|75mg+20mg,derived_from_ingredients,False,
+dicyclomine+mefenamic acid,dicyclomine + mefenamic acid,478,gastric_antacid,gastric_antacid;fever_pain,False,colispas|anglospas|drivemef,10mg+250mg|20mg+250mg,derived_from_ingredients,True,components span categories
+ciprofloxacin+tinidazole,ciprofloxacin + tinidazole,436,antibiotic,antibiotic,False,acipro tz|gastrogyl|veecin,500mg+600mg|250mg+300mg,derived_from_ingredients,False,
+cefuroxime+clavulanic acid,cefuroxime + clavulanic acid,395,antibiotic,antibiotic,False,bigcef-cv|binex cv|covatil cv,500mg+125mg|250mg+125mg,derived_from_ingredients,False,
+ibuprofen+paracetamol,ibuprofen + paracetamol,394,fever_pain,fever_pain,False,ibucon|fenceta|aciflam,400mg+325mg|400mg+500mg,derived_from_ingredients,False,
+amoxicillin+dicloxacillin,amoxicillin + dicloxacillin,393,antibiotic,antibiotic,False,edomox c|fabilox|fmx d,250mg+250mg|125mg+125mg,derived_from_ingredients,False,
+amoxicillin+cloxacillin,amoxicillin + cloxacillin,375,antibiotic,antibiotic,False,nodimox|augmentox|blumox xl,250mg+250mg|125mg+125mg,derived_from_ingredients,False,
+metronidazole+ofloxacin,metronidazole + ofloxacin,362,antibiotic,antibiotic,False,agroflox m|flo flox|juflox m,120mg+50mg|100mg+50mg,derived_from_ingredients,False,
+mefenamic acid+tranexamic acid,mefenamic acid + tranexamic acid,358,fever_pain,fever_pain,True,abdotic|agretax mf|amic t,250mg+500mg|na+na,derived_from_ingredients,False,
+chlorpheniramine+dextromethorphan,chlorpheniramine + dextromethorphan,325,cough_cold,allergy;cough_cold,False,solvin cough|zerotuss-d|ambrodil-d,2mg+10mg|2mg/5ml+10mg/5ml,derived_from_ingredients,True,components span categories
+itopride+rabeprazole,itopride + rabeprazole,305,gastric_antacid,gastric_antacid,False,rabepride|arorab it|aciflux,150mg+20mg|40mg+20mg,derived_from_ingredients,False,
+caffeine+diphenhydramine,caffeine + diphenhydramine,298,cough_cold,fever_pain;allergy;cough_cold,False,excold|ig cold|anti cold,30mg+25mg|25mg+25mg,derived_from_ingredients,True,components span categories; low-confidence component: caffeine
+lornoxicam+paracetamol,lornoxicam + paracetamol,263,fever_pain,fever_pain,False,curio|indloxp|lorsaid p,8mg+325mg|8mg+500mg,derived_from_ingredients,False,
+dicyclomine+paracetamol,dicyclomine + paracetamol,258,gastric_antacid,gastric_antacid;fever_pain,False,medispas|ambrospas|biospas,20mg+500mg|20mg+325mg,derived_from_ingredients,True,components span categories
+levofloxacin+ornidazole,levofloxacin + ornidazole,255,antibiotic,antibiotic,False,l-cin oz|arivo-oz|cureflox oz,250mg+500mg|125mg+125mg,derived_from_ingredients,False,
+cefpodoxime+ofloxacin,cefpodoxime + ofloxacin,251,antibiotic,antibiotic,False,cefporis o|fospod of|macpod o,200mg+200mg|100mg+100mg,derived_from_ingredients,False,
+aceclofenac+rabeprazole,aceclofenac + rabeprazole,231,gastric_antacid,fever_pain;gastric_antacid,False,altraday|ace-proxyvon|algesia,200mg+20mg|100mg+20mg,derived_from_ingredients,True,components span categories
+caffeine+chlorpheniramine,caffeine + chlorpheniramine,229,cough_cold,fever_pain;allergy;cough_cold,False,coldaid|coldarest|almolet,30mg+2mg|30mg+4mg,derived_from_ingredients,True,components span categories; low-confidence component: caffeine
+etoricoxib+paracetamol,etoricoxib + paracetamol,223,fever_pain,fever_pain,False,etoflam-p|alcoxia-p|auxib p,60mg+325mg|60mg+500mg,derived_from_ingredients,False,
+ofloxacin+tinidazole,ofloxacin + tinidazole,217,antibiotic,antibiotic,False,oflo tz|bestoflox tz|bulldose tz,200mg+600mg|50mg+150mg,derived_from_ingredients,False,
+norfloxacin+tinidazole,norfloxacin + tinidazole,213,antibiotic,antibiotic,False,nortini|tiniflox|t flox,400mg+600mg|100mg+100mg,derived_from_ingredients,False,
+isoniazid+rifampicin,isoniazid + rifampicin,208,antibiotic,antibiotic,False,vicox|scc|r-cinex,300mg+450mg|75mg+150mg,derived_from_ingredients,False,
+caffeine+cetirizine,caffeine + cetirizine,204,allergy,fever_pain;allergy,False,quick action|azicold|albicold n,25mg+5mg|30mg+5mg,derived_from_ingredients,True,components span categories; low-confidence component: caffeine
+cinnarizine+domperidone,cinnarizine + domperidone,201,gastric_antacid,gastric_antacid,True,domcin|cindom|rhizan d,20mg+15mg|20mg+10mg,derived_from_ingredients,False,
+aspirin+atorvastatin,aspirin + atorvastatin,197,fever_pain,fever_pain,True,atromend-as|ecosprin gold|jovastatin ap,75mg+10mg|75mg+20mg,derived_from_ingredients,False,
+guaifenesin+terbutaline,guaifenesin + terbutaline,192,cough_cold,cough_cold,False,terpect|asmazed|broncorex expectorant,50mg+1.25mg|100mg+2.5mg,derived_from_ingredients,False,
+nimesulide+serratiopeptidase,nimesulide + serratiopeptidase,191,fever_pain,fever_pain,False,alser n|bay serra|croser-n,100mg+15mg|100mg+10mg,derived_from_ingredients,True,low-confidence component: serratiopeptidase
+aspirin+clopidogrel,aspirin + clopidogrel,187,fever_pain,fever_pain,True,clodrel|abclopid a|antiban asp,75mg+75mg|150mg+75mg,derived_from_ingredients,False,
+cefixime+ornidazole,cefixime + ornidazole,186,antibiotic,antibiotic,False,fiximax oz|aelxim-oz|anaxime-oz,200mg+500mg|50mg/5ml+125mg/5ml,derived_from_ingredients,False,
+ampicillin+cloxacillin,ampicillin + cloxacillin,174,antibiotic,antibiotic,False,duoclox|ampoxin|baciclox,250mg+250mg|125mg+125mg,derived_from_ingredients,False,
+domperidone+paracetamol,domperidone + paracetamol,171,gastric_antacid,gastric_antacid;fever_pain,False,betadom p|dompar|dmp,10mg+325mg|10mg+500mg,derived_from_ingredients,True,components span categories
+levosulpiride+pantoprazole,levosulpiride + pantoprazole,163,gastric_antacid,gastric_antacid,False,panido l|aciban l|antop-lsr,75mg+40mg|75mg+20mg,derived_from_ingredients,False,
+doxycycline+lactobacillus,doxycycline + lactobacillus,161,antibiotic,antibiotic;gastric_antacid,False,doxberry lb|adoxy lb|a doxid,100mg+5billionspores|100mg+60millionspores,derived_from_ingredients,True,components span categories
+esomeprazole+levosulpiride,esomeprazole + levosulpiride,152,gastric_antacid,gastric_antacid,False,ageflux olx|adyom ls|actipraz lxr,40mg+75mg|20mg+75mg,derived_from_ingredients,False,
+paracetamol+phenylpropanolamine,paracetamol + phenylpropanolamine,148,cough_cold,fever_pain;cough_cold,False,actin cold|bycold|coldant,500mg+25mg|na+na,derived_from_ingredients,True,components span categories
+chlordiazepoxide+clidinium,chlordiazepoxide + clidinium,147,gastric_antacid,gastric_antacid,True,cromide|colipam|chlosan,5mg+2.5mg|10mg+2.5mg,derived_from_ingredients,False,
+amoxicillin+lactobacillus,amoxicillin + lactobacillus,137,antibiotic,antibiotic;gastric_antacid,False,lactomox|fanmox|amox lb,500mg+60millionspores|250mg+60millionspores,derived_from_ingredients,True,components span categories
+chlorpheniramine+codeine,chlorpheniramine + codeine,137,cough_cold,allergy;cough_cold;fever_pain,False,cozin|codyl|exiplon,4mg+10mg|4mg/5ml+10mg/5ml,derived_from_ingredients,True,components span categories
+metronidazole+norfloxacin,metronidazole + norfloxacin,134,antibiotic,antibiotic,False,floxagyl|m cid|bacigyl-n,100mg+100mg|100mg/5ml+100mg/5ml,derived_from_ingredients,False,
+caffeine+paracetamol,caffeine + paracetamol,133,fever_pain,fever_pain,False,lemolate|d cold|dolopar,30mg+325mg|30mg+500mg,derived_from_ingredients,True,low-confidence component: caffeine
+sulfamethoxazole+trimethoprim,sulfamethoxazole + trimethoprim,132,antibiotic,antibiotic,False,wypal|bioprim|fortrim,800mg+160mg|200mg+40mg,derived_from_ingredients,False,
+ambroxol+cetirizine,ambroxol + cetirizine,132,allergy,cough_cold;allergy,False,hicet-ax|amcold|alday ag,60mg+5mg|30mg/5ml+2.5mg/5ml,derived_from_ingredients,True,components span categories
+domperidone+naproxen,domperidone + naproxen,125,gastric_antacid,gastric_antacid;fever_pain,False,auxen d|comig|domstal np,10mg+500mg|10mg+250mg,derived_from_ingredients,True,components span categories
+aceclofenac+drotaverine,aceclofenac + drotaverine,122,gastric_antacid,fever_pain;gastric_antacid,False,aceclo spas|aldigesic spas|alcinac spas,100mg+80mg|na+na,derived_from_ingredients,True,components span categories
+levocetirizine+phenylephrine,levocetirizine + phenylephrine,112,allergy,allergy;cough_cold,False,febrex lp|histarest|levocet-d,5mg+5mg|5mg+10mg,derived_from_ingredients,True,components span categories
+nimesulide+tizanidine,nimesulide + tizanidine,112,fever_pain,fever_pain,False,anal|apsonim t|acinimide,100mg+2mg|200mg+2mg,derived_from_ingredients,False,
+bilastine+montelukast,bilastine + montelukast,108,allergy,allergy,False,bilasure m|bilazap m|bilafav m,20mg+10mg|10mg/5ml+4mg/5ml,derived_from_ingredients,False,
+liquid paraffin+sodium picosulfate,liquid paraffin + sodium picosulfate,97,gastric_antacid,gastric_antacid,False,consticool|piclin|avolax,1.25ml+3.33mg|1.25mg/5ml+3.33mg/5ml,derived_from_ingredients,False,
+chlorpheniramine+phenylpropanolamine,chlorpheniramine + phenylpropanolamine,96,cough_cold,allergy;cough_cold,False,tritus|libitus |triatussic,2mg+12.5mg|na+na,derived_from_ingredients,True,components span categories
+acebrophylline+acetylcysteine,acebrophylline + acetylcysteine,94,cough_cold,cough_cold,False,abiways|ergoflo n|mucinac ab,100mg+600mg|100mg+60mg,derived_from_ingredients,False,
+azithromycin+lactic acid bacillus,azithromycin + lactic acid bacillus,94,antibiotic,antibiotic;gastric_antacid,False,azican lb|azicepta|azirop-lb,500mg+60millionspores|250mg+60millionspores,derived_from_ingredients,True,components span categories
+bromhexine+terbutaline,bromhexine + terbutaline,87,cough_cold,cough_cold,False,grilinctus-bm|etoxin b|limacure ex,2mg+1.25mg|4mg+1.25mg,derived_from_ingredients,False,
+aceclofenac+serratiopeptidase,aceclofenac + serratiopeptidase,84,fever_pain,fever_pain,False,acimol-sp|acepar s|acenac s,100mg+15mg|100mg+10mg,derived_from_ingredients,True,low-confidence component: serratiopeptidase
+nitazoxanide+ofloxacin,nitazoxanide + ofloxacin,83,antibiotic,antibiotic,True,bestoflox n|bacter nz|emflox nt,500mg+200mg|100mg+50mg,derived_from_ingredients,False,
+paracetamol+promethazine,paracetamol + promethazine,80,allergy,fever_pain;allergy,False,admol|endol|febrinil p,125mg/5ml+5mg/5ml|125mg+5mg,derived_from_ingredients,True,components span categories
+aluminium hydroxide+oxetacaine,aluminium hydroxide + oxetacaine,79,gastric_antacid,gastric_antacid,False,diovol-la|ulpane gel|albicaine,0.291mg/5ml+10mg/5ml|291mg+10mg,derived_from_ingredients,False,
+bromhexine+chlorpheniramine,bromhexine + chlorpheniramine,77,cough_cold,cough_cold;allergy,False,dm|kuff q|rem cc,8mg+2mg|4mg+2mg,derived_from_ingredients,True,components span categories
+ammonium chloride+sodium citrate,ammonium chloride + sodium citrate,76,cough_cold,cough_cold,True,zenadryl|ascotus|anadryl,138mg/5ml+57.03mg/5ml|138mg+57.03mg,derived_from_ingredients,False,
+doxofylline+montelukast,doxofylline + montelukast,76,allergy,cough_cold;allergy,False,doxofit m|doxofly m|adoxo m,400mg+10mg|800mg+10mg,derived_from_ingredients,True,components span categories
+bromhexine+salbutamol,bromhexine + salbutamol,71,cough_cold,cough_cold,False,ventilate|decoril|edvent bm,na+na|8mg+2mg,derived_from_ingredients,False,
+clindamycin+clotrimazole,clindamycin + clotrimazole,70,antibiotic,antibiotic,True,clenol lb|alvi|anich,100mg+200mg|100mg+100mg,derived_from_ingredients,False,
+cefixime+dicloxacillin,cefixime + dicloxacillin,70,antibiotic,antibiotic,False,si fixim|mahacef-xl|topcef,200mg+500mg|100mg+500mg,derived_from_ingredients,False,
+rutoside+trypsin,rutoside + trypsin,69,fever_pain,fever_pain,True,aceliv|alzibit-forte|albigesic,100mg+48mg|200mg+96mg,derived_from_ingredients,True,low-confidence component: trypsin
+domperidone+ranitidine,domperidone + ranitidine,69,gastric_antacid,gastric_antacid,False,accurate|acidom|andom,10mg+150mg|na+na,derived_from_ingredients,False,
+ammonium chloride+chlorpheniramine,ammonium chloride + chlorpheniramine,69,cough_cold,cough_cold;allergy,False,kufnil-d|amotus|avicof,60mg/5ml+2.5mg/5ml|60mg+2.5mg,derived_from_ingredients,True,components span categories
+aluminium hydroxide+magnesium,aluminium hydroxide + magnesium,65,gastric_antacid,gastric_antacid,True,goacid|gelonorm mps|disogel,250mg+250mg|200mg+200mg,derived_from_ingredients,False,
+isoniazid+pyrazinamide,isoniazid + pyrazinamide,62,antibiotic,antibiotic,False,rhz|akurit z|binex z,150mg+750mg|150mg+100mg,derived_from_ingredients,False,
+furazolidone+metronidazole,furazolidone + metronidazole,60,antibiotic,antibiotic,False,amcidal|aristogyl-f|agyl f,30mg/5ml+100mg/5ml|30mg+100mg,derived_from_ingredients,False,
+amoxicillin+bromhexine,amoxicillin + bromhexine,60,antibiotic,antibiotic;cough_cold,False,bromolin|moxbro|mycocin,250mg+8mg|500mg+8mg,derived_from_ingredients,True,components span categories
+etodolac+paracetamol,etodolac + paracetamol,58,fever_pain,fever_pain,False,atodac-p|a tios|diasdac,400mg+325mg|400mg+500mg,derived_from_ingredients,False,
+diclofenac+thiocolchicoside,diclofenac + thiocolchicoside,58,fever_pain,fever_pain,False,dynapar mr|diclogesic th|d pain,50mg+4mg|50mg+8mg,derived_from_ingredients,False,
+itopride+pantoprazole,itopride + pantoprazole,57,gastric_antacid,gastric_antacid,False,alizol-ip|amalzol-it|avtop i,150mg+40mg|na+na,derived_from_ingredients,False,
+acetylcysteine+taurine,acetylcysteine + taurine,57,cough_cold,cough_cold,True,alcysta|acestine t|aceta n,150mg+500mg|300mg+500mg,derived_from_ingredients,False,
+etodolac+thiocolchicoside,etodolac + thiocolchicoside,56,fever_pain,fever_pain,False,etova-mr|etogesic mr|etodor-mr,400mg+4mg|400mg+8mg,derived_from_ingredients,False,
+flavoxate+ofloxacin,flavoxate + ofloxacin,55,antibiotic,antibiotic,True,azoflox uti|anviflox ut|bladospas-o,200mg+200mg,derived_from_ingredients,False,
+bromhexine+dextromethorphan,bromhexine + dextromethorphan,53,cough_cold,cough_cold,False,aa ha|kufstil|leekuf,4mg+5mg|na+na,derived_from_ingredients,False,
+lactobacillus+ofloxacin,lactobacillus + ofloxacin,53,antibiotic,gastric_antacid;antibiotic,False,oflab|zantof lb|a flox,60millionspores+200mg|120millionspores+200mg,derived_from_ingredients,True,components span categories
+diclofenac+metaxalone,diclofenac + metaxalone,53,fever_pain,fever_pain,False,axant|albiflex|bac-ace,50mg+400mg,derived_from_ingredients,False,
+ammonium chloride+bromhexine,ammonium chloride + bromhexine,50,cough_cold,cough_cold,False,cofhist|coughex-dm|leekof,50mg/5ml+4mg/5ml|50mg+4mg,derived_from_ingredients,False,
+l-ornithine l-aspartate+pancreatin,l-ornithine l-aspartate + pancreatin,50,gastric_antacid,gastric_antacid,True,livcare|alifit xt|biohep,150mg+100mg,derived_from_ingredients,False,
+chlordiazepoxide+mebeverine,chlordiazepoxide + mebeverine,49,gastric_antacid,gastric_antacid,True,matiz|aloyrin c|benizep,5mg+135mg,derived_from_ingredients,False,
+ambroxol+doxofylline,ambroxol + doxofylline,49,cough_cold,cough_cold,False,doxoll|doxif a|asthamax ax,30mg+400mg|30mg+200mg,derived_from_ingredients,False,
+dicyclomine+nimesulide,dicyclomine + nimesulide,48,gastric_antacid,gastric_antacid;fever_pain,False,arsulide d|antica|anispas,20mg+100mg|10mg+100mg,derived_from_ingredients,True,components span categories
+diclofenac+tolperisone,diclofenac + tolperisone,44,fever_pain,fever_pain,False,reladol d|cvcon-d|fentex d,50mg+150mg|100mg+450mg,derived_from_ingredients,False,
+desloratadine+montelukast,desloratadine + montelukast,44,allergy,allergy,False,dylor m|alorti-m|allerde m,5mg+10mg,derived_from_ingredients,False,
+acebrophylline+montelukast,acebrophylline + montelukast,44,allergy,cough_cold;allergy,False,wemo|abiways-m|acibro,200mg+10mg|50mg+4mg,derived_from_ingredients,True,components span categories
+azithromycin+levofloxacin,azithromycin + levofloxacin,44,antibiotic,antibiotic,False,levomac az|exmite az|levolve z,250mg+250mg|500mg+500mg,derived_from_ingredients,False,
+azithromycin+cefpodoxime,azithromycin + cefpodoxime,44,antibiotic,antibiotic,False,azibact cf|avdox az|arodox az,250mg+200mg,derived_from_ingredients,False,
+codeine+triprolidine,codeine + triprolidine,42,cough_cold,fever_pain;cough_cold;allergy,False,codectuss tr|avkof|acticod,10mg/5ml+1.25mg/5ml|10mg+1.25mg,derived_from_ingredients,True,components span categories
+dextromethorphan+guaifenesin,dextromethorphan + guaifenesin,42,cough_cold,cough_cold,False,panthor dx|axocold dx|bcuff dx,10mg/5ml+100mg/5ml|10mg+100mg,derived_from_ingredients,False,
+dicyclomine+simethicone,dicyclomine + simethicone,42,gastric_antacid,gastric_antacid,False,cyclopam|coliza d|decolic,10mg+40mg|10mg/5ml+40mg/5ml,derived_from_ingredients,False,
+ambroxol+roxithromycin,ambroxol + roxithromycin,41,antibiotic,cough_cold;antibiotic,False,roxid m|roxisole|arbid a,30mg+150mg|60mg+150mg,derived_from_ingredients,True,components span categories
+domperidone+lansoprazole,domperidone + lansoprazole,41,gastric_antacid,gastric_antacid,False,ans acid|curesol d|domaci,10mg+30mg|30mg+30mg,derived_from_ingredients,False,
+nimesulide+phenylephrine,nimesulide + phenylephrine,41,cough_cold,fever_pain;cough_cold,False,cozyset-ns|coldnem nf|drunim cold,100mg+10mg|100mg+5mg,derived_from_ingredients,True,components span categories
+paracetamol+pseudoephedrine,paracetamol + pseudoephedrine,41,cough_cold,fever_pain;cough_cold,False,cetrish d|roll on|sreyas,na+na|125mg+15mg,derived_from_ingredients,True,components span categories
+cefixime+linezolid,cefixime + linezolid,40,antibiotic,antibiotic,False,aelxim-l|ambizolid cf|alencef lz,200mg+600mg,derived_from_ingredients,False,
+azithromycin+fluconazole,azithromycin + fluconazole,40,antibiotic,antibiotic,True,a-3 kit|azobat|azithro,1000mg+150mg|1gm+150mg,derived_from_ingredients,False,
+ampicillin+dicloxacillin,ampicillin + dicloxacillin,40,antibiotic,antibiotic,False,ampilox|ampilox-lb|amiclox,250mg+250mg|na+na,derived_from_ingredients,False,
+cefpodoxime+lactobacillus,cefpodoxime + lactobacillus,39,antibiotic,antibiotic;gastric_antacid,False,cedon lb|cefpopen lb|odospi,100mg+60millionspores|200mg+60millionspores,derived_from_ingredients,True,components span categories
+diclofenac+dicyclomine,diclofenac + dicyclomine,39,gastric_antacid,fever_pain;gastric_antacid,False,spasmodart|aquadol spas|antispas-k,50mg+20mg|na+na,derived_from_ingredients,True,components span categories
+cetirizine+pseudoephedrine,cetirizine + pseudoephedrine,38,allergy,allergy;cough_cold,False,sinoclear|tudex cs|arexol,10mg+60mg|5mg+120mg,derived_from_ingredients,True,components span categories
+ammonium chloride+diphenhydramine,ammonium chloride + diphenhydramine,38,cough_cold,cough_cold;allergy,False,benadryl|a-rex|a rex,138mg/5ml+14.08mg/5ml|125mg+12.5mg,derived_from_ingredients,True,components span categories
+diclofenac+trypsin chymotrypsin,diclofenac + trypsin chymotrypsin,38,fever_pain,fever_pain,False,alfapsin d|alzibit-d|aboheal,50mg+50000iu|50mg+50000au,derived_from_ingredients,True,low-confidence component: trypsin chymotrypsin
+flupirtine+paracetamol,flupirtine + paracetamol,38,fever_pain,fever_pain,False,apyridine p|alnacer fp|etiprin p,100mg+325mg,derived_from_ingredients,False,
+cetirizine+dextromethorphan,cetirizine + dextromethorphan,37,allergy,allergy;cough_cold,False,ascodex mintz|biocof mint|planokuf d,5mg+10mg|5mg/5ml+10mg/5ml,derived_from_ingredients,True,components span categories
+cefadroxil+lactobacillus acidophilus,cefadroxil + lactobacillus acidophilus,37,antibiotic,antibiotic;gastric_antacid,False,bid lb|bludrox lb|droxef lb,500mg+60millionspores|500mg+60mg,derived_from_ingredients,True,components span categories
+ambroxol+terbutaline,ambroxol + terbutaline,36,cough_cold,cough_cold,False,ambropil br|astharid|altime cf,15mg+1.25mg|15mg/5ml+1.25mg/5ml,derived_from_ingredients,False,
+ambroxol+dextromethorphan,ambroxol + dextromethorphan,34,cough_cold,cough_cold,False,exiliq|altime cf|allerhin d,15mg/5ml+10mg/5ml|15mg+10mg,derived_from_ingredients,False,
+lornoxicam+thiocolchicoside,lornoxicam + thiocolchicoside,34,fever_pain,fever_pain,False,laxmo t|toraflam-t|cyonase-th,8mg+4mg|8mg+8mg,derived_from_ingredients,False,
+paracetamol+tolperisone,paracetamol + tolperisone,32,fever_pain,fever_pain,False,fentex p|myotop-p|myo mr,325mg+150mg,derived_from_ingredients,False,
+liquid paraffin+milk of magnesia,liquid paraffin + milk of magnesia,31,gastric_antacid,gastric_antacid,False,smuth|bioffin|but-ease,1.25ml+3.75ml|3.75ml+11.25ml,derived_from_ingredients,False,
+chlorpheniramine+guaifenesin,chlorpheniramine + guaifenesin,31,cough_cold,allergy;cough_cold,False,crf d|xl|alkof,na+na|4mg+100mg,derived_from_ingredients,True,components span categories
+salbutamol+theophylline,salbutamol + theophylline,31,cough_cold,cough_cold,False,ventiphylline|bronko|asthelite,2mg+100mg|4mg+200mg,derived_from_ingredients,False,
+chlorzoxazone+paracetamol,chlorzoxazone + paracetamol,31,fever_pain,fever_pain,False,aspa|aflar|acezon,250mg+325mg|250mg+500mg,derived_from_ingredients,False,
+aceclofenac+diacerein,aceclofenac + diacerein,29,fever_pain,fever_pain,True,accept-xl|arthocerin-a|acnoa,100mg+50mg|100mg+80mg,derived_from_ingredients,False,
+ondansetron+pantoprazole,ondansetron + pantoprazole,28,gastric_antacid,gastric_antacid,False,altopraz-o|arpent o|captiva o,4mg+40mg|10mg+40mg,derived_from_ingredients,False,
+domperidone+magaldrate,domperidone + magaldrate,28,gastric_antacid,gastric_antacid,False,domar|r p|antav d,10mg+480mg|10mg+400mg,derived_from_ingredients,False,
+cefuroxime+linezolid,cefuroxime + linezolid,27,antibiotic,antibiotic,False,aptocef|backslid-lz|covatil lz,500mg+600mg,derived_from_ingredients,False,
+etofylline+theophylline,etofylline + theophylline,27,cough_cold,cough_cold,False,deriphyllin|deriphyllin retard|deriphyllin od,231mg+69mg|77mg+23mg,derived_from_ingredients,False,
+diclofenac+magnesium trisilicate,diclofenac + magnesium trisilicate,27,gastric_antacid,fever_pain;gastric_antacid,False,aldol|analgiawin|butapar,50mg+100mg|50mg+50mg,derived_from_ingredients,True,components span categories
+acebrophylline+desloratadine,acebrophylline + desloratadine,26,allergy,cough_cold;allergy,False,philmont|abmac|acmon-dm,200mg+5mg|50mg+2.5mg,derived_from_ingredients,True,components span categories
+omeprazole+ondansetron,omeprazole + ondansetron,26,gastric_antacid,gastric_antacid,False,cool zone-o|doran-o|diocid o,10mg+4mg|20mg+4mg,derived_from_ingredients,False,
+diloxanide+metronidazole,diloxanide + metronidazole,26,antibiotic,antibiotic,True,sprot|aldezol df|metrodil m,500mg+400mg|250mg+200mg,derived_from_ingredients,False,
+etofylline+salbutamol,etofylline + salbutamol,26,cough_cold,cough_cold,False,albutamol|asthacure|megavent,8mg+2mg|na+na,derived_from_ingredients,False,
+cetirizine+phenylephrine,cetirizine + phenylephrine,25,allergy,allergy;cough_cold,False,alerid-d|allercet-dc|alday rd,10mg+10mg|5mg/5ml+5mg/5ml,derived_from_ingredients,True,components span categories
+diloxanide+tinidazole,diloxanide + tinidazole,25,antibiotic,antibiotic,True,dilotin mps|tinilox mps|amirid,250mg+300mg|500mg+600mg,derived_from_ingredients,False,
+dimethicone+pancreatin,dimethicone + pancreatin,24,gastric_antacid,gastric_antacid,False,hiact p|barozyme|diapepsin p,80mg+170mg|na+na,derived_from_ingredients,False,
+metronidazole+nalidixic acid,metronidazole + nalidixic acid,24,antibiotic,antibiotic,False,betadix|gramoneg m|genogyl n,200mg+300mg|100mg+150mg,derived_from_ingredients,False,
+dicyclomine+ranitidine,dicyclomine + ranitidine,23,gastric_antacid,gastric_antacid,False,acispas|aciloc d|actispas-r,10mg+150mg|20mg+150mg,derived_from_ingredients,False,
+ambroxol+menthol,ambroxol + menthol,23,cough_cold,cough_cold,False,ambrex|ambros gm|anacof,15mg+1mg|15mg/5ml+1mg/5ml,derived_from_ingredients,True,low-confidence component: menthol
+aceclofenac+tizanidine,aceclofenac + tizanidine,23,fever_pain,fever_pain,False,accetiz|acewok tz|acent tz,100mg+2mg,derived_from_ingredients,False,
+ambroxol+salbutamol,ambroxol + salbutamol,22,cough_cold,cough_cold,False,respolite s|siokof as|ambrodil-s,30mg+2mg|15mg+1mg,derived_from_ingredients,False,
+cefixime+cloxacillin,cefixime + cloxacillin,22,antibiotic,antibiotic,False,cefi x|cefo lx|bioxim xl,200mg+500mg|100mg+500mg,derived_from_ingredients,False,
+domperidone+ilaprazole,domperidone + ilaprazole,22,gastric_antacid,gastric_antacid,False,autprol dsr|blokcid d|dozila,30mg+10mg|na+na,derived_from_ingredients,False,
+ofloxacin+racecadotril,ofloxacin + racecadotril,22,antibiotic,antibiotic;gastric_antacid,False,avof oz|daiagon-rc|deflox rd,50mg+15mg|50mg/5ml+15mg/5ml,derived_from_ingredients,True,components span categories
+cefixime+sulbactam,cefixime + sulbactam,22,antibiotic,antibiotic,False,afix sb|aelxim-sl|alencef sl,200mg+150mg|200mg+125mg,derived_from_ingredients,False,
+bromelain+rutoside,bromelain + rutoside,21,fever_pain,fever_pain,True,bypsin|chymoral-br |chymogram,90mg+100mg|180mg+200mg,derived_from_ingredients,True,low-confidence component: bromelain
+chlorzoxazone+nimesulide,chlorzoxazone + nimesulide,21,fever_pain,fever_pain,False,anilide mr|avinim mr|elide mr,250mg+100mg|500mg+100mg,derived_from_ingredients,False,
+cefpodoxime+levofloxacin,cefpodoxime + levofloxacin,21,antibiotic,antibiotic,False,alevo cp|alenpod lv|biopod lv,200mg+250mg|200mg+500mg,derived_from_ingredients,False,
+diclofenac+rabeprazole,diclofenac + rabeprazole,21,gastric_antacid,fever_pain;gastric_antacid,False,dualscan|diclopraz|diclofar rd,100mg+20mg|50mg+10mg,derived_from_ingredients,True,components span categories
+chlorpheniramine+pseudoephedrine,chlorpheniramine + pseudoephedrine,20,cough_cold,allergy;cough_cold,False,coldgesic|eltuss|koxma,na+na|2mg+30mg,derived_from_ingredients,True,components span categories
+aluminium hydroxide+dimethicone,aluminium hydroxide + dimethicone,20,gastric_antacid,gastric_antacid,False,diovol|acicool-mps|biocil mps,250mg+50mg|250mg/5ml+50mg/5ml,derived_from_ingredients,False,
+metoclopramide+paracetamol,metoclopramide + paracetamol,20,gastric_antacid,gastric_antacid;fever_pain,False,metopar|copar|cepar,5mg+500mg|1.25mg+125mg,derived_from_ingredients,True,components span categories
+bromelain+diclofenac,bromelain + diclofenac,20,fever_pain,fever_pain,False,btr d|bromezer d|brutide-d,90mg+50mg|na+na,derived_from_ingredients,True,low-confidence component: bromelain
+acetylcysteine+ambroxol,acetylcysteine + ambroxol,20,cough_cold,cough_cold,False,ambiac n|acybronk|comelt a,300mg+30mg|200mg+30mg,derived_from_ingredients,False,
+dexchlorpheniramine+phenylpropanolamine,dexchlorpheniramine + phenylpropanolamine,19,cough_cold,allergy;cough_cold,False,lupicold|coldhit|ncold,na+na,derived_from_ingredients,True,components span categories
+ambroxol+azithromycin,ambroxol + azithromycin,19,antibiotic,cough_cold;antibiotic,False,azcin|laz ax|zathrin-ax,75mg+500mg|60mg+500mg,derived_from_ingredients,True,components span categories
+chlorpheniramine+menthol,chlorpheniramine + menthol,19,cough_cold,allergy;cough_cold,False,anti cc|cozymin|cadcold,2mg+1mg|1mg+1mg,derived_from_ingredients,True,components span categories; low-confidence component: menthol
+paracetamol+prochlorperazine,paracetamol + prochlorperazine,19,gastric_antacid,fever_pain;gastric_antacid,False,neurosia|ghoom|motion,500mg+5mg|650mg+5mg,derived_from_ingredients,True,components span categories
+acebrophylline+terbutaline,acebrophylline + terbutaline,18,cough_cold,cough_cold,False,pulmoclear |acebran br|acebrel,50mg/5ml+1.25mg/5ml|50mg+1.25mg,derived_from_ingredients,False,
+ethambutol+isoniazid,ethambutol + isoniazid,18,antibiotic,antibiotic,False,combunex|beethom-inh|cibutol,800mg+300mg|600mg+300mg,derived_from_ingredients,False,
+domperidone+flunarizine,domperidone + flunarizine,18,gastric_antacid,gastric_antacid,True,blomig p|biograin|bio migron,10mg+5mg|10mg+10mg,derived_from_ingredients,False,
+aspirin+isosorbide mononitrate,aspirin + isosorbide mononitrate,18,fever_pain,fever_pain,True,nitroprin|isoloprin|monosprin,75mg+30mg|150mg+30mg,derived_from_ingredients,False,
+gatifloxacin+ornidazole,gatifloxacin + ornidazole,18,antibiotic,antibiotic,False,algat o|gto|gatigram oz,200mg+500mg|500mg+200mg,derived_from_ingredients,False,
+choline+cyproheptadine,choline + cyproheptadine,17,allergy,allergy,True,aptirich|aptirez|aprotic,275mg/5ml+2mg/5ml|na+na,derived_from_ingredients,False,
+cefuroxime+lactobacillus,cefuroxime + lactobacillus,17,antibiotic,antibiotic;gastric_antacid,False,cefugem lb|axcef|ceftokit-l,500mg+60millionspores|250mg+60millionspores,derived_from_ingredients,True,components span categories
+etoricoxib+pregabalin,etoricoxib + pregabalin,17,fever_pain,fever_pain,True,brutaflam pg|coxking pg|coxwave-pg,60mg+75mg,derived_from_ingredients,False,
+dexrabeprazole+domperidone,dexrabeprazole + domperidone,17,gastric_antacid,gastric_antacid,False,adzole d|dexa|dextop-dsr,10mg+30mg|20mg+30mg,derived_from_ingredients,False,
+chlorpheniramine+diethylcarbamazine,chlorpheniramine + diethylcarbamazine,17,allergy,allergy;cough_cold,True,unicarbazan|carbamyl|carbarem,5mg+250mg|2.5mg+150mg,derived_from_ingredients,True,components span categories
+aluminium hydroxide+simethicone,aluminium hydroxide + simethicone,16,gastric_antacid,gastric_antacid,False,disogel|gastric gel|avigel-mps,250mg/5ml+50mg/5ml|250mg+40mg,derived_from_ingredients,False,
+cetirizine+diethylcarbamazine,cetirizine + diethylcarbamazine,16,allergy,allergy,True,carcet|esnocof xp|trozan od,5mg+150mg|10mg+300mg,derived_from_ingredients,False,
+guaifenesin+phenylephrine,guaifenesin + phenylephrine,16,cough_cold,cough_cold,False,deletus p|alkof q|alkof ap,50mg+5mg|na+na,derived_from_ingredients,False,
+diclofenac+tizanidine,diclofenac + tizanidine,16,fever_pain,fever_pain,False,bionac tz|bentiz k|dicloran mr,50mg+2mg,derived_from_ingredients,False,
+paracetamol+racemethionine,paracetamol + racemethionine,16,fever_pain,fever_pain,True,parasafe|dexia|hepamol,500mg+50mg|125mg+12.5mg,derived_from_ingredients,False,
+cinitapride+pantoprazole,cinitapride + pantoprazole,16,gastric_antacid,gastric_antacid,False,cintodac |cinpax|dazole ct,3mg+40mg,derived_from_ingredients,False,
+bambuterol+montelukast,bambuterol + montelukast,15,allergy,cough_cold;allergy,False,asthamon bl|broncocet-forte nf|bmont,10mg+10mg,derived_from_ingredients,True,components span categories
+ciprofloxacin+ornidazole,ciprofloxacin + ornidazole,15,antibiotic,antibiotic,False,sarbflox oz|adflox oz|bacipro oz,500mg+500mg|na+na,derived_from_ingredients,False,
+loteprednol+moxifloxacin,loteprednol + moxifloxacin,15,antibiotic,antibiotic,True,copred-m eye|leos-mx eye|moxi lp,0.5%w/v+0.5%w/v|5mg+5mg,derived_from_ingredients,False,
+aceclofenac+trypsin chymotrypsin,aceclofenac + trypsin chymotrypsin,15,fever_pain,fever_pain,False,alonac|astofen tc|astodol tc,100mg+50000au|100mg+50000iu,derived_from_ingredients,True,low-confidence component: trypsin chymotrypsin
+dextromethorphan+pseudoephedrine,dextromethorphan + pseudoephedrine,15,cough_cold,cough_cold,False,ambrolite d|cosorex|cofsyryl,10mg+30mg|na+na,derived_from_ingredients,False,
+paracetamol+phenylephrine,paracetamol + phenylephrine,14,cough_cold,fever_pain;cough_cold,False,coryl|febrex ccf|coldaid,125mg/5ml+5mg/5ml|125mg+5mg,derived_from_ingredients,True,components span categories
+citric acid+diphenhydramine,citric acid + diphenhydramine,14,allergy,allergy;cough_cold,True,maxodyl|zydryl|aldryl,na+na|57.03mg+14.08mg,derived_from_ingredients,True,components span categories
+aceclofenac+pregabalin,aceclofenac + pregabalin,14,fever_pain,fever_pain,True,zerodol-pg|alcinac-pg|acenac-n,200mg+75mg|200mg+150mg,derived_from_ingredients,False,
+dextromethorphan+phenylephrine,dextromethorphan + phenylephrine,14,cough_cold,cough_cold,False,medkuff|corituss |cozia,10mg/5ml+5mg/5ml|15mg+5mg,derived_from_ingredients,False,
+diclofenac+eperisone,diclofenac + eperisone,13,fever_pain,fever_pain,False,eprisan d|esiromide|eperifen,100mg+150mg|50mg+150mg,derived_from_ingredients,False,
+aceclofenac+chlorzoxazone,aceclofenac + chlorzoxazone,13,fever_pain,fever_pain,False,aldigesic mr|acegrot-mr|acelonox mr,100mg+250mg,derived_from_ingredients,False,
+naproxen+sumatriptan,naproxen + sumatriptan,13,fever_pain,fever_pain,True,napcet|fyn-head|headset,500mg+85mg,derived_from_ingredients,False,
+isoniazid+vitamin b6,isoniazid + vitamin b6,13,antibiotic,antibiotic,True,rifa i|isocaldin|isokin,300mg+pyridoxine|100mg+pyridoxine,derived_from_ingredients,False,
+fluorometholone+tobramycin,fluorometholone + tobramycin,13,antibiotic,antibiotic,True,btob fm|bricol-f eye|flurodrops-t eye,0.1%w/v+0.3%w/v,derived_from_ingredients,False,
+cefadroxil+clavulanic acid,cefadroxil + clavulanic acid,13,antibiotic,antibiotic,False,cdcv|bicef cv|cefadrox-cv,500mg+125mg|250mg+62.5mg,derived_from_ingredients,False,
+cisapride+simethicone,cisapride + simethicone,13,gastric_antacid,gastric_antacid,False,alipride mps|cisapid mps|biopride mps,10mg+125mg|5mg+125mg,derived_from_ingredients,False,
+drotaverine+paracetamol,drotaverine + paracetamol,13,gastric_antacid,gastric_antacid;fever_pain,False,drotin|dvn|dovy p,80mg+500mg|80mg+325mg,derived_from_ingredients,True,components span categories
+cefpodoxime+dicloxacillin,cefpodoxime + dicloxacillin,13,antibiotic,antibiotic,False,ceedoric dx|cewap-d|dostrip-d,200mg+500mg,derived_from_ingredients,False,
+ornithine+pancreatin,ornithine + pancreatin,13,gastric_antacid,gastric_antacid,True,analiv|detox|hepamax,150mg+100mg|250mg+100mg,derived_from_ingredients,False,
+dicyclomine+dimethicone,dicyclomine + dimethicone,13,gastric_antacid,gastric_antacid,False,colimex |clopar|colpep,10mg+40mg|10mg/5ml+40mg/5ml,derived_from_ingredients,False,
+doxycycline+serratiopeptidase,doxycycline + serratiopeptidase,12,antibiotic,antibiotic;fever_pain,False,avidox-sp|doxysep|doc -dr,100mg+10mg|100mg+15mg,derived_from_ingredients,True,components span categories; low-confidence component: serratiopeptidase
+lactobacillus+levofloxacin,lactobacillus + levofloxacin,12,antibiotic,gastric_antacid;antibiotic,False,levodak-lb|bitvox lb|exmite lb,60millionspores+500mg|60millioncells+750mg,derived_from_ingredients,True,components span categories
+caffeine+ergotamine,caffeine + ergotamine,12,fever_pain,fever_pain,True,mygrain|antigrain|e grain,100mg+1mg,derived_from_ingredients,True,low-confidence component: caffeine
+diclofenac+nimesulide,diclofenac + nimesulide,12,fever_pain,fever_pain,False,rid|emsulide fen|lupisulide d,50mg+100mg,derived_from_ingredients,False,
+doxofylline+terbutaline,doxofylline + terbutaline,12,cough_cold,cough_cold,False,broncocet-forte od|doxoll-tl|doxobrex t,400mg+5mg|400mg+2.5mg,derived_from_ingredients,False,
+ebastine+montelukast,ebastine + montelukast,12,allergy,allergy,False,abastin m|ebast-m|ebamont,10mg+10mg,derived_from_ingredients,False,
+clotrimazole+lactobacillus,clotrimazole + lactobacillus,11,gastric_antacid,gastric_antacid,True,ginlac-v vaginal|gynotab|ginal v,200mg+150millionspores|250mg+150millioncells,derived_from_ingredients,False,
+pyrimethamine+sulfamethoxazole,pyrimethamine + sulfamethoxazole,11,antibiotic,antibiotic,True,malin|calfin|g kelfin,25mg+500mg|20mg+500mg,derived_from_ingredients,False,
+esomeprazole+itopride,esomeprazole + itopride,11,gastric_antacid,gastric_antacid,False,esium it|esobrick it|erix-it,40mg+150mg,derived_from_ingredients,False,
+paracetamol+tapentadol,paracetamol + tapentadol,11,fever_pain,fever_pain,False,natadol-p|nurolika p|nupantasil p,325mg+50mg,derived_from_ingredients,False,
+ambroxol+theophylline,ambroxol + theophylline,11,cough_cold,cough_cold,False,respolite st|ambrolite st|ambro pd,30mg+100mg|15mg+50mg,derived_from_ingredients,False,
+roxithromycin+serratiopeptidase,roxithromycin + serratiopeptidase,11,antibiotic,antibiotic;fever_pain,False,avirox-st|curox s|luprex s,150mg+10mg|50mg+10mg,derived_from_ingredients,True,components span categories; low-confidence component: serratiopeptidase
+amoxicillin+sulbactam,amoxicillin + sulbactam,11,antibiotic,antibiotic,False,amphy ibl|synbeta|trumox,250mg+250mg|500mg+500mg,derived_from_ingredients,False,
+bile constituents+pancreatin,bile constituents + pancreatin,11,gastric_antacid,gastric_antacid,False,dyzerax|enzygut|enzoset pb,25mg+192mg,derived_from_ingredients,False,
+ambroxol+amoxicillin,ambroxol + amoxicillin,10,antibiotic,cough_cold;antibiotic,False,novamox ax|moxy mucolite|amox ar,30mg+500mg|30mg+250mg,derived_from_ingredients,True,components span categories
+ambroxol+loratadine,ambroxol + loratadine,10,allergy,cough_cold;allergy,False,loridin am|alaspan am|alastin am,60mg+5mg|75mg+5mg,derived_from_ingredients,True,components span categories
+camylofin+paracetamol,camylofin + paracetamol,10,gastric_antacid,gastric_antacid;fever_pain,False,anafortan|camyfyl|cyclobid cp,25mg+300mg|50mg+325mg,derived_from_ingredients,True,components span categories
+cefalexin+probenecid,cefalexin + probenecid,10,antibiotic,antibiotic,True,unifex|alcephin la|ceff la,500mg+500mg|250mg+250mg,derived_from_ingredients,False,
+etoricoxib+serratiopeptidase,etoricoxib + serratiopeptidase,10,fever_pain,fever_pain,False,cox sp|etrovis sp|etor sp,60mg+10mg|60mg+15mg,derived_from_ingredients,True,low-confidence component: serratiopeptidase
+levocetirizine+pseudoephedrine,levocetirizine + pseudoephedrine,10,allergy,allergy;cough_cold,False,allrite d|cz l|ciz le,5mg+120mg|10mg+30mg,derived_from_ingredients,True,components span categories
+diclofenac+tramadol,diclofenac + tramadol,10,fever_pain,fever_pain,False,dibol s|dibol|dualpain,75mg+50mg|75mg+18.75mg,derived_from_ingredients,False,
+diphenhydramine+menthol,diphenhydramine + menthol,10,cough_cold,allergy;cough_cold,False,biochemdryl|cofura|exil,na+na,derived_from_ingredients,True,components span categories; low-confidence component: menthol
+dextropropoxyphene+dicyclomine,dextropropoxyphene + dicyclomine,9,gastric_antacid,fever_pain;gastric_antacid,False,colidex|hyvon spas|parvon spas,65mg+10mg|500mg+20mg,derived_from_ingredients,True,components span categories
+ketoprofen+thiocolchicoside,ketoprofen + thiocolchicoside,9,fever_pain,fever_pain,False,lupiflex|infen mr|ketoflex ,50mg+4mg|25mg+4mg,derived_from_ingredients,False,
+methocarbamol+paracetamol,methocarbamol + paracetamol,9,fever_pain,fever_pain,False,flexinol p|mylax|metoxol,350mg+250mg|400mg+325mg,derived_from_ingredients,False,
+domperidone+lafutidine,domperidone + lafutidine,9,gastric_antacid,gastric_antacid,False,futaden d|lafaxid-d |lafumac dsr,30mg+10mg,derived_from_ingredients,False,
+codeine+paracetamol,codeine + paracetamol,9,cough_cold,fever_pain;cough_cold,False,codomolindon|codcalm|dicodin,30mg+650mg|10mg+500mg,derived_from_ingredients,True,components span categories
+drotaverine+nimesulide,drotaverine + nimesulide,9,gastric_antacid,gastric_antacid;fever_pain,False,colibest|dronim|dotrasulide,40mg+100mg|80mg+100mg,derived_from_ingredients,True,components span categories
+choline theophyllinate+salbutamol,choline theophyllinate + salbutamol,9,cough_cold,cough_cold,False,airomol|asthatif|brethnol,50mg+1mg|50mg/5ml+1mg/5ml,derived_from_ingredients,False,
+aluminium hydroxide+milk of magnesia,aluminium hydroxide + milk of magnesia,9,gastric_antacid,gastric_antacid,False,ancool |acinil-o|apocid advance,300mg/5ml+150mg/5ml|250mg+250mg,derived_from_ingredients,False,
+diclofenac+misoprostol,diclofenac + misoprostol,8,fever_pain,fever_pain,True,safeguard|misonac|misogesic,50mg+100mcg|100mg+100mcg,derived_from_ingredients,False,
+ilaprazole+levosulpiride,ilaprazole + levosulpiride,8,gastric_antacid,gastric_antacid,False,blockcid l|blokcid l|iladac l,10mg+75mg,derived_from_ingredients,False,
+bromhexine+pseudoephedrine,bromhexine + pseudoephedrine,8,cough_cold,cough_cold,False,brex|brex s|cofvyn,na+na|60mg+8mg,derived_from_ingredients,False,
+cefdinir+lactobacillus,cefdinir + lactobacillus,8,antibiotic,antibiotic;gastric_antacid,False,adcef lb|zinir lb|cefrine,300mg+60millionspores|150mg+45millionspores,derived_from_ingredients,True,components span categories
+diethylcarbamazine+levocetirizine,diethylcarbamazine + levocetirizine,8,allergy,allergy,True,carlev|dicarlin bd|elcet-dec,150mg+2.5mg|300mg+5mg,derived_from_ingredients,False,
+ambroxol+gatifloxacin,ambroxol + gatifloxacin,8,antibiotic,cough_cold;antibiotic,False,amgat|ecogat a|floxigat m,60mg+400mg|75mg+400mg,derived_from_ingredients,True,components span categories
+bromhexine+phenylpropanolamine,bromhexine + phenylpropanolamine,8,cough_cold,cough_cold,False,borac|calfee|dolar a,na+na|2mg+8.75mg,derived_from_ingredients,False,
+ampicillin+sulbactam,ampicillin + sulbactam,8,antibiotic,antibiotic,False,aticef|lecsul|pressilin p,250mg+125mg|225mg+150mg,derived_from_ingredients,False,
+clindamycin+metronidazole,clindamycin + metronidazole,8,antibiotic,antibiotic,False,clid vl|cliza vl|cloclinda-vt,100mg+100mg|na+na,derived_from_ingredients,False,
+ambroxol+cefixime,ambroxol + cefixime,8,antibiotic,cough_cold;antibiotic,False,ceftas al|cembol|bactilem ax,60mg+200mg|30mg+100mg,derived_from_ingredients,True,components span categories
+ambroxol+paracetamol,ambroxol + paracetamol,8,cough_cold,cough_cold;fever_pain,False,allord-kid|lg|lampa,60mg+500mg|30mg+500mg,derived_from_ingredients,True,components span categories
+pancreatin+simethicone,pancreatin + simethicone,8,gastric_antacid,gastric_antacid,False,carmizyme|gutfit|g-on,175mg+50mg|170mg+80mg,derived_from_ingredients,False,
+dicyclomine+omeprazole,dicyclomine + omeprazole,8,gastric_antacid,gastric_antacid,False,cool zone-spas|doran spas|odic,10mg+10mg|15mg+10mg,derived_from_ingredients,False,
+paracetamol+valdecoxib,paracetamol + valdecoxib,8,fever_pain,fever_pain,False,coxval p|parovi|validay,500mg+10mg|500mg+20mg,derived_from_ingredients,False,
+chlorpheniramine+levodropropizine,chlorpheniramine + levodropropizine,8,cough_cold,allergy;cough_cold,False,dropizin|mucobrex lc|periway,2mg/5ml+30mg/5ml|2mg/4ml+30mg/5ml,derived_from_ingredients,True,components span categories
+domperidone+sucralfate,domperidone + sucralfate,8,gastric_antacid,gastric_antacid,False,pepsigard-p|domsafe|sucral d,5mg/5ml+500mg/5ml|7.5mg+1000mg,derived_from_ingredients,False,
+choline theophyllinate+terbutaline,choline theophyllinate + terbutaline,8,cough_cold,cough_cold,False,asthelite pd|ainavent pd|covent,50mg/5ml+1.25mg/5ml|50mg+1.25mg,derived_from_ingredients,False,
+acebrophylline+doxofylline,acebrophylline + doxofylline,8,cough_cold,cough_cold,False,aid-air-ab|brofydrin|doxocare ac,100mg+400mg,derived_from_ingredients,False,
+fexofenadine+phenylephrine,fexofenadine + phenylephrine,8,allergy,allergy;cough_cold,False,namcold fx|coldifen|fexagon,60mg+10mg|30mg/5ml+2.5mg/5ml,derived_from_ingredients,True,components span categories
+paracetamol+thiocolchicoside,paracetamol + thiocolchicoside,8,fever_pain,fever_pain,False,xykaa mr|acton-or plus+|hihit p,325mg+4mg|500mg+4mg,derived_from_ingredients,False,
+ambroxol+phenylephrine,ambroxol + phenylephrine,8,cough_cold,cough_cold,False,amicet|alercy ax|asthacold-ax,60mg+5mg|30mg+5mg,derived_from_ingredients,False,
+guaifenesin+loratadine,guaifenesin + loratadine,8,allergy,cough_cold;allergy,False,alaspan ag|alastin ag|claridin am,50mg/5ml+5mg/5ml|50mg+5mg,derived_from_ingredients,True,components span categories
+doxycycline+tinidazole,doxycycline + tinidazole,8,antibiotic,antibiotic,False,ceedoxy tz|dox m|dobact,100mg+600mg,derived_from_ingredients,False,
+pholcodine+promethazine,pholcodine + promethazine,7,allergy,cough_cold;allergy,False,childryl|kidylinctus|kidylinctus z,1.5mg/5ml+1.5mg/5ml|1.5mg+1.5mg,derived_from_ingredients,True,components span categories
+ampicillin+lactobacillus,ampicillin + lactobacillus,7,antibiotic,antibiotic;gastric_antacid,False,ampilac|t cillin|al,500mg+60millionspores|250mg+60millionspores,derived_from_ingredients,True,components span categories
+magaldrate+oxetacaine,magaldrate + oxetacaine,7,gastric_antacid,gastric_antacid,False,ducaine|oxyfag-a|oxid mps,400mg+5mg|540mg+10mg,derived_from_ingredients,False,
+aceclofenac+eperisone,aceclofenac + eperisone,7,fever_pain,fever_pain,False,acemyoset p|eprytor-a|eprytor-plus,200mg+150mg|100mg+75mg,derived_from_ingredients,False,
+cefixime+moxifloxacin,cefixime + moxifloxacin,7,antibiotic,antibiotic,False,aelxim-m|fimial-mx|moxinow,400mg+400mg,derived_from_ingredients,False,
+acetylcysteine+pyridoxamine dihydrochloride,acetylcysteine + pyridoxamine dihydrochloride,7,cough_cold,cough_cold,True,mucimen p|nefrosave|ntyl,300mg+50mg|600mg+50mg,derived_from_ingredients,False,
+cisapride+methylpolysiloxane,cisapride + methylpolysiloxane,7,gastric_antacid,gastric_antacid,False,ciza mps|cisa mps|ezamps,10mg+125mg|na+na,derived_from_ingredients,False,
+dextropropoxyphene+paracetamol,dextropropoxyphene + paracetamol,7,fever_pain,fever_pain,False,caybutyl|darvocet|kortyl,65mg+650mg|65mg+400mg,derived_from_ingredients,False,
+diclofenac+famotidine,diclofenac + famotidine,7,gastric_antacid,fever_pain;gastric_antacid,False,dicka f|diclosef|dk fam,50mg+20mg|75mg+20mg,derived_from_ingredients,True,components span categories
+clavulanic acid+faropenem,clavulanic acid + faropenem,7,antibiotic,antibiotic,False,duonem cv|faronem cv|farotive cv,125mg+200mg,derived_from_ingredients,False,
+ondansetron+rabeprazole,ondansetron + rabeprazole,7,gastric_antacid,gastric_antacid,False,oxirab o|rafron total|rabnor o,4mg+20mg,derived_from_ingredients,False,
+ondansetron+ranitidine,ondansetron + ranitidine,6,gastric_antacid,gastric_antacid,False,anset or|acidom o|myset r,4mg+150mg|2mg+150mg,derived_from_ingredients,False,
+alpha-amylase+pepsin,alpha-amylase + pepsin,6,gastric_antacid,gastric_antacid,False,nutrozyme|lupizyme sf|neo enzomagic,18.75mg+12.50mg|18.75mg+12.5mg,derived_from_ingredients,True,low-confidence component: alpha-amylase
+isopropamide+trifluoperazine,isopropamide + trifluoperazine,6,gastric_antacid,gastric_antacid,True,stelbid|gastobid|stelabid,5mg+1mg|5mg+2mg,derived_from_ingredients,False,
+chlorpheniramine+citric acid,chlorpheniramine + citric acid,6,allergy,allergy;cough_cold,True,kufcirup|genger|khasigo,na+na|4mg+55mg,derived_from_ingredients,True,components span categories
+dexrabeprazole+levosulpiride,dexrabeprazole + levosulpiride,6,gastric_antacid,gastric_antacid,False,dexol l|dexarab-l|dexelpride,10mg+75mg|10mg+25mg,derived_from_ingredients,False,
+metronidazole+tetracycline,metronidazole + tetracycline,6,antibiotic,antibiotic,False,entakon|entakon m|kumagyl t,400mg+333mg|300mg+250mg,derived_from_ingredients,False,
+ebastine+phenylephrine,ebastine + phenylephrine,6,allergy,allergy;cough_cold,False,ebast-dc|eba p|ebastmax p,10mg+10mg,derived_from_ingredients,True,components span categories
+cyproheptadine+lysine,cyproheptadine + lysine,6,allergy,allergy,True,apetone|cyptone l|cypton l,2mg+150mg|2mg+100mg,derived_from_ingredients,False,
+dimethicone+magaldrate,dimethicone + magaldrate,6,gastric_antacid,gastric_antacid,False,rantac mps|acicul|relacid,20mg+400mg|20mg+480mg,derived_from_ingredients,False,
+phenylephrine+salbutamol,phenylephrine + salbutamol,6,cough_cold,cough_cold,False,epixyl ld|epixyl,na+na|5mg+4mg,derived_from_ingredients,False,
+ambroxol+levofloxacin,ambroxol + levofloxacin,6,antibiotic,cough_cold;antibiotic,False,dioben am|l-cin a|livbest am,75mg+500mg,derived_from_ingredients,True,components span categories
+carbocisteine+cefalexin,carbocisteine + cefalexin,6,antibiotic,cough_cold;antibiotic,False,caceff|carbicef|cecarb,150mg+250mg|150mg+500mg,derived_from_ingredients,True,components span categories
+dextropropoxyphene+ibuprofen,dextropropoxyphene + ibuprofen,6,fever_pain,fever_pain,False,betaflam|ibu proxyvon|ibruvon,65mg+400mg|32.5mg+200mg,derived_from_ingredients,False,
+pseudoephedrine+triprolidine,pseudoephedrine + triprolidine,6,cough_cold,cough_cold;allergy,False,isofed|ratifed|trifed,60mg+2.5mg|na+na,derived_from_ingredients,True,components span categories
+ambroxol+doxycycline,ambroxol + doxycycline,6,antibiotic,cough_cold;antibiotic,False,ambro dx|doxylab|doxyroad am,30mg+400mg|7.5mg+100mg,derived_from_ingredients,True,components span categories
+loratadine+pseudoephedrine,loratadine + pseudoephedrine,6,allergy,allergy;cough_cold,False,allerkit|lorfast d|loridin d,5mg+120mg|5mg+60mg,derived_from_ingredients,True,components span categories
+moxifloxacin+prednisolone,moxifloxacin + prednisolone,6,antibiotic,antibiotic,True,moxiflox pd|moxipin-p eye|nax-mox pd,0.5%w/v+1%w/v|0.5%w/v+0.1%w/v,derived_from_ingredients,False,
+ibuprofen+tizanidine,ibuprofen + tizanidine,6,fever_pain,fever_pain,False,brutiz|lumbril|tizapam,400mg+2mg,derived_from_ingredients,False,
+bromhexine+cefalexin,bromhexine + cefalexin,6,antibiotic,cough_cold;antibiotic,False,resporidex|mucokef|brocif,4mg+250mg|8mg+500mg,derived_from_ingredients,True,components span categories
+metoclopramide+simethicone,metoclopramide + simethicone,6,gastric_antacid,gastric_antacid,False,nausifar mps|reg mps|maxeron mps,5mg+125mg|5mg/5ml+125mg/5ml,derived_from_ingredients,False,
+amoxicillin+carbocisteine,amoxicillin + carbocisteine,6,antibiotic,antibiotic;cough_cold,False,cidoresp|bomox|carlymox,250mg+150mg|500mg+150mg,derived_from_ingredients,True,components span categories
+fluconazole+tinidazole,fluconazole + tinidazole,6,antibiotic,antibiotic,True,antif x|canacrom-t kit|forcan tz,150mg+1000mg,derived_from_ingredients,False,
+dicyclomine+magaldrate,dicyclomine + magaldrate,5,gastric_antacid,gastric_antacid,False,coligon o|magnate d|magnate p,10mg+400mg|10mg+480mg,derived_from_ingredients,False,
+ambroxol+cefadroxil,ambroxol + cefadroxil,5,antibiotic,cough_cold;antibiotic,False,ortos ah|ambidrox|bludrox a,30mg+500mg|30mg+250mg,derived_from_ingredients,True,components span categories
+nimesulide+tinidazole,nimesulide + tinidazole,5,antibiotic,fever_pain;antibiotic,False,mytiz|nimuram t|nimzone mr,100mg+2mg|200mg+2mg,derived_from_ingredients,True,components span categories
+magaldrate+metoclopramide,magaldrate + metoclopramide,5,gastric_antacid,gastric_antacid,False,metadrate|norper|megatech,480mg+10mg|400mg+20mg,derived_from_ingredients,False,
+magaldrate+ranitidine,magaldrate + ranitidine,5,gastric_antacid,gastric_antacid,False,magnet|megatin|ortidine mps,200mg+150mg,derived_from_ingredients,False,
+ambroxol+desloratadine,ambroxol + desloratadine,5,allergy,cough_cold;allergy,False,brocofil-dr|coftime|cafe cof,30mg/5ml+2.5mg/5ml|30mg+2.5mg,derived_from_ingredients,True,components span categories
+tizanidine+valdecoxib,tizanidine + valdecoxib,5,fever_pain,fever_pain,False,coxval mr|vc mr|valoflam tz,2mg+20mg|2mg+10mg,derived_from_ingredients,False,
+cefadroxil+probenecid,cefadroxil + probenecid,5,antibiotic,antibiotic,True,dax la|mydrox|nocid om,500mg+500mg|250mg+250mg,derived_from_ingredients,False,
+ondansetron+paracetamol,ondansetron + paracetamol,5,gastric_antacid,gastric_antacid;fever_pain,False,satron|lupisetron|myset,4mg+500mg|2mg+125mg,derived_from_ingredients,True,components span categories
+mosapride+rabeprazole,mosapride + rabeprazole,5,gastric_antacid,gastric_antacid,False,happi m|rabeflux|rabzo msr,15mg+20mg,derived_from_ingredients,False,
+amoxicillin+pantoprazole,amoxicillin + pantoprazole,5,antibiotic,antibiotic;gastric_antacid,False,creol-hp|pantocid hp|pantop hp,750mg+40mg|500mg+40mg,derived_from_ingredients,True,components span categories
+paracetamol+serratiopeptidase,paracetamol + serratiopeptidase,5,fever_pain,fever_pain,False,acelife|espidase p|serapet p,325mg+10mg|500mg+10mg,derived_from_ingredients,True,low-confidence component: serratiopeptidase
+levocetirizine+nimesulide,levocetirizine + nimesulide,5,allergy,allergy;fever_pain,False,axicold nl|combipunch|kolderon fast,5mg+100mg,derived_from_ingredients,True,components span categories
+dextromethorphan+menthol,dextromethorphan + menthol,5,cough_cold,cough_cold,False,glycodin|dezist|kofrid d,10mg+3.75mg|10mg+1.5mg,derived_from_ingredients,True,low-confidence component: menthol
+levocetirizine+phenylpropanolamine,levocetirizine + phenylpropanolamine,5,allergy,allergy;cough_cold,False,cetsafe|liecet p|leday cc,5mg+25mg|na+na,derived_from_ingredients,True,components span categories
+paracetamol+rofecoxib,paracetamol + rofecoxib,5,fever_pain,fever_pain,False,rofidin|rofibax|rofiz,500mg+25mg,derived_from_ingredients,False,
+flupirtine+thiocolchicoside,flupirtine + thiocolchicoside,5,fever_pain,fever_pain,False,ketoflam t|repik th|sneptin mr,100mg+4mg|100mg+8mg,derived_from_ingredients,False,
+esomeprazole+naproxen,esomeprazole + naproxen,4,gastric_antacid,gastric_antacid;fever_pain,False,espra xn|naprosyn es|proxzol,20mg+500mg|20mg+375mg,derived_from_ingredients,True,components span categories
+hydrotalcite+simethicone,hydrotalcite + simethicone,4,gastric_antacid,gastric_antacid,False,talsil|dab,500mg+50mg|na+na,derived_from_ingredients,False,
+ampicillin+probenecid,ampicillin + probenecid,4,antibiotic,antibiotic,True,apc|ampilong ds|ampilong,750mg+na|500mg+500mg,derived_from_ingredients,False,
+amoxicillin+tinidazole,amoxicillin + tinidazole,4,antibiotic,antibiotic,False,pdx|sumox|stedmoxt,500mg+300mg|10mg+na,derived_from_ingredients,False,
+aspirin+dipyridamole,aspirin + dipyridamole,4,fever_pain,fever_pain,True,arreno|aggrenox|cardiwell,25mg+200mg|75mg+40mg,derived_from_ingredients,False,
+aspirin+ticagrelor,aspirin + ticagrelor,4,fever_pain,fever_pain,True,ticatroy-as|ticabid-a combikit|tikaglor-as,75mg+90mg,derived_from_ingredients,False,
+gatifloxacin+prednisolone,gatifloxacin + prednisolone,4,antibiotic,antibiotic,True,arogat-p eye|gate p|nugat-p opthalmic,0.3%w/v+1%w/v,derived_from_ingredients,False,
+paracetamol+triprolidine,paracetamol + triprolidine,4,cough_cold,fever_pain;allergy;cough_cold,False,rinosed|actifed|koldar,125mg+0.625mg|500mg+2.5mg,derived_from_ingredients,True,components span categories
+aluminium hydroxide+dicyclomine,aluminium hydroxide + dicyclomine,4,gastric_antacid,gastric_antacid,False,amasid|cocid|flex,400mg+5mg|250mg+10mg,derived_from_ingredients,False,
+lactobacillus+norfloxacin,lactobacillus + norfloxacin,4,antibiotic,gastric_antacid;antibiotic,False,norflox|geenor|noraday,120millionspores+400mg|60millionspores+400mg,derived_from_ingredients,True,components span categories
+dextromethorphan+phenylpropanolamine,dextromethorphan + phenylpropanolamine,4,cough_cold,cough_cold,False,dexovik|esdecon cs|sinocof,na+na|10mg+12.5mg,derived_from_ingredients,False,
+atropine+diphenoxylate,atropine + diphenoxylate,4,gastric_antacid,gastric_antacid,True,lomotil|lomofen|phenotil,0.025mg+2.5mg,derived_from_ingredients,True,component not in ingredients.csv: atropine
+ethamsylate+mefenamic acid,ethamsylate + mefenamic acid,4,fever_pain,fever_pain,True,eklot t|mediclot|mefdate,250mg+250mg|250mg+500mg,derived_from_ingredients,False,
+levocetirizine+paracetamol,levocetirizine + paracetamol,4,allergy,allergy;fever_pain,False,monticris lc|sinarest lp|ugcold,2.5mg/5ml+4mg/5ml|1.25mg+250mg,derived_from_ingredients,True,components span categories
+diclofenac+fenpiverinium,diclofenac + fenpiverinium,4,gastric_antacid,fever_pain;gastric_antacid,False,arispas|ketospas|spasnac,50mg+0.1mg,derived_from_ingredients,True,components span categories
+hyoscine butylbromide+paracetamol,hyoscine butylbromide + paracetamol,4,gastric_antacid,gastric_antacid;fever_pain,False,belic|betaspas|buscomide,10mg+325mg|10mg+500mg,derived_from_ingredients,True,components span categories
+montelukast+rupatadine,montelukast + rupatadine,4,allergy,allergy,False,montilar rup|rupanex m|ruptec m,10mg+10mg,derived_from_ingredients,False,
+ammonium chloride+noscapine,ammonium chloride + noscapine,4,cough_cold,cough_cold,False,new coscopin|coscopin paed|coupress n,7mg/5ml+1.83mg/5ml|7.00mg+1.83mg,derived_from_ingredients,False,
+cefpodoxime+cloxacillin,cefpodoxime + cloxacillin,4,antibiotic,antibiotic,False,cefoclox|cefoclox dry|gudcef xl,200mg+500mg|50mg+na,derived_from_ingredients,False,
+mefenamic acid+tizanidine,mefenamic acid + tizanidine,4,fever_pain,fever_pain,False,alpa m|meftal-mr|mefen,500mg+2mg|100mg+250mg,derived_from_ingredients,False,
+alginic acid+magaldrate,alginic acid + magaldrate,3,gastric_antacid,gastric_antacid,False,betacid|gastril mps|titer,100mg+500mg|100mg/5ml+500mg/5ml,derived_from_ingredients,False,
+diclofenac+drotaverine,diclofenac + drotaverine,3,gastric_antacid,fever_pain;gastric_antacid,False,superspas|stelbid spas|sporadic,50mg+80mg,derived_from_ingredients,True,components span categories
+ambroxol+pseudoephedrine,ambroxol + pseudoephedrine,3,cough_cold,cough_cold,False,ambrodil-plus rf|levzine|mucoresp-ct,15mg/5ml+30mg/5ml|60mg+30mg,derived_from_ingredients,False,
+camylofin+nimesulide,camylofin + nimesulide,3,gastric_antacid,gastric_antacid;fever_pain,False,anafortan n|camifort n|sumo spas,50mg+100mg,derived_from_ingredients,True,components span categories
+bromhexine+phenylephrine,bromhexine + phenylephrine,3,cough_cold,cough_cold,False,solvin decongestant|new zeet,4mg+5mg|8mg+10mg,derived_from_ingredients,False,
+azithromycin+ornidazole,azithromycin + ornidazole,3,antibiotic,antibiotic,False,af kit|afo kit|femiriv,1000mg+750mg,derived_from_ingredients,False,
+paracetamol+s-etodolac,paracetamol + s-etodolac,3,fever_pain,fever_pain,False,proxym-xt|setolac-p,325mg+200mg,derived_from_ingredients,False,
+chlorzoxazone+ibuprofen,chlorzoxazone + ibuprofen,3,fever_pain,fever_pain,False,zondel|paraflax,250mg+400mg|150mg+100mg,derived_from_ingredients,False,
+camylofin+diclofenac,camylofin + diclofenac,3,gastric_antacid,gastric_antacid;fever_pain,False,avapar|dicloran spas|spasmonorm,50mg+50mg,derived_from_ingredients,True,components span categories
+ofloxacin+satranidazole,ofloxacin + satranidazole,3,antibiotic,antibiotic,False,satrogyl-o|satrogyl-o dry|satromax o,200mg+300mg|50mg/5ml+75mg/5ml,derived_from_ingredients,False,
+eperisone+paracetamol,eperisone + paracetamol,3,fever_pain,fever_pain,False,epitag|myosone|relaxone,50mg+325mg,derived_from_ingredients,False,
+nimesulide+racemethionine,nimesulide + racemethionine,3,fever_pain,fever_pain,True,nam safe|nafsafe,100mg+50mg|200mg+100mg,derived_from_ingredients,False,
+racecadotril+saccharomyces boulardii,racecadotril + saccharomyces boulardii,3,gastric_antacid,gastric_antacid,False,florich-r|racebase|rasac,15mg+282.5mg|50mg+282.5mg,derived_from_ingredients,False,
+etofylline+guaifenesin,etofylline + guaifenesin,3,cough_cold,cough_cold,False,derivent|derivent ls|derivent e,50mg+50mg|na+na,derived_from_ingredients,False,
+aceclofenac+misoprostol,aceclofenac + misoprostol,3,fever_pain,fever_pain,True,cytonac|kicpain xl,200mg+200mcg|100mg+100mcg,derived_from_ingredients,False,
+oxetacaine+simethicone,oxetacaine + simethicone,3,gastric_antacid,gastric_antacid,False,coatz-af|elcid o,10mg/5ml+125mg/5ml|20mg+100mg,derived_from_ingredients,False,
+loratadine+nimesulide,loratadine + nimesulide,3,allergy,allergy;fever_pain,False,coldfiz|nam cold|zipcold-l,5mg+100mg|2.5mg+100mg,derived_from_ingredients,True,components span categories
+ambroxol+bromhexine,ambroxol + bromhexine,3,cough_cold,cough_cold,False,kufnil-a|burex br,15mg/5ml+2mg/5ml|15mg+4mg,derived_from_ingredients,False,
+guaifenesin+pseudoephedrine,guaifenesin + pseudoephedrine,3,cough_cold,cough_cold,False,brofentol|martus gbp|traxin,50mg+15mg,derived_from_ingredients,False,
+amoxicillin+serratiopeptidase,amoxicillin + serratiopeptidase,3,antibiotic,antibiotic;fever_pain,False,penoxy-lb|amoxydase,500mg+5mg|500mg+10mg,derived_from_ingredients,True,components span categories; low-confidence component: serratiopeptidase
+azithromycin+ofloxacin,azithromycin + ofloxacin,3,antibiotic,antibiotic,False,zithium o|azyrise o,500mg+400mg|250mg+200mg,derived_from_ingredients,False,
+mosapride+simethicone,mosapride + simethicone,3,gastric_antacid,gastric_antacid,False,mozax mps|mosid mps|regmotil mps,5mg+125mg,derived_from_ingredients,False,
+diloxanide+ornidazole,diloxanide + ornidazole,3,antibiotic,antibiotic,True,amicline|entrogyl-oz|metrogyl compound,375mg+250mg,derived_from_ingredients,False,
+camylofin+mefenamic acid,camylofin + mefenamic acid,3,gastric_antacid,gastric_antacid;fever_pain,False,anafortan-mf|dimace m|spasmonorm m,50mg+250mg|25mg+250mg,derived_from_ingredients,True,components span categories
+dextromethorphan+triprolidine,dextromethorphan + triprolidine,3,cough_cold,cough_cold;allergy,False,coughtas dx|refid d|zealtus,10mg+1.25mg|10mg/5ml+1.25mg/5ml,derived_from_ingredients,True,components span categories
+mosapride+pantoprazole,mosapride + pantoprazole,3,gastric_antacid,gastric_antacid,False,dunapan m|moza|pantop-m,15mg+40mg,derived_from_ingredients,False,
+oxyphenbutazone+paracetamol,oxyphenbutazone + paracetamol,3,fever_pain,fever_pain,False,prestigesic|flano,100mg+500mg|na+650mg,derived_from_ingredients,False,
+rabeprazole+zinc carnosine,rabeprazole + zinc carnosine,3,gastric_antacid,gastric_antacid,True,happi xt|rablet z|rabez z,20mg+75mg,derived_from_ingredients,False,
+ibuprofen+pseudoephedrine,ibuprofen + pseudoephedrine,3,cough_cold,fever_pain;cough_cold,False,codylex|decofed dc|sinovil,200mg+30mg|na+na,derived_from_ingredients,True,components span categories
+beclometasone+salbutamol,beclometasone + salbutamol,3,cough_cold,cough_cold,True,ibires b|salbair-b|vent,100mcg+200mcg|200mcg+200mcg,derived_from_ingredients,False,
+ipratropium+levosalbutamol,ipratropium + levosalbutamol,3,cough_cold,cough_cold,True,ipradin ls|ipsal l|redivent-duo inha,40mcg+100mcg,derived_from_ingredients,False,
+linezolid+sulbactam,linezolid + sulbactam,3,antibiotic,antibiotic,False,lenokind sb|linser s|linage-s,600mg+150mg,derived_from_ingredients,False,
+clotrimazole+tinidazole,clotrimazole + tinidazole,3,antibiotic,antibiotic,True,clodaz-v6 tablet vt|cezel pt|costrim v,na+na|250mg+500mg,derived_from_ingredients,False,
+paracetamol+pentazocine,paracetamol + pentazocine,3,fever_pain,fever_pain,False,expergesic|fortagesic|foracet,500mg+15mg,derived_from_ingredients,False,
+amoxicillin+clarithromycin,amoxicillin + clarithromycin,3,antibiotic,antibiotic,False,esomac hp|esium-hp kit|pylokit-ac kit,750mg+500mg,derived_from_ingredients,False,
+domperidone+famotidine,domperidone + famotidine,3,gastric_antacid,gastric_antacid,False,emetec|famogreat d|famcool-d,10mg+20mg,derived_from_ingredients,False,
+montelukast+theophylline,montelukast + theophylline,3,allergy,allergy;cough_cold,False,asmabron-n|telekast-t,10mg+400mg,derived_from_ingredients,True,components span categories
+dimethicone+mosapride,dimethicone + mosapride,3,gastric_antacid,gastric_antacid,False,moza mps|m pride|somapride mps,125mg+5mg|125mg+10mg,derived_from_ingredients,False,
+pamabrom+paracetamol,pamabrom + paracetamol,3,fever_pain,fever_pain,True,adcospas|mensodol|pamaspas,25mg+325mg,derived_from_ingredients,True,component not in ingredients.csv: pamabrom
+doxofylline+salbutamol,doxofylline + salbutamol,3,cough_cold,cough_cold,False,carbasma s|gazodox s|ventophylin s,400mg+2mg|na+na,derived_from_ingredients,False,
+diazepam+dicyclomine,diazepam + dicyclomine,3,gastric_antacid,gastric_antacid,True,decolic|parexel,2mg+20mg|80mg+na,derived_from_ingredients,False,
+diethylcarbamazine+guaifenesin,diethylcarbamazine + guaifenesin,3,cough_cold,cough_cold,True,dec|esnotone|trofil,100mg+60mg|na+250mg,derived_from_ingredients,False,
+acebrophylline+fexofenadine,acebrophylline + fexofenadine,3,allergy,cough_cold;allergy,False,fexozan|glymont af|svimont-afx,200mg+120mg,derived_from_ingredients,True,components span categories
+bromelain+melatonin,bromelain + melatonin,2,fever_pain,fever_pain,True,megaleep|melslumb,20mg+3mg,derived_from_ingredients,True,low-confidence component: bromelain
+paracetamol+piroxicam,paracetamol + piroxicam,2,fever_pain,fever_pain,False,miximox|tye,250mg+na|325mg+20mg,derived_from_ingredients,False,
+alprazolam+mebeverine,alprazolam + mebeverine,2,gastric_antacid,gastric_antacid,True,mebaspa al|mebrin az,0.25mg+135mg,derived_from_ingredients,False,
+phenylephrine+triprolidine,phenylephrine + triprolidine,2,cough_cold,cough_cold;allergy,False,recofast,5mg+2.5mg|5mg+0.625mg,derived_from_ingredients,True,components span categories
+levosalbutamol+theophylline,levosalbutamol + theophylline,2,cough_cold,cough_cold,False,new theo-asthalin|theo levolin,0.5mg+50mg|5mg+50mg,derived_from_ingredients,False,
+sulfamethopyrazine+trimethoprim,sulfamethopyrazine + trimethoprim,2,antibiotic,antibiotic,True,adprim s|stanrox ds,200mg+40mg|800mg+160mg,derived_from_ingredients,True,component not in ingredients.csv: sulfamethopyrazine
+etodolac+tolperisone,etodolac + tolperisone,2,fever_pain,fever_pain,False,adydol-forte|etogesic t,400mg+150mg,derived_from_ingredients,False,
+chlorpheniramine+noscapine,chlorpheniramine + noscapine,2,cough_cold,allergy;cough_cold,False,coscopin|noscotuss,4mg/5ml+15mg/5ml,derived_from_ingredients,True,components span categories
+dicyclomine+tramadol,dicyclomine + tramadol,2,gastric_antacid,gastric_antacid;fever_pain,False,colik rapid|domaspas,20mg+50mg|20mg+100mg,derived_from_ingredients,True,components span categories
+calcium citrate+magnesium hydroxide,calcium citrate + magnesium hydroxide,2,gastric_antacid,gastric_antacid,True,calcilead-hd|tenz-cal,250mg+100mg|1000mg+100mg,derived_from_ingredients,False,
+ambroxol+etofylline,ambroxol + etofylline,2,cough_cold,cough_cold,False,ambrozone et|eta fote,30mg+100mg,derived_from_ingredients,False,
+ofloxacin+serratiopeptidase,ofloxacin + serratiopeptidase,2,antibiotic,antibiotic;fever_pain,False,aviflox st|floxzen st,200mg+15mg|200mg+10mg,derived_from_ingredients,True,components span categories; low-confidence component: serratiopeptidase
+furazolidone+loperamide,furazolidone + loperamide,2,antibiotic,antibiotic;gastric_antacid,False,avistep|neostep,100mg+2mg|100mg+1mg,derived_from_ingredients,True,components span categories
+ambroxol+chlorpheniramine,ambroxol + chlorpheniramine,2,cough_cold,cough_cold;allergy,False,cofmin pd|soventus-d,15mg/5ml+4mg/5ml|20mg/5ml+2mg/5ml,derived_from_ingredients,True,components span categories
+codeine+diclofenac,codeine + diclofenac,2,cough_cold,fever_pain;cough_cold,False,coderan |duranzo,50mg+50mg,derived_from_ingredients,True,components span categories
+clindamycin+miconazole,clindamycin + miconazole,2,antibiotic,antibiotic,True,clind m|cans lb,100mg+200mg,derived_from_ingredients,False,
+cefpodoxime+sulbactam,cefpodoxime + sulbactam,2,antibiotic,antibiotic,False,aldecef s|sulbapod,200mg+150mg,derived_from_ingredients,False,
+aceclofenac+tramadol,aceclofenac + tramadol,2,fever_pain,fever_pain,False,jacmod|taxidol,100mg+37.5mg,derived_from_ingredients,False,
+indomethacin+paracetamol,indomethacin + paracetamol,2,fever_pain,fever_pain,False,inmecin p|idicin p,25mg+325mg|25mg+500mg,derived_from_ingredients,False,
+calcium gluconate+chlorpheniramine,calcium gluconate + chlorpheniramine,2,allergy,allergy;cough_cold,True,allercalcin|allerpar,500mg+4mg,derived_from_ingredients,True,components span categories
+cefixime+saccharomyces boulardii,cefixime + saccharomyces boulardii,2,antibiotic,antibiotic;gastric_antacid,False,cefigard|fenium slb,200mg+2millionspores,derived_from_ingredients,True,components span categories
+loratadine+paracetamol,loratadine + paracetamol,2,allergy,allergy;fever_pain,False,alcold|snizid,5mg+500mg,derived_from_ingredients,True,components span categories
+dimethicone+domperidone,dimethicone + domperidone,2,gastric_antacid,gastric_antacid,False,domstal mps|dom m.p.s.,125mg+10mg,derived_from_ingredients,False,
+diclofenac+pantoprazole,diclofenac + pantoprazole,2,gastric_antacid,fever_pain;gastric_antacid,False,dufex|jusgo pan,75mg+20mg|75mg+40mg,derived_from_ingredients,True,components span categories
+aspirin+ticlopidine,aspirin + ticlopidine,2,fever_pain,fever_pain,True,doprin|taispin,100mg+250mg|75mg+250mg,derived_from_ingredients,False,
+dexketoprofen+paracetamol,dexketoprofen + paracetamol,2,fever_pain,fever_pain,False,deket-p|infen p,25mg+325mg,derived_from_ingredients,False,
+chlordiazepoxide+pantoprazole,chlordiazepoxide + pantoprazole,2,gastric_antacid,gastric_antacid,True,gutrex|ulrax,7mg+20mg|5mg+20mg,derived_from_ingredients,False,
+ispaghula+lactitol,ispaghula + lactitol,2,gastric_antacid,gastric_antacid,False,fiberlact,3.5gm+10gm,derived_from_ingredients,False,
+itopride+methylpolysiloxane,itopride + methylpolysiloxane,2,gastric_antacid,gastric_antacid,False,gitune mps|itokine mps,50mg+125mg,derived_from_ingredients,False,
+ibuprofen+methocarbamol,ibuprofen + methocarbamol,2,fever_pain,fever_pain,False,ibugesic m|robi-m,400mg+750mg,derived_from_ingredients,False,
+dextromethorphan+diphenhydramine,dextromethorphan + diphenhydramine,2,cough_cold,cough_cold;allergy,False,koycal|sudin d,10mg+8mg,derived_from_ingredients,True,components span categories
+ciprofloxacin+metronidazole,ciprofloxacin + metronidazole,2,antibiotic,antibiotic,False,hicipro m|tropenor,500mg+300mg|100mg+125mg,derived_from_ingredients,False,
+ketorolac+tramadol,ketorolac + tramadol,2,fever_pain,fever_pain,False,ketotram|ketotru,10mg+25mg,derived_from_ingredients,False,
+clidinium+drotaverine,clidinium + drotaverine,2,gastric_antacid,gastric_antacid,False,dvn ibs|tispas cd,2.5mg+80mg,derived_from_ingredients,False,
+etofylline+terbutaline,etofylline + terbutaline,2,cough_cold,cough_cold,False,frevent|terphylin,na+na|10mg+2.5mg,derived_from_ingredients,False,
+dexibuprofen+paracetamol,dexibuprofen + paracetamol,2,fever_pain,fever_pain,False,debura|nuprin,300mg+500mg|300mg+325mg,derived_from_ingredients,False,
+loperamide+norfloxacin,loperamide + norfloxacin,2,antibiotic,gastric_antacid;antibiotic,False,dr-stop|norstrep,2mg+200mg,derived_from_ingredients,True,components span categories
+dicyclomine+metronidazole,dicyclomine + metronidazole,2,antibiotic,gastric_antacid;antibiotic,False,furatop|medilop,20mg+200mg|10mg+200mg,derived_from_ingredients,True,components span categories
+diclofenac+omeprazole,diclofenac + omeprazole,2,gastric_antacid,fever_pain;gastric_antacid,False,dicnak o|mobinac o,50mg+10mg,derived_from_ingredients,True,components span categories
+citric acid+ephedrine,citric acid + ephedrine,2,cough_cold,cough_cold,True,epharyl|zorex,22mg+8mg|na+na,derived_from_ingredients,True,low-confidence component: ephedrine
+metronidazole+rifaximin,metronidazole + rifaximin,2,antibiotic,antibiotic,False,freximin m|rifaxigyl-m,400mg+200mg,derived_from_ingredients,False,
+drotaverine+ethamsylate,drotaverine + ethamsylate,2,gastric_antacid,gastric_antacid,True,ethamax td|track d,na+na|80mg+250mg,derived_from_ingredients,False,
+celecoxib+diacerein,celecoxib + diacerein,2,fever_pain,fever_pain,True,ostigard,100mg+50mg|200mg+50mg,derived_from_ingredients,False,
+aspirin+prasugrel,aspirin + prasugrel,2,fever_pain,fever_pain,True,prax a|prasita-a,75mg+10mg,derived_from_ingredients,False,
+dextromethorphan+levocetirizine,dextromethorphan + levocetirizine,2,allergy,cough_cold;allergy,False,nilcold-dm|resipax total,5mg/5ml+2.5mg/5ml|15mg+5mg,derived_from_ingredients,True,components span categories
+terbutaline+theophylline,terbutaline + theophylline,2,cough_cold,cough_cold,False,new asthelite,5mg+200mg|1.25mg+50mg,derived_from_ingredients,False,
+acetylcysteine+clomiphene,acetylcysteine + clomiphene,2,cough_cold,cough_cold,True,ovanac-cc|u mom,500mg+50mg|600mg+50mg,derived_from_ingredients,False,
+chlormezanone+paracetamol,chlormezanone + paracetamol,2,fever_pain,fever_pain,True,nacpo|zoxanak mr,250mg+325mg,derived_from_ingredients,True,component not in ingredients.csv: chlormezanone
+betahistine+domperidone,betahistine + domperidone,2,gastric_antacid,gastric_antacid,True,vertistar,16mg+10mg|8mg+10mg,derived_from_ingredients,False,
+pepsin+simethicone,pepsin + simethicone,2,gastric_antacid,gastric_antacid,False,vivozyme|wegazyme,10mg/5ml+50mg/5ml|na+na,derived_from_ingredients,False,
+ammonium chloride+dextromethorphan,ammonium chloride + dextromethorphan,2,cough_cold,cough_cold,False,supresmax lg|zeet p,60mg/5ml+5mg/5ml|60mg+5mg,derived_from_ingredients,False,
+dextromethorphan+promethazine,dextromethorphan + promethazine,2,allergy,cough_cold;allergy,False,tedykoff|tussdex,10mg/5ml+5mg/5ml|15mg+5mg,derived_from_ingredients,True,components span categories
+dicyclomine+ethylmorphine,dicyclomine + ethylmorphine,2,gastric_antacid,gastric_antacid;cough_cold,False,spasmindon|spasmo acidion,20mg+11mg,derived_from_ingredients,True,components span categories
+cefalexin+clavulanic acid,cefalexin + clavulanic acid,2,antibiotic,antibiotic,False,sporidex-cv,750mg+125mg|375mg+125mg,derived_from_ingredients,False,

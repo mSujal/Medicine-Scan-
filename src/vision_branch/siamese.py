@@ -1,15 +1,15 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
-from torchvision import models
+
+from src.vision_branch.backbone import mobilenet_backbone
 
 
 class SiameseNetwork(nn.Module):
-    def __init__(self, embedding_dim: int = 128) -> None:
+    def __init__(self, embedding_dim: int = 128, pretrained: bool = True) -> None:
         super().__init__()
 
-        mobilenet = models.mobilenet_v2(weights=models.MobileNet_V2_Weights.IMAGENET1K_V1)
-        self.backbone = mobilenet.features
+        self.backbone = mobilenet_backbone(pretrained)
 
         self.head = nn.Sequential(
             nn.AdaptiveAvgPool2d((1, 1)),

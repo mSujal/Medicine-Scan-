@@ -1,24 +1,3 @@
-"""
-Terminal checker for MediScan. Run from the project root (the folder that
-contains src/ and data/).
-
-  Full pipeline (text + vision + decision):
-      python check.py front.jpg back.jpg
-      python check.py back.jpg                  # one image: text only, vision is skipped
-
-  OCR only (no vision model loaded, no decision layer):
-      python check.py back.jpg --ocr-only
-
-  Look at what preprocessing feeds the OCR, and the text per variant:
-      python check.py back.jpg --ocr-only --debug-dir debug_out
-
-  Just the upload quality check (glare / blur), no OCR:
-      python check.py back.jpg --quality
-
-Options:
-  --no-fast     full variants x rotations grid (slower)
-  --hard        always add adaptive / inverted-adaptive variants
-"""
 from __future__ import annotations
 
 import argparse
@@ -30,7 +9,7 @@ from pathlib import Path
 import pandas as pd
 from PIL import Image
 
-sys.path.insert(0, str(Path(__file__).resolve().parent))
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
 
 def _load(path: str) -> Image.Image:
@@ -58,14 +37,13 @@ def main() -> None:
     if len(args.images) > 2:
         ap.error("give one or two images")
 
-    # ---------------- quality check only ----------------
     if args.quality:
         from src.preprocess import check_quality
         for p in args.images:
             print(p, json.dumps(check_quality(_load(p)), indent=2))
         return
 
-    from src.config import load_config
+    from src.config import load_config, resolve_path
     cfg = load_config()
     ocr_cfg = cfg.setdefault("ocr", {})
     if args.no_fast:
@@ -73,14 +51,14 @@ def main() -> None:
     if args.hard:
         ocr_cfg["hard_mode"] = True
 
-    # ---------------- OCR only ----------------
     if args.ocr_only:
+        from src.pipeline import _adapt_ref_db
         from src.text_branch.ocr import extract_raw_text, extract_text
 
-        ref_path = Path("data/reference_db.csv")
-        ref_db = pd.read_csv(ref_path) if ref_path.exists() else pd.DataFrame()
+        ref_path = resolve_path(cfg, "reference_db")
+        ref_db = _adapt_ref_db(pd.read_csv(ref_path)) if ref_path.is_file() else pd.DataFrame()
         if ref_db.empty:
-            print("WARNING: data/reference_db.csv missing or empty: nothing can match.")
+            print(f"WARNING: {ref_path} missing or empty: nothing can match.")
 
         for p in args.images:
             img = _load(p)
@@ -109,14 +87,12 @@ def main() -> None:
                 print(f"debug files -> {out}/")
         return
 
-    # ---------------- full pipeline ----------------
     from src.pipeline import predict_from_paths
 
     path_a = args.images[0]
     path_b = args.images[1] if len(args.images) == 2 else None
     result = _timed("predict", predict_from_paths, path_a, path_b)
     print(json.dumps(result, indent=2, default=str, ensure_ascii=False))
-
 
 if __name__ == "__main__":
     main()

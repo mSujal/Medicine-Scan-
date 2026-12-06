@@ -1,0 +1,56 @@
+brand,aliases,country,form,ingredients,strengths,usage_yours,usage_derived_primary,usage_derived_all,usage_agrees,india_rows_with_same_name,india_top_composition,india_vs_yours,source,verified_from_pack,needs_review,notes
+aciloc,,,,ranitidine,150 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,4,ranitidine,same,collected|online,,False,
+aladin,,,,fexofenadine,180 mg,allergy,allergy,allergy,True,1,fexofenadine,same,online,,False,
+alernil,,,,fexofenadine,180 mg,allergy,allergy,allergy,True,2,fexofenadine,same,online,,False,
+allegra,,,,fexofenadine,120 mg,allergy,allergy,allergy,True,3,fexofenadine,same,collected|online|real,,False,
+almox,,,,amoxicillin,500 mg,antibiotic,antibiotic,antibiotic,True,12,amoxicillin,same,real,,False,
+armetro,,,,metronidazole,400 mg,antibiotic,antibiotic,antibiotic,True,0,,not_found_in_india_file,real,,False,
+arsildx,arsil dx,,,dextromethorphan+phenylephrine+chlorpheniramine,15 mg/5 ml+5 mg/5 ml+2 mg/5 ml,cough_cold,cough_cold,cough_cold;allergy,True,0,,not_found_in_india_file,real,,False,
+aryadine,,,,povidone-iodine,1 % w/v,cough_cold,other,other,False,0,,not_found_in_india_file,real,,True,your category 'cough|cold' differs from ingredient-derived 'other'
+atm500,atm 500,,,azithromycin,500 mg,antibiotic,antibiotic,antibiotic,True,0,,not_found_in_india_file,collected,,False,
+c-rantin,crantin,,,ranitidine,150 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,0,,not_found_in_india_file,collected,,False,
+cetamol,,,,paracetamol,500 mg,fever_pain,fever_pain,fever_pain,True,3,paracetamol,same,online|real,,False,
+chymoral,chymoral forte,,,trypsin chymotrypsin,100000 AU,fever_pain,fever_pain,fever_pain,True,3,trypsin chymotrypsin,same,real,,False,
+codep-p,codep p,,,paracetamol+codeine,500 mg+10 mg,fever_pain,cough_cold,fever_pain;cough_cold,True,0,,not_found_in_india_file,collected,,False,
+codomol,,,,paracetamol+codeine,500 mg+10 mg,fever_pain,cough_cold,fever_pain;cough_cold,True,0,,not_found_in_india_file,online,,False,
+decold,decold total,,,paracetamol+phenylephrine+chlorpheniramine,500 mg+5 mg+2 mg,cough_cold,cough_cold,fever_pain;cough_cold;allergy,True,3,caffeine+chlorpheniramine,different,online,,True,India product with same name has a different composition
+digene,,,,aluminium hydroxide+magnesium hydroxide+simethicone,300 mg+25 mg+25 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,0,,not_found_in_india_file,collected,,False,
+domstal,,,,domperidone,10 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,10,domperidone,same,online,,False,
+dpain,d-pain,,,paracetamol+ibuprofen,325 mg+400 mg,fever_pain,fever_pain,fever_pain,True,5,diclofenac,different,real,,True,India product with same name has a different composition
+eidoper,,,,loperamide,2 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,0,,not_found_in_india_file,real,,False,
+esozol,,,,esomeprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,2,esomeprazole,same,online,,False,
+etoret,,,,etoricoxib,60 mg,fever_pain,fever_pain,fever_pain,True,0,,not_found_in_india_file,real,,False,
+ascoril+,ascoril|ascoril plus|ascoril expectorant,,,terbutaline+bromhexine+guaifenesin+menthol,1.25 mg/5 ml+2 mg/5 ml+50 mg/5 ml+0.5 mg/5 ml,cough_cold,cough_cold,cough_cold,True,6,ambroxol+levosalbutamol,different,online,,True,India product with same name has a different composition
+febexplus,febex plus,,,paracetamol+phenylephrine+chlorpheniramine,500 mg+10 mg+5 mg,cough_cold,cough_cold,fever_pain;cough_cold;allergy,True,0,,not_found_in_india_file,collected,,False,
+flexon,,,,ibuprofen+paracetamol,400 mg+325 mg,fever_pain,fever_pain,fever_pain,True,4,ibuprofen+paracetamol,same,collected|online|real,,False,
+hicet,,,,cetirizine,10 mg,allergy,allergy,allergy,True,2,cetirizine,same,collected,,False,
+levocet,,,,levocetirizine,5 mg,allergy,allergy,allergy,True,10,levocetirizine+montelukast,india_superset_of_yours,online,,False,
+levokast,,,,levocetirizine+montelukast,5 mg+10 mg,allergy,allergy,allergy,True,3,levocetirizine+montelukast,same,real,,False,
+levrix,,,,levocetirizine,5 mg,allergy,allergy,allergy,True,0,,not_found_in_india_file,online,,False,
+lowflam,,,,aceclofenac,100 mg,fever_pain,fever_pain,fever_pain,True,0,,not_found_in_india_file,real,,False,
+medomol,,,,paracetamol,500 mg,fever_pain,fever_pain,fever_pain,True,12,paracetamol,same,collected|online,,False,
+meftal,,,,mefenamic acid,500 mg,fever_pain,fever_pain,fever_pain,True,4,mefenamic acid,same,collected,,False,
+neurobforte,neurob forte|neuro b forte,,,methylcobalamin,1500 mcg,fever_pain,other,other,False,0,,not_found_in_india_file,real,,True,your category 'fever|pain' differs from ingredient-derived 'other'
+nexpro,,,,esomeprazole,20 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,8,esomeprazole,same,online,,False,
+niko,,,,paracetamol,500 mg,fever_pain,fever_pain,fever_pain,True,0,,not_found_in_india_file,collected|online,,False,
+nims,,,,nimesulide,100 mg,fever_pain,fever_pain,fever_pain,True,4,nimesulide+serratiopeptidase,india_superset_of_yours,real,,False,
+odipan,,,,pantoprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,1,pantoprazole,same,real,,False,
+omecap,,,,omeprazole,20 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,3,omeprazole,same,online,,False,
+omepraz,,,,omeprazole,20 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,5,omeprazole,same,online,,False,
+painzox,,,,chlorzoxazone+paracetamol,250 mg+500 mg,fever_pain,fever_pain,fever_pain,True,0,,not_found_in_india_file,collected,,False,
+pamol,,,,paracetamol,500 mg,fever_pain,fever_pain,fever_pain,True,1,paracetamol,same,collected,,False,
+panolase,,,,pancreatin+hemicellulase+bile constituents,192 mg+50 mg+25 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,0,,not_found_in_india_file,collected,,False,
+pantafast,,,,pantoprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,1,pantoprazole,same,online,,False,
+pantocid,,,,pantoprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,8,pantoprazole,same,online,,False,
+pantop,,,,pantoprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,8,pantoprazole,same,online|real,,False,
+pazocid,,,,pantoprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,3,oxetacaine+sucralfate,different,collected|real,,True,India product with same name has a different composition
+pepcia,,,,famotidine,20 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,2,rabeprazole,different,online,,True,India product with same name has a different composition
+primol,,,,paracetamol,500 mg,fever_pain,fever_pain,fever_pain,True,7,paracetamol,same,real,,False,
+razo,,,,rabeprazole,20 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,9,rabeprazole,same,online,,False,
+rhinex,,,,paracetamol+phenylephrine+pheniramine,500 mg+10 mg+7.5 mg,cough_cold,cough_cold,fever_pain;cough_cold;allergy,True,0,,not_found_in_india_file,online,,False,
+set,,,,cetirizine,10 mg,allergy,allergy,allergy,True,8,sertraline,different,real,,True,India product with same name has a different composition
+sinex,,,,oxymetazoline,0.05 %,cough_cold,cough_cold,cough_cold,True,1,paracetamol+phenylpropanolamine,different,collected|online|real,,True,India product with same name has a different composition
+sompraz,,,,esomeprazole,40 mg,gastric_antacid,gastric_antacid,gastric_antacid,True,6,domperidone+esomeprazole,india_superset_of_yours,online,,False,
+tusqd,tusq-d,,,dextromethorphan+phenylephrine+chlorpheniramine,15 mg/5 ml+5 mg/5 ml+2 mg/5 ml,cough_cold,cough_cold,cough_cold;allergy,True,0,,not_found_in_india_file,online|real,,False,
+tusqx,tusq-x,,,ambroxol+guaifenesin+terbutaline,15 mg/5 ml+50 mg/5 ml+1.25 mg/5 ml,cough_cold,cough_cold,cough_cold,True,1,ambroxol+guaifenesin,india_subset_of_yours (source keeps only 2 ingredients),real,,False,
+zoxafen,,,,chlorzoxazone+paracetamol,250 mg+500 mg,fever_pain,fever_pain,fever_pain,True,0,,not_found_in_india_file,real,,False,

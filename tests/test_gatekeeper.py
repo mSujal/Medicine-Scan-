@@ -19,7 +19,6 @@ def main():
 
     print(f"Testing image: {image_path}")
 
-    # 0 = Front (Box), 1 = Back (Foil), 2 = Not Medicine
     labels = {0: "Front (Medicine)", 1: "Back (Medicine)", 2: "Not Medicine (Reject)"}
 
     try:
@@ -30,7 +29,6 @@ def main():
         print(f"Prediction: {result} (Class {prediction})")
     except Exception as e:
         print(f"Error processing image: {e}")
-
 
 if __name__ == "__main__":
     main()

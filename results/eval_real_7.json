@@ -1,0 +1,37 @@
+{
+  "n": 7,
+  "brand_ok": 1,
+  "brand_total": 1,
+  "brand_accuracy": 1.0,
+  "usage_ok": 1,
+  "usage_total": 1,
+  "usage_accuracy": 1.0,
+  "abstained": 6,
+  "abstain_rate": 0.8571428571428571,
+  "confident_wrong": 0,
+  "confidently_wrong_rate": 0.0,
+  "coverage": 0.14285714285714285,
+  "per_usage": {
+    "cough_cold": {
+      "accuracy": 1.0,
+      "n": 1
+    }
+  },
+  "confusion": {
+    "allergy": {
+      "uncertain": 2
+    },
+    "fever_pain": {
+      "uncertain": 1
+    },
+    "cough_cold": {
+      "cough_cold": 1
+    },
+    "out_of_scope": {
+      "uncertain": 1
+    },
+    "not_medicine": {
+      "uncertain": 2
+    }
+  }
+}

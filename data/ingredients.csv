@@ -1,0 +1,798 @@
+ingredient_id,canonical_name,aliases,usage,primary_usage,supported,drug_class,n_products,common_strengths,confusable_with,confusable_cross_category,label_source,confidence,needs_review,notes
+levocetirizine,levocetirizine,levocetirizine dihydrochloride,allergy,allergy,True,antihistamine_nonsedating,6117,5mg|2.5mg|2.5mg/5ml|10mg,cetirizine,False,claude_draft,high,False,
+montelukast,montelukast,montelukast sodium,allergy,allergy,True,leukotriene_antagonist,4837,10mg|4mg|4mg/5ml|5mg,,,claude_draft,medium,True,Allergic rhinitis; also asthma
+chlorpheniramine,chlorpheniramine,chlorphenamine|chlorpheniramine maleate,allergy;cough_cold,allergy,True,antihistamine_sedating,3416,2mg/5ml|2mg|4mg|1mg,dexchlorpheniramine|pheniramine,False,claude_draft,high,False,Allergy and cold symptoms
+cetirizine,cetirizine,cetirizine dihydrochloride|cetirizine hydrochloride,allergy,allergy,True,antihistamine_nonsedating,1610,5mg|10mg|5mg/5ml|2.5mg/5ml,levocetirizine,False,claude_draft,high,False,
+fexofenadine,fexofenadine,fexofenadine hcl|fexofenadine hydrochloride,allergy,allergy,True,antihistamine_nonsedating,1538,120mg|180mg|30mg/5ml|30mg,,,claude_draft,high,False,
+cyproheptadine,cyproheptadine,,allergy,allergy,True,antihistamine_sedating,1012,2mg|2mg/5ml|4mg|5ml,,,claude_draft,medium,True,Allergy; also appetite stimulant
+hydroxyzine,hydroxyzine,,allergy,allergy,True,antihistamine_sedating,390,25mg|10mg|10mg/5ml|6mg,,,claude_draft,medium,True,Allergy / itching; also used for anxiety
+diphenhydramine,diphenhydramine,,allergy;cough_cold,allergy,True,antihistamine_sedating,374,25mg|14.08mg/5ml|14.08mg|12.5mg,,,claude_draft,medium,True,"Allergy, cold symptoms; also sleep aid"
+bilastine,bilastine,,allergy,allergy,True,antihistamine_nonsedating,220,20mg|40mg|2.5mg/ml|10mg/5ml,,,claude_draft,high,False,
+desloratadine,desloratadine,,allergy,allergy,True,antihistamine_nonsedating,188,5mg|10mg|2.5mg|2.5mg/5ml,loratadine,False,claude_draft,high,False,
+loratadine,loratadine,,allergy,allergy,True,antihistamine_nonsedating,177,10mg|5mg|5mg/5ml|2.5mg,desloratadine|olopatadine,False,claude_draft,high,False,
+promethazine,promethazine,,allergy,allergy,True,antihistamine_sedating,150,5mg/5ml|5mg|25mg|2.5mg,,,claude_draft,medium,True,Also used for nausea and sedation
+ebastine,ebastine,,allergy,allergy,True,antihistamine_nonsedating,110,10mg|20mg|5mg,,,claude_draft,high,False,
+dexchlorpheniramine,dexchlorpheniramine,,allergy;cough_cold,allergy,True,antihistamine_sedating,58,6mg|2mg|60mg|4mg,chlorpheniramine,False,claude_draft,high,False,Allergy and cold symptoms
+triprolidine,triprolidine,,allergy;cough_cold,allergy,True,antihistamine_sedating,57,1.25mg/5ml|1.25mg|2.5mg|0.625mg,,,claude_draft,high,False,Allergy and cold symptoms
+olopatadine,olopatadine,,allergy,allergy,True,antihistamine,23,5mg|2.5mg,loratadine,False,claude_draft,medium,True,Astemizole/terfenadine are withdrawn in many countries
+rupatadine,rupatadine,,allergy,allergy,True,antihistamine_nonsedating,16,10mg|5mg,,,claude_draft,high,False,
+ketotifen,ketotifen,,allergy,allergy,True,antihistamine,12,1mg,,,claude_draft,medium,True,Astemizole/terfenadine are withdrawn in many countries
+astemizole,astemizole,,allergy,allergy,True,antihistamine,9,10mg|5mg,,,claude_draft,medium,True,Astemizole/terfenadine are withdrawn in many countries
+terfenadine,terfenadine,,allergy,allergy,True,antihistamine,8,60mg|30mg|120mg,,,claude_draft,medium,True,Astemizole/terfenadine are withdrawn in many countries
+pheniramine,pheniramine,,allergy;cough_cold,allergy,True,antihistamine_sedating,6,25mg|50mg|25mg/5ml|100mg,chlorpheniramine,False,claude_draft,high,False,Allergy and cold symptoms
+bepotastine,bepotastine,,allergy,allergy,True,antihistamine,5,10mg,,,claude_draft,medium,True,Rare; check label
+clemastine,clemastine,,allergy,allergy,True,antihistamine,3,0.5mg|1mg,,,claude_draft,medium,True,Rare; check label
+dimethindene,dimethindene,,allergy,allergy,True,antihistamine,3,2.5mg|1mg,,,claude_draft,medium,True,Rare; check label
+methdilazine,methdilazine,,allergy,allergy,True,antihistamine,1,8mg,,,claude_draft,medium,True,Rare; check label
+mizolastine,mizolastine,,allergy,allergy,True,antihistamine,1,10mg,,,claude_draft,medium,True,Rare; check label
+cefixime,cefixime,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,8801,200mg|100mg|50mg|50mg/5ml,,,claude_draft,high,False,
+ofloxacin,ofloxacin,,antibiotic,antibiotic,True,fluoroquinolone,8114,200mg|50mg|50mg/5ml|400mg,balofloxacin|ciprofloxacin|levofloxacin|norfloxacin|pefloxacin,False,claude_draft,high,False,
+clavulanic_acid,clavulanic acid,clavulanate|potassium clavulanate,antibiotic,antibiotic,True,beta_lactamase_inhibitor,7826,125mg|28.5mg|31.25mg|28.5mg/5ml,,,claude_draft,high,False,Used only together with a penicillin / cephalosporin
+amoxicillin,amoxicillin,amoxicilin|amoxycillin,antibiotic,antibiotic,True,penicillin,7682,500mg|250mg|200mg|125mg,ampicillin,False,claude_draft,high,False,
+cefpodoxime,cefpodoxime,cefpodoxime proxetil,antibiotic,antibiotic,True,cephalosporin_beta_lactam,5980,200mg|100mg|50mg|50mg/5ml,,,claude_draft,high,False,
+azithromycin,azithromycin,azithromycin dihydrate,antibiotic,antibiotic,True,macrolide,5292,250mg|500mg|100mg|200mg,clarithromycin,False,claude_draft,high,False,
+ornidazole,ornidazole,,antibiotic,antibiotic,True,nitroimidazole,3071,500mg|125mg|125mg/5ml|250mg,tinidazole,False,claude_draft,medium,True,"Bacterial and protozoal infections (amoebiasis, giardia)"
+cefuroxime,cefuroxime,cefuroxime axetil,antibiotic,antibiotic,True,cephalosporin_beta_lactam,2807,500mg|250mg|125mg|125mg/5ml,,,claude_draft,high,False,
+levofloxacin,levofloxacin,,antibiotic,antibiotic,True,fluoroquinolone,2202,500mg|250mg|750mg|125mg,ofloxacin,False,claude_draft,high,False,
+ciprofloxacin,ciprofloxacin,,antibiotic,antibiotic,True,fluoroquinolone,1616,500mg|250mg|750mg|1000mg,ofloxacin,False,claude_draft,high,False,
+tinidazole,tinidazole,,antibiotic,antibiotic,True,nitroimidazole,956,600mg|300mg|500mg|150mg,ornidazole,False,claude_draft,medium,True,"Bacterial and protozoal infections (amoebiasis, giardia)"
+metronidazole,metronidazole,,antibiotic,antibiotic,True,nitroimidazole,679,100mg|120mg|100mg/5ml|120mg/5ml,,,claude_draft,medium,True,"Bacterial and protozoal infections (amoebiasis, giardia)"
+roxithromycin,roxithromycin,,antibiotic,antibiotic,True,macrolide,589,150mg|50mg|50mg/5ml|300mg,,,claude_draft,high,False,
+cloxacillin,cloxacillin,,antibiotic,antibiotic,True,penicillin,586,250mg|125mg|500mg|625mg,dicloxacillin|flucloxacillin,False,claude_draft,high,False,
+cefalexin,cefalexin,cephalexin,antibiotic,antibiotic,True,cephalosporin_beta_lactam,569,250mg|500mg|125mg|250mg/5ml,,,claude_draft,high,False,
+cefadroxil,cefadroxil,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,564,250mg|500mg|125mg|125mg/5ml,,,claude_draft,high,False,
+linezolid,linezolid,,antibiotic,antibiotic,True,other_antibacterial,549,600mg|100mg|100mg/5ml|1200mg,,,claude_draft,high,False,
+dicloxacillin,dicloxacillin,,antibiotic,antibiotic,True,penicillin,518,250mg|500mg|125mg,cloxacillin|flucloxacillin,False,claude_draft,high,False,
+norfloxacin,norfloxacin,,antibiotic,antibiotic,True,fluoroquinolone,491,400mg|100mg|200mg|100mg/5ml,ofloxacin,False,claude_draft,high,False,
+doxycycline,doxycycline,doxycycline hyclate,antibiotic,antibiotic,True,tetracycline,357,100mg|200mg|50mg|400mg,,,claude_draft,high,False,
+ampicillin,ampicillin,,antibiotic,antibiotic,True,penicillin,353,250mg|125mg|500mg|225mg,amoxicillin|bacampicillin,False,claude_draft,high,False,
+rifaximin,rifaximin,,antibiotic,antibiotic,True,other_antibacterial,322,400mg|200mg|550mg|100mg/5ml,,,claude_draft,high,False,
+isoniazid,isoniazid,,antibiotic,antibiotic,True,anti_tb,308,300mg|150mg|100mg|75mg,,,claude_draft,medium,True,Tuberculosis drugs
+clarithromycin,clarithromycin,,antibiotic,antibiotic,True,macrolide,273,250mg|500mg|125mg|125mg/5ml,azithromycin,False,claude_draft,high,False,
+gatifloxacin,gatifloxacin,,antibiotic,antibiotic,True,fluoroquinolone,273,400mg|200mg|0.3%w/v|100mg,gemifloxacin,False,claude_draft,high,False,
+rifampicin,rifampicin,,antibiotic,antibiotic,True,anti_tb,263,450mg|150mg|100mg|300mg,,,claude_draft,medium,True,Tuberculosis drugs
+sparfloxacin,sparfloxacin,,antibiotic,antibiotic,True,fluoroquinolone,258,200mg|100mg|400mg,,,claude_draft,high,False,
+clindamycin,clindamycin,,antibiotic,antibiotic,True,lincosamide,237,300mg|100mg|150mg|3gm,,,claude_draft,high,False,
+faropenem,faropenem,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,152,200mg|300mg|150mg|450mg,,,claude_draft,high,False,
+chloramphenicol,chloramphenicol,,antibiotic,antibiotic,True,other_antibacterial,145,250mg|500mg|125mg/5ml|125mg,,,claude_draft,high,False,
+sulfamethoxazole,sulfamethoxazole,,antibiotic,antibiotic,True,other_antibacterial,143,800mg|200mg|400mg|200mg/5ml,,,claude_draft,high,False,
+trimethoprim,trimethoprim,,antibiotic,antibiotic,True,other_antibacterial,139,160mg|40mg|80mg|40mg/5ml,,,claude_draft,high,False,
+pyrazinamide,pyrazinamide,,antibiotic,antibiotic,True,anti_tb,138,750mg|500mg|1000mg|300mg,,,claude_draft,medium,True,Tuberculosis drugs
+nitrofurantoin,nitrofurantoin,,antibiotic,antibiotic,True,other_antibacterial,136,100mg|50mg|25mg/5ml|10mg,,,claude_draft,high,False,
+moxifloxacin,moxifloxacin,,antibiotic,antibiotic,True,fluoroquinolone,121,400mg|0.5%w/v|250mg|5mg,,,claude_draft,high,False,
+ethambutol,ethambutol,,antibiotic,antibiotic,True,anti_tb,120,800mg|1000mg|400mg|600mg,,,claude_draft,medium,True,Tuberculosis drugs
+erythromycin,erythromycin,,antibiotic,antibiotic,True,macrolide,112,250mg|500mg|125mg|100mg,,,claude_draft,high,False,
+sultamicillin,sultamicillin,sultamicillin tosilate,antibiotic,antibiotic,True,penicillin,75,375mg|750mg|250mg,,,claude_draft,high,False,
+minocycline,minocycline,,antibiotic,antibiotic,True,tetracycline,71,100mg|50mg|45mg|65mg,,,claude_draft,high,False,
+furazolidone,furazolidone,,antibiotic,antibiotic,True,other_antibacterial,67,100mg|30mg/5ml|50mg|30mg,,,claude_draft,medium,True,Bacterial / protozoal diarrhoea
+cefaclor,cefaclor,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,65,125mg|250mg|500mg|375mg,,,claude_draft,high,False,
+cefdinir,cefdinir,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,61,300mg|125mg/5ml|125mg|150mg,,,claude_draft,high,False,
+colistin,colistin,colistin sulphate,antibiotic,antibiotic,True,other_antibacterial,57,12.5mg|25mg/5ml|25mg|12.5mg/5ml,,,claude_draft,high,False,
+tetracycline,tetracycline,,antibiotic,antibiotic,True,tetracycline,49,250mg|500mg|333mg,oxytetracycline,False,claude_draft,high,False,
+sulbactam,sulbactam,,antibiotic,antibiotic,True,beta_lactamase_inhibitor,47,150mg|250mg|125mg|500mg,,,claude_draft,high,False,Used only together with a penicillin / cephalosporin
+nalidixic_acid,nalidixic acid,,antibiotic,antibiotic,True,fluoroquinolone,30,300mg|150mg|100mg|300mg/5ml,,,claude_draft,high,False,
+gemifloxacin,gemifloxacin,,antibiotic,antibiotic,True,fluoroquinolone,26,320mg,gatifloxacin,False,claude_draft,high,False,
+lincomycin,lincomycin,,antibiotic,antibiotic,True,lincosamide,26,500mg|250mg|125mg,vancomycin,False,claude_draft,high,False,
+secnidazole,secnidazole,,antibiotic,antibiotic,True,nitroimidazole,19,1000mg|500mg|1mg,,,claude_draft,medium,True,"Bacterial and protozoal infections (amoebiasis, giardia)"
+ethionamide,ethionamide,,antibiotic,antibiotic,True,anti_tb,14,250mg,,,claude_draft,medium,True,Tuberculosis drugs
+tobramycin,tobramycin,,antibiotic,antibiotic,True,other_antibacterial,14,0.3%w/v|3%,,,claude_draft,high,False,
+cefotaxime,cefotaxime,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,13,200mg|250mg|100mg|500mg,,,claude_draft,high,False,
+lomefloxacin,lomefloxacin,,antibiotic,antibiotic,True,fluoroquinolone,12,400mg,,,claude_draft,high,False,
+cefprozil,cefprozil,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,11,500mg|250mg|125mg/5ml,,,claude_draft,high,False,
+lymecycline,lymecycline,,antibiotic,antibiotic,True,tetracycline,11,408mg,,,claude_draft,high,False,
+oxytetracycline,oxytetracycline,,antibiotic,antibiotic,True,tetracycline,11,250mg|500mg|50mg,tetracycline,False,claude_draft,high,False,
+pefloxacin,pefloxacin,,antibiotic,antibiotic,True,fluoroquinolone,11,400mg,ofloxacin,False,claude_draft,high,False,
+prulifloxacin,prulifloxacin,,antibiotic,antibiotic,True,fluoroquinolone,11,600mg,,,claude_draft,high,False,
+ceftriaxone,ceftriaxone,,antibiotic,antibiotic,True,cephalosporin_beta_lactam,10,200mg|500mg|100mg|50mg,,,claude_draft,high,False,
+cycloserine,cycloserine,,antibiotic,antibiotic,True,anti_tb,10,250mg,,,claude_draft,medium,True,Tuberculosis drugs
+penicillin_g,penicillin g,,antibiotic,antibiotic,True,penicillin,10,400000iu|800000iu|200000iu|500000iu,penicillin v,False,claude_draft,high,False,
+spiramycin,spiramycin,,antibiotic,antibiotic,True,macrolide,8,3millioniu|1.5millioniu,,,claude_draft,high,False,
+balofloxacin,balofloxacin,,antibiotic,antibiotic,True,fluoroquinolone,7,100mg|200mg,ofloxacin,False,claude_draft,high,False,
+prothionamide,prothionamide,,antibiotic,antibiotic,True,anti_tb,7,250mg,,,claude_draft,medium,True,Tuberculosis drugs
+cefetamet,cefetamet,,antibiotic,antibiotic,True,other_antibacterial,6,250mg|500mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+satranidazole,satranidazole,,antibiotic,antibiotic,True,nitroimidazole,6,300mg|75mg/5ml|500mg,,,claude_draft,medium,True,Bacterial and protozoal infections
+cefditoren,cefditoren,,antibiotic,antibiotic,True,other_antibacterial,5,200mg|100mg|50mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+vancomycin,vancomycin,,antibiotic,antibiotic,True,other_antibacterial,4,250mg|500mg,lincomycin,False,claude_draft,medium,True,Rare in tablets/syrups; check label
+neomycin,neomycin,,antibiotic,antibiotic,True,other_antibacterial,3,350mg|20mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+cefoperazone,cefoperazone,,antibiotic,antibiotic,True,other_antibacterial,2,250mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+demeclocycline,demeclocycline,,antibiotic,antibiotic,True,other_antibacterial,2,300mg|150mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+bacampicillin,bacampicillin,,antibiotic,antibiotic,True,other_antibacterial,1,200mg,ampicillin,False,claude_draft,medium,True,Rare in tablets/syrups; check label
+ceftibuten,ceftibuten,,antibiotic,antibiotic,True,other_antibacterial,1,90mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+co_trimoxazole,co-trimoxazole,,antibiotic,antibiotic,True,other_antibacterial,1,,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+flucloxacillin,flucloxacillin,flucloxacillin sodium,antibiotic,antibiotic,True,other_antibacterial,1,500mg,cloxacillin|dicloxacillin,False,claude_draft,medium,True,Rare in tablets/syrups; check label
+fosfomycin,fosfomycin,,antibiotic,antibiotic,True,other_antibacterial,1,,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+garenoxacin,garenoxacin,,antibiotic,antibiotic,True,other_antibacterial,1,200mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+levonadifloxacin,levonadifloxacin,,antibiotic,antibiotic,True,other_antibacterial,1,500mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+nimorazole,nimorazole,,antibiotic,antibiotic,True,nitroimidazole,1,500mg,,,claude_draft,medium,True,Bacterial and protozoal infections
+penicillin_v,penicillin v,,antibiotic,antibiotic,True,other_antibacterial,1,125mg,penicillin g,False,claude_draft,medium,True,Rare in tablets/syrups; check label
+rifabutin,rifabutin,,antibiotic,antibiotic,True,other_antibacterial,1,150mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+streptomycin,streptomycin,,antibiotic,antibiotic,True,other_antibacterial,1,200mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+sulfadiazine,sulfadiazine,,antibiotic,antibiotic,True,other_antibacterial,1,500mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+terizidone,terizidone,,antibiotic,antibiotic,True,other_antibacterial,1,250mg,,,claude_draft,medium,True,Rare in tablets/syrups; check label
+ambroxol,ambroxol,ambroxol hcl|ambroxol hydrochloride,cough_cold,cough_cold,True,expectorant_mucolytic,3092,15mg/5ml|30mg/5ml|30mg|15mg,,,claude_draft,high,False,
+guaifenesin,guaifenesin,guaiphenesin,cough_cold,cough_cold,True,expectorant_mucolytic,2082,50mg/5ml|50mg|100mg|100mg/5ml,,,claude_draft,high,False,
+phenylephrine,phenylephrine,phenylephrine hcl|phenylephrine hydrochloride,cough_cold,cough_cold,True,decongestant,1645,5mg/5ml|5mg|10mg|2.5mg,,,claude_draft,high,False,
+bromhexine,bromhexine,,cough_cold,cough_cold,True,expectorant_mucolytic,955,4mg|8mg|4mg/5ml|2mg/5ml,,,claude_draft,high,False,
+levosalbutamol,levosalbutamol,levalbuterol,cough_cold,cough_cold,True,bronchodilator,855,1mg/5ml|1mg|0.5mg/5ml|0.5mg,salbutamol,False,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+acebrophylline,acebrophylline,,cough_cold,cough_cold,True,expectorant_mucolytic,607,100mg|200mg|50mg/5ml|50mg,,,claude_draft,medium,True,Mucolytic + bronchodilator
+dextromethorphan,dextromethorphan,dextromethorphan hbr|dextromethorphan hydrobromide,cough_cold,cough_cold,True,antitussive,566,10mg|10mg/5ml|5mg|5mg/5ml,,,claude_draft,high,False,
+doxylamine,doxylamine,,cough_cold,cough_cold,True,antihistamine_sedating,565,10mg|20mg|25mg,,,claude_draft,low,True,Cold combos / sleep aid; also nausea of pregnancy
+terbutaline,terbutaline,,cough_cold,cough_cold,True,bronchodilator,365,1.25mg|1.25mg/5ml|2.5mg|1.5mg,,,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+doxofylline,doxofylline,,cough_cold,cough_cold,True,bronchodilator,309,400mg|100mg|800mg|650mg,,,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+phenylpropanolamine,phenylpropanolamine,,cough_cold,cough_cold,True,decongestant,281,25mg|12.5mg|10mg|12.5mg/5ml,,,claude_draft,high,False,
+acetylcysteine,acetylcysteine,,cough_cold,cough_cold,True,expectorant_mucolytic,264,600mg|150mg|300mg|200mg,,,claude_draft,high,False,
+ammonium_chloride,ammonium chloride,,cough_cold,cough_cold,True,expectorant_mucolytic,239,138mg/5ml|138mg|60mg/5ml|125mg,,,claude_draft,high,False,
+salbutamol,salbutamol,albuterol,cough_cold,cough_cold,True,bronchodilator,209,2mg|4mg|1mg|2mg/5ml,levosalbutamol,False,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+pseudoephedrine,pseudoephedrine,pseudoephedrine hydrochloride,cough_cold,cough_cold,True,decongestant,155,30mg|60mg|120mg|15mg,,,claude_draft,high,False,
+theophylline,theophylline,,cough_cold,cough_cold,True,bronchodilator,117,100mg|400mg|200mg|69mg,,,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+etofylline,etofylline,,cough_cold,cough_cold,True,bronchodilator,61,231mg|77mg|200mg|8mg,,,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+menthol,menthol,,cough_cold,cough_cold,True,cold_soothing,58,1mg|1mg/5ml|5mg|1.5mg,,,claude_draft,low,True,Topical / lozenge use
+bambuterol,bambuterol,,cough_cold,cough_cold,True,bronchodilator,24,10mg|20mg,,,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+levocloperastine,levocloperastine,,cough_cold,cough_cold,True,antitussive,23,20mg/5ml|20mg|35.4mg,,,claude_draft,high,False,
+choline_theophyllinate,choline theophyllinate,,cough_cold,cough_cold,True,bronchodilator,17,50mg/5ml|50mg|100mg|60mg/5ml,,,claude_draft,medium,True,Asthma / wheeze; often in cough syrups
+carbocisteine,carbocisteine,,cough_cold,cough_cold,True,expectorant_mucolytic,15,150mg|250mg,,,claude_draft,high,False,
+levodropropizine,levodropropizine,,cough_cold,cough_cold,True,antitussive,13,30mg/5ml|500mg,,,claude_draft,high,False,
+noscapine,noscapine,,cough_cold,cough_cold,True,antitussive,7,15mg/5ml|1.83mg/5ml|25mg|1.83mg,,,claude_draft,high,False,
+pholcodine,pholcodine,,cough_cold,cough_cold,True,antitussive,7,1.5mg/5ml|1.5mg,,,claude_draft,high,False,
+ethylmorphine,ethylmorphine,,cough_cold,cough_cold,True,antitussive,5,16mg|11mg,morphine,True,claude_draft,medium,True,Cough suppressant
+ephedrine,ephedrine,,cough_cold,cough_cold,True,bronchodilator,3,8mg|24mg,,,claude_draft,low,True,Wheeze / congestion; check label
+aminophylline,aminophylline,,cough_cold,cough_cold,True,bronchodilator,1,,,,claude_draft,low,True,Wheeze / congestion; check label
+benzonatate,benzonatate,,cough_cold,cough_cold,True,antitussive,1,100mg,,,claude_draft,medium,True,Cough suppressant
+orciprenaline,orciprenaline,,cough_cold,cough_cold,True,bronchodilator,1,10mg,,,claude_draft,low,True,Wheeze / congestion; check label
+prenoxdiazine,prenoxdiazine,,cough_cold,cough_cold,True,antitussive,1,200mg,,,claude_draft,medium,True,Cough suppressant
+oxymetazoline,oxymetazoline,,cough_cold,cough_cold,True,decongestant_nasal,0,,,,claude_draft,medium,True,Nasal decongestant (spray/drops); not a tablet or syrup active in the source file
+paracetamol,paracetamol,acetaminophen|paracetamol/acetaminophen,fever_pain,fever_pain,True,analgesic_antipyretic,17074,325mg|500mg|125mg|125mg/5ml,,,claude_draft,high,False,
+aceclofenac,aceclofenac,,fever_pain,fever_pain,True,nsaid,8947,100mg|200mg|50mg|50mg/5ml,,,claude_draft,high,False,
+diclofenac,diclofenac,diclofenac potassium|diclofenac sodium,fever_pain,fever_pain,True,nsaid,4643,50mg|100mg|75mg|25mg,,,claude_draft,high,False,
+nimesulide,nimesulide,,fever_pain,fever_pain,True,nsaid,3275,100mg|50mg|200mg|50mg/5ml,,,claude_draft,high,False,
+mefenamic_acid,mefenamic acid,,fever_pain,fever_pain,True,nsaid,2651,250mg|50mg|100mg|50mg/5ml,tolfenamic acid,False,claude_draft,high,False,
+thiocolchicoside,thiocolchicoside,,fever_pain,fever_pain,True,muscle_relaxant,2061,4mg|8mg|16mg|100mg,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+etoricoxib,etoricoxib,,fever_pain,fever_pain,True,nsaid,1971,60mg|90mg|120mg,,,claude_draft,high,False,
+serratiopeptidase,serratiopeptidase,,fever_pain,fever_pain,True,anti_inflammatory_enzyme,1822,10mg|15mg|5mg|20mg,,,claude_draft,low,True,Swelling / inflammation; usually sold with an analgesic
+chlorzoxazone,chlorzoxazone,,fever_pain,fever_pain,True,muscle_relaxant,1026,250mg|500mg|325mg|100mg,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+trypsin,trypsin,,fever_pain,fever_pain,True,anti_inflammatory_enzyme,1025,48mg|96mg|90mg|45mg,,,claude_draft,low,True,Swelling / inflammation; usually sold with an analgesic
+bromelain,bromelain,,fever_pain,fever_pain,True,anti_inflammatory_enzyme,1001,90mg|180mg|48mg|80mg,,,claude_draft,low,True,Swelling / inflammation; usually sold with an analgesic
+tramadol,tramadol,tramadol hydrochloride,fever_pain,fever_pain,True,opioid_analgesic,939,37.5mg|50mg|100mg|18.75mg,,,claude_draft,high,False,Prescription opioid
+aspirin,aspirin,acetylsalicylic acid,fever_pain,fever_pain,True,nsaid,937,75mg|150mg|50mg|10mg,,,claude_draft,medium,True,"Low-dose aspirin (75-150 mg) is used as a blood thinner, not for pain; check strength"
+caffeine,caffeine,,fever_pain,fever_pain,True,analgesic_adjuvant,880,30mg|25mg|15mg|16mg,,,claude_draft,low,True,Added to painkillers for headache; alone it is a stimulant
+ibuprofen,ibuprofen,,fever_pain,fever_pain,True,nsaid,476,400mg|100mg|200mg|100mg/5ml,dexibuprofen,False,claude_draft,high,False,
+lornoxicam,lornoxicam,,fever_pain,fever_pain,True,nsaid,427,8mg|4mg|16mg|2mg,,,claude_draft,high,False,
+etodolac,etodolac,,fever_pain,fever_pain,True,nsaid,233,400mg|600mg|300mg|200mg,s-etodolac,False,claude_draft,high,False,
+trypsin_chymotrypsin,trypsin chymotrypsin,chymotrypsin|trypsin and chymotrypsin|trypsin-chymotrypsin,fever_pain,fever_pain,True,anti_inflammatory_enzyme,212,100000au|50000iu|50000au|100000iu,,,claude_draft,low,True,Swelling / inflammation; usually sold with an analgesic
+piroxicam,piroxicam,,fever_pain,fever_pain,True,nsaid,204,20mg|10mg|40mg|60mg,,,claude_draft,high,False,
+tolperisone,tolperisone,,fever_pain,fever_pain,True,muscle_relaxant,200,150mg|450mg|50mg|100mg,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+codeine,codeine,codeine phosphate,fever_pain;cough_cold,fever_pain,True,opioid_analgesic,195,10mg|10mg/5ml|30mg|15mg,,,claude_draft,medium,True,Pain and cough suppressant; prescription opioid
+tizanidine,tizanidine,,fever_pain,fever_pain,True,muscle_relaxant,181,2mg|250mg|2.5mg|4mg,nizatidine,True,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+naproxen,naproxen,,fever_pain,fever_pain,True,nsaid,167,500mg|250mg|750mg|375mg,,,claude_draft,high,False,
+tapentadol,tapentadol,,fever_pain,fever_pain,True,opioid_analgesic,159,50mg|100mg|75mg|150mg,,,claude_draft,high,False,Prescription opioid
+ketorolac,ketorolac,,fever_pain,fever_pain,True,nsaid,117,10mg|0.5%w/v,,,claude_draft,high,False,
+flupirtine,flupirtine,,fever_pain,fever_pain,True,analgesic,105,100mg|400mg,,,claude_draft,medium,True,Non-opioid analgesic (restricted in many countries)
+rofecoxib,rofecoxib,,fever_pain,fever_pain,True,nsaid,105,25mg|50mg|12.5mg|100mg,,,claude_draft,high,False,
+valdecoxib,valdecoxib,,fever_pain,fever_pain,True,nsaid,65,20mg|10mg|40mg,,,claude_draft,high,False,
+metaxalone,metaxalone,,fever_pain,fever_pain,True,muscle_relaxant,54,400mg,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+indomethacin,indomethacin,,fever_pain,fever_pain,True,nsaid,53,75mg|25mg|50mg,,,claude_draft,high,False,
+eperisone,eperisone,,fever_pain,fever_pain,True,muscle_relaxant,50,150mg|50mg|75mg|50mg/5ml,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+celecoxib,celecoxib,,fever_pain,fever_pain,True,nsaid,44,200mg|100mg|90mg,,,claude_draft,high,False,
+meloxicam,meloxicam,,fever_pain,fever_pain,True,nsaid,29,15mg|7.5mg|10mg,,,claude_draft,high,False,
+cyclobenzaprine,cyclobenzaprine,,fever_pain,fever_pain,True,muscle_relaxant,23,15mg|5mg|30mg|4mg,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+dextropropoxyphene,dextropropoxyphene,,fever_pain,fever_pain,True,opioid_analgesic,22,65mg|500mg|32.5mg,,,claude_draft,high,False,Prescription opioid
+ketoprofen,ketoprofen,,fever_pain,fever_pain,True,nsaid,15,50mg|100mg|25mg,dexketoprofen,False,claude_draft,high,False,
+methocarbamol,methocarbamol,,fever_pain,fever_pain,True,muscle_relaxant,13,350mg|400mg|750mg|500mg,,,claude_draft,medium,True,Muscle spasm / pain; usually sold with an analgesic
+oxyphenbutazone,oxyphenbutazone,,fever_pain,fever_pain,True,nsaid,6,100mg,,,claude_draft,medium,True,Rare; check label
+carisoprodol,carisoprodol,,fever_pain,fever_pain,True,nsaid,5,350mg|175mg,,,claude_draft,medium,True,Rare; check label
+dexibuprofen,dexibuprofen,,fever_pain,fever_pain,True,nsaid,5,300mg|400mg|200mg,ibuprofen,False,claude_draft,medium,True,Rare; check label
+pentazocine,pentazocine,,fever_pain,fever_pain,True,nsaid,5,15mg|25mg,,,claude_draft,medium,True,Rare; check label
+s_etodolac,s-etodolac,,fever_pain,fever_pain,True,nsaid,4,200mg,etodolac,False,claude_draft,medium,True,Rare; check label
+dexketoprofen,dexketoprofen,,fever_pain,fever_pain,True,nsaid,3,25mg,ketoprofen,False,claude_draft,medium,True,Rare; check label
+metamizole,metamizole,,fever_pain,fever_pain,True,nsaid,3,500mg|0.5mg,,,claude_draft,medium,True,Rare; check label
+flurbiprofen,flurbiprofen,,fever_pain,fever_pain,True,nsaid,2,10mg|5mg,,,claude_draft,medium,True,Rare; check label
+nefopam,nefopam,,fever_pain,fever_pain,True,nsaid,2,30mg,,,claude_draft,medium,True,Rare; check label
+phenyramidol,phenyramidol,,fever_pain,fever_pain,True,nsaid,2,fenyramidol,,,claude_draft,medium,True,Rare; check label
+tolmetin,tolmetin,,fever_pain,fever_pain,True,nsaid,2,600mg,,,claude_draft,medium,True,Rare; check label
+zaltoprofen,zaltoprofen,,fever_pain,fever_pain,True,nsaid,2,80mg,,,claude_draft,medium,True,Rare; check label
+amtolmetin_guacil,amtolmetin guacil,,fever_pain,fever_pain,True,nsaid,1,600mg,,,claude_draft,medium,True,Rare; check label
+choline_salicylate,choline salicylate,,fever_pain,fever_pain,True,nsaid,1,,,,claude_draft,medium,True,Rare; check label
+oxaprozin,oxaprozin,,fever_pain,fever_pain,True,nsaid,1,600gm,,,claude_draft,medium,True,Rare; check label
+tenoxicam,tenoxicam,,fever_pain,fever_pain,True,nsaid,1,20mg,,,claude_draft,medium,True,Rare; check label
+tolfenamic_acid,tolfenamic acid,,fever_pain,fever_pain,True,nsaid,1,200mg,mefenamic acid,False,claude_draft,medium,True,Rare; check label
+domperidone,domperidone,domperidone maleate,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,8857,30mg|10mg|15mg|20mg,,,claude_draft,high,False,Nausea / vomiting
+rabeprazole,rabeprazole,rabeprazole sodium,gastric_antacid,gastric_antacid,True,ppi,6849,20mg|40mg|10mg|30mg,dexrabeprazole,False,claude_draft,high,False,
+pantoprazole,pantoprazole,pantoprazole sodium,gastric_antacid,gastric_antacid,True,ppi,5065,40mg|20mg|30mg|80mg,lansoprazole,False,claude_draft,high,False,
+omeprazole,omeprazole,,gastric_antacid,gastric_antacid,True,ppi,2343,20mg|10mg|40mg|5mg,esomeprazole,False,claude_draft,high,False,
+levosulpiride,levosulpiride,,gastric_antacid,gastric_antacid,True,prokinetic,1703,75mg|25mg|50mg|100mg,,,claude_draft,medium,True,Also an antipsychotic at higher doses
+ondansetron,ondansetron,ondansetron hydrochloride,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,1499,4mg|2mg/5ml|2mg|8mg,,,claude_draft,high,False,Nausea / vomiting
+lactobacillus,lactobacillus,,gastric_antacid,gastric_antacid,True,probiotic,1463,60millionspores|5billionspores|2.5billionspores|60millioncells,,,claude_draft,medium,True,Gut health / diarrhoea
+esomeprazole,esomeprazole,esomeprazole magnesium,gastric_antacid,gastric_antacid,True,ppi,1114,40mg|20mg|30mg,omeprazole,False,claude_draft,high,False,
+drotaverine,drotaverine,,gastric_antacid,gastric_antacid,True,antispasmodic,1112,80mg|40mg|20mg/5ml|10mg,,,claude_draft,medium,True,Abdominal cramps / IBS
+dicyclomine,dicyclomine,dicycloverine,gastric_antacid,gastric_antacid,True,antispasmodic,947,10mg|20mg|10mg/5ml|5mg,,,claude_draft,medium,True,Abdominal cramps / IBS
+sucralfate,sucralfate,,gastric_antacid,gastric_antacid,True,antacid,761,1000mg|1000mg/10ml|1gm|500mg/5ml,,,claude_draft,high,False,
+simethicone,simethicone,simeticone,gastric_antacid,gastric_antacid,True,anti_gas,663,20mg|50mg|20mg/5ml|40mg,dimethicone,False,claude_draft,medium,True,Gas / bloating
+oxetacaine,oxetacaine,,gastric_antacid,gastric_antacid,True,antacid_adjuvant,630,20mg|10mg|10mg/5ml|20mg/10ml,,,claude_draft,medium,True,Local anaesthetic added to antacid gels/syrups
+magaldrate,magaldrate,,gastric_antacid,gastric_antacid,True,antacid,615,400mg|480mg|400mg/5ml|540mg,,,claude_draft,high,False,
+itopride,itopride,,gastric_antacid,gastric_antacid,True,prokinetic,409,150mg|50mg|40mg|120mg,,,claude_draft,medium,True,Gut motility / indigestion / constipation
+ranitidine,ranitidine,ranitidine hydrochloride,gastric_antacid,gastric_antacid,True,h2_blocker,311,150mg|300mg|75mg/5ml|75mg,,,claude_draft,high,False,
+lansoprazole,lansoprazole,,gastric_antacid,gastric_antacid,True,ppi,277,30mg|15mg|0.25mg|0.5mg,dexlansoprazole|pantoprazole,False,claude_draft,high,False,
+sodium_picosulfate,sodium picosulfate,,gastric_antacid,gastric_antacid,True,laxative,220,3.33mg|5mg/5ml|10mg|5mg,,,claude_draft,medium,True,Constipation
+aluminium_hydroxide,aluminium hydroxide,aluminum hydroxide,gastric_antacid,gastric_antacid,True,antacid,194,250mg|0.291mg/5ml|250mg/5ml|291mg,,,claude_draft,high,False,
+pancreatin,pancreatin,,gastric_antacid,gastric_antacid,True,digestive_enzyme,170,100mg|170mg|300mg|192mg,,,claude_draft,medium,True,Indigestion
+clidinium,clidinium,,gastric_antacid,gastric_antacid,True,antispasmodic,150,2.5mg|12.5mg|5mg,,,claude_draft,medium,True,Abdominal cramps / IBS
+liquid_paraffin,liquid paraffin,,gastric_antacid,gastric_antacid,True,laxative,128,1.25ml|3.75ml|1.25ml/5ml|1.25mg/5ml,,,claude_draft,medium,True,Constipation
+lactulose,lactulose,,gastric_antacid,gastric_antacid,True,laxative,122,10gm|3.35gm|3.35gm/5ml|3.325gm,,,claude_draft,medium,True,Constipation
+sodium_bicarbonate,sodium bicarbonate,,gastric_antacid,gastric_antacid,True,antacid,115,500mg|1000mg|270mg|1000mg/15ml,,,claude_draft,medium,True,Also used for other purposes
+mebeverine,mebeverine,,gastric_antacid,gastric_antacid,True,antispasmodic,97,135mg|200mg|10mg,,,claude_draft,medium,True,Abdominal cramps / IBS
+famotidine,famotidine,,gastric_antacid,gastric_antacid,True,h2_blocker,95,20mg|40mg|10mg,,,claude_draft,high,False,
+lactic_acid_bacillus,lactic acid bacillus,,gastric_antacid,gastric_antacid,True,probiotic,94,60millionspores|80millionspores|2.5millioncells,,,claude_draft,medium,True,Gut health / diarrhoea
+racecadotril,racecadotril,,gastric_antacid,gastric_antacid,True,antidiarrheal,92,100mg|15mg|10mg|30mg,,,claude_draft,high,False,
+loperamide,loperamide,loperamide hydrochloride,gastric_antacid,gastric_antacid,True,antidiarrheal,91,2mg|10mg|2mspores|1mg,,,claude_draft,high,False,
+prochlorperazine,prochlorperazine,,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,91,5mg,,,claude_draft,medium,True,Nausea / vertigo; also an antipsychotic
+dimethicone,dimethicone,,gastric_antacid,gastric_antacid,True,anti_gas,73,80mg|40mg|50mg|40mg/5ml,simethicone,False,claude_draft,medium,True,Gas / bloating
+metoclopramide,metoclopramide,,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,73,5mg|10mg|5mg/5ml|25mg,,,claude_draft,high,False,Nausea / vomiting
+ilaprazole,ilaprazole,,gastric_antacid,gastric_antacid,True,ppi,62,10mg|5mg|20mg,,,claude_draft,high,False,
+mosapride,mosapride,,gastric_antacid,gastric_antacid,True,prokinetic,58,5mg|2.5mg|15mg|10mg,,,claude_draft,medium,True,Gut motility / indigestion / constipation
+cisapride,cisapride,,gastric_antacid,gastric_antacid,True,prokinetic,57,10mg|5mg|20mg|1mg,,,claude_draft,medium,True,Gut motility / indigestion / constipation
+prucalopride,prucalopride,,gastric_antacid,gastric_antacid,True,prokinetic,56,2mg|1mg,,,claude_draft,medium,True,Gut motility / indigestion / constipation
+milk_of_magnesia,milk of magnesia,,gastric_antacid,gastric_antacid,True,antacid,41,3.75ml|11.25ml|300mg/5ml|3.75ml/5ml,,,claude_draft,high,False,
+cinitapride,cinitapride,,gastric_antacid,gastric_antacid,True,prokinetic,40,3mg|1mg,,,claude_draft,medium,True,Gut motility / indigestion / constipation
+granisetron,granisetron,,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,38,1mg|1mg/5ml|2mg,,,claude_draft,high,False,Nausea / vomiting
+lactobacillus_acidophilus,lactobacillus acidophilus,,gastric_antacid,gastric_antacid,True,probiotic,38,60millionspores|60mg|90millionspores|30mg,,,claude_draft,medium,True,Gut health / diarrhoea
+lactitol,lactitol,,gastric_antacid,gastric_antacid,True,laxative,35,66.67%w/v|3.33gm/5ml|10gm|10gm/15ml,,,claude_draft,medium,True,Constipation
+bisacodyl,bisacodyl,,gastric_antacid,gastric_antacid,True,laxative,34,5mg|10mg,,,claude_draft,medium,True,Constipation
+dexrabeprazole,dexrabeprazole,,gastric_antacid,gastric_antacid,True,ppi,34,10mg|5mg|20mg,rabeprazole,False,claude_draft,high,False,
+acotiamide,acotiamide,,gastric_antacid,gastric_antacid,True,prokinetic,32,100mg|300mg,,,claude_draft,medium,True,Gut motility / indigestion / constipation
+magnesium_trisilicate,magnesium trisilicate,,gastric_antacid,gastric_antacid,True,antacid,28,100mg|50mg|250mg,,,claude_draft,high,False,
+lafutidine,lafutidine,,gastric_antacid,gastric_antacid,True,h2_blocker,22,10mg|5mg,,,claude_draft,high,False,
+bacillus_clausii,bacillus clausii,,gastric_antacid,gastric_antacid,True,probiotic,19,2billionspores|2millionspores,,,claude_draft,medium,True,Gut health / diarrhoea
+camylofin,camylofin,,gastric_antacid,gastric_antacid,True,antispasmodic,19,50mg|25mg|12.5mg/5ml|12mg,,,claude_draft,medium,True,Abdominal cramps / IBS
+hyoscine_butylbromide,hyoscine butylbromide,butylscopolamine,gastric_antacid,gastric_antacid,True,antispasmodic,18,10mg|20mg|0.375mg,,,claude_draft,medium,True,Abdominal cramps / IBS
+bile_constituents,bile constituents,bile extract,gastric_antacid,gastric_antacid,True,digestive_enzyme,11,25mg,,,claude_draft,medium,True,Digestive enzyme / bile combination; check label
+dexlansoprazole,dexlansoprazole,,gastric_antacid,gastric_antacid,True,ppi,11,60mg|30mg,lansoprazole,False,claude_draft,high,False,
+methylpolysiloxane,methylpolysiloxane,,gastric_antacid,gastric_antacid,True,anti_gas,11,125mg|4mg|50mg|10mg,,,claude_draft,medium,True,Gas / bloating
+aprepitant,aprepitant,,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,10,125mg|80mg,,,claude_draft,medium,True,Chemotherapy-related nausea
+cimetidine,cimetidine,,gastric_antacid,gastric_antacid,True,h2_blocker,8,400mg|200mg,,,claude_draft,high,False,
+pepsin,pepsin,,gastric_antacid,gastric_antacid,True,digestive_enzyme,8,12.50mg|12.5mg|10mg/5ml,,,claude_draft,medium,True,Indigestion
+saccharomyces_boulardii,saccharomyces boulardii,,gastric_antacid,gastric_antacid,True,probiotic,8,282.5mg|2millionspores|250mg,,,claude_draft,medium,True,Gut health / diarrhoea
+alginic_acid,alginic acid,,gastric_antacid,gastric_antacid,True,antacid,6,100mg|100mg/5ml|1000mg|150mg,,,claude_draft,medium,True,Rare; check label
+alpha_amylase,alpha-amylase,,gastric_antacid,gastric_antacid,True,digestive_enzyme,6,18.75mg,,,claude_draft,low,True,Digestive aid; check label
+isopropamide,isopropamide,,gastric_antacid,gastric_antacid,True,antispasmodic,6,5mg,,,claude_draft,medium,True,Rare; check label
+otilonium,otilonium,otilonium bromide,gastric_antacid,gastric_antacid,True,antispasmodic,5,40mg,,,claude_draft,medium,True,Rare; check label
+rebamipide,rebamipide,,gastric_antacid,gastric_antacid,True,antacid,5,100mg,,,claude_draft,medium,True,Rare; check label
+colloidal_bismuth_subcitrate,colloidal bismuth subcitrate,,gastric_antacid,gastric_antacid,True,antacid,4,120mg,,,claude_draft,medium,True,Rare; check label
+diphenoxylate,diphenoxylate,,gastric_antacid,gastric_antacid,True,antidiarrheal,4,2.5mg,,,claude_draft,medium,True,Usually with atropine; prescription
+fenpiverinium,fenpiverinium,,gastric_antacid,gastric_antacid,True,antispasmodic,4,0.1mg,,,claude_draft,medium,True,Rare; check label
+hydrotalcite,hydrotalcite,,gastric_antacid,gastric_antacid,True,antacid,4,500mg,,,claude_draft,medium,True,Rare; check label
+ispaghula,ispaghula,,gastric_antacid,gastric_antacid,True,laxative,4,3.5gm|1000mg,,,claude_draft,medium,True,Constipation
+palonosetron,palonosetron,,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,4,0.5mg,,,claude_draft,medium,True,Chemotherapy-related nausea
+roxatidine,roxatidine,,gastric_antacid,gastric_antacid,True,antacid,4,75mg|150mg,,,claude_draft,medium,True,Rare; check label
+fenoverine,fenoverine,,gastric_antacid,gastric_antacid,True,antispasmodic,3,100mg|200mg,,,claude_draft,medium,True,Rare; check label
+lactobacillus_sporogenes,lactobacillus sporogenes,,gastric_antacid,gastric_antacid,True,probiotic,3,60millionspores,,,claude_draft,medium,True,Gut health
+live_freeze_dried_lactic_acid_bacteria_bifidobacteria,live freeze dried lactic acid bacteria bifidobacteria,live freeze dried lactic acid bacteria and bifidobacteria,gastric_antacid,gastric_antacid,True,probiotic,3,112.5billioncfu|40billioncfu,,,claude_draft,medium,True,Gut health
+magnesium_hydroxide,magnesium hydroxide,,gastric_antacid,gastric_antacid,True,antacid,3,100mg|240mg,,,claude_draft,medium,True,Rare; check label
+troxipide,troxipide,,gastric_antacid,gastric_antacid,True,antacid,3,100mg|300mg,,,claude_draft,medium,True,Rare; check label
+docusate,docusate,,gastric_antacid,gastric_antacid,True,laxative,2,100mg,,,claude_draft,medium,True,Constipation
+hyoscyamine,hyoscyamine,,gastric_antacid,gastric_antacid,True,antispasmodic,2,10mg|10mg/5ml,,,claude_draft,medium,True,Rare; check label
+oxyphenonium,oxyphenonium,,gastric_antacid,gastric_antacid,True,antispasmodic,2,5mg,,,claude_draft,medium,True,Rare; check label
+ramosetron,ramosetron,,gastric_antacid,gastric_antacid,True,antiemetic_prokinetic,2,5mcg|0.1mg,,,claude_draft,medium,True,Chemotherapy-related nausea
+valethamate,valethamate,,gastric_antacid,gastric_antacid,True,antispasmodic,2,10mg,,,claude_draft,medium,True,Rare; check label
+almagate,almagate,,gastric_antacid,gastric_antacid,True,antacid,1,500mg/5ml,,,claude_draft,medium,True,Rare; check label
+belladonna_dry_extract,belladonna dry extract,,gastric_antacid,gastric_antacid,True,antispasmodic,1,10mg,,,claude_draft,medium,True,Rare; check label
+charcoal,charcoal,,gastric_antacid,gastric_antacid,True,digestive_enzyme,1,500mg,,,claude_draft,low,True,Digestive aid; check label
+diastase,diastase,,gastric_antacid,gastric_antacid,True,digestive_enzyme,1,10mg,,,claude_draft,low,True,Digestive aid; check label
+fructo_oligosaccharide,fructo oligosaccharide,,gastric_antacid,gastric_antacid,True,probiotic,1,2gm,,,claude_draft,medium,True,Gut health
+lactobacillus_brevis,lactobacillus brevis,,gastric_antacid,gastric_antacid,True,probiotic,1,30%,,,claude_draft,medium,True,Gut health
+lactobacillus_salivarius,lactobacillus salivarius,,gastric_antacid,gastric_antacid,True,probiotic,1,50%,,,claude_draft,medium,True,Gut health
+lipase,lipase,,gastric_antacid,gastric_antacid,True,digestive_enzyme,1,3mg,,,claude_draft,low,True,Digestive aid; check label
+nizatidine,nizatidine,,gastric_antacid,gastric_antacid,True,antacid,1,,tizanidine,True,claude_draft,medium,True,Rare; check label
+phenolphthalein,phenolphthalein,,gastric_antacid,gastric_antacid,True,laxative,1,0.19gm,,,claude_draft,medium,True,Constipation
+pinaverium,pinaverium,pinaverium bromide,gastric_antacid,gastric_antacid,True,antispasmodic,1,50mg,,,claude_draft,medium,True,Rare; check label
+polycarbophil,polycarbophil,,gastric_antacid,gastric_antacid,True,laxative,1,500mg,,,claude_draft,medium,True,Constipation
+trimebutine,trimebutine,,gastric_antacid,gastric_antacid,True,antispasmodic,1,200mg,,,claude_draft,medium,True,Rare; check label
+hemicellulase,hemicellulase,,gastric_antacid,gastric_antacid,True,digestive_enzyme,0,,,,claude_draft,medium,True,Digestive enzyme / bile combination; check label
+metformin,metformin,,other,other,False,antidiabetic,7606,500mg|1000mg|850mg|400mg,,,claude_draft,high,False,
+glimepiride,glimepiride,,other,other,False,antidiabetic,5132,2mg|1mg|3mg|4mg,,,claude_draft,high,False,
+telmisartan,telmisartan,,other,other,False,cardiovascular,4211,40mg|80mg|20mg|10mg,,,claude_draft,high,False,
+amlodipine,amlodipine,,other,other,False,cardiovascular,2669,5mg|2.5mg|10mg|1.25mg,,,claude_draft,high,False,
+pregabalin,pregabalin,,other,other,False,cns_neuro_psychiatric,2546,75mg|150mg|50mg|300mg,,,claude_draft,medium,True,Borderline: Used for nerve pain (neuropathic) and seizures
+itraconazole,itraconazole,,other,other,False,antifungal,2521,200mg|100mg|50mg|400mg,,,claude_draft,high,False,
+rosuvastatin,rosuvastatin,,other,other,False,lipid_lowering,2440,10mg|20mg|5mg|40mg,,,claude_draft,high,False,
+atorvastatin,atorvastatin,,other,other,False,lipid_lowering,2367,10mg|20mg|40mg|5mg,,,claude_draft,high,False,
+methylcobalamin,methylcobalamin,,other,other,False,supplement_vitamin,2336,750mcg|500mcg|1500mcg|750mg,,,claude_draft,high,False,
+deflazacort,deflazacort,,other,other,False,corticosteroid_immunosuppressant,2097,6mg|30mg|6mg/5ml|12mg,,,claude_draft,high,False,
+clonazepam,clonazepam,,other,other,False,cns_neuro_psychiatric,1578,0.5mg|0.25mg|1mg|2mg,,,claude_draft,high,False,
+hydrochlorothiazide,hydrochlorothiazide,,other,other,False,cardiovascular,1576,12.5mg|25mg|6.25mg|20mg,,,claude_draft,high,False,
+metoprolol,metoprolol,metoprolol succinate|metoprolol tartrate,other,other,False,cardiovascular,1550,50mg|25mg|47.5mg|23.75mg,,,claude_draft,high,False,
+escitalopram,escitalopram,escitalopram oxalate,other,other,False,cns_neuro_psychiatric,1424,10mg|5mg|20mg|15mg,,,claude_draft,high,False,
+fluconazole,fluconazole,,other,other,False,antifungal,1366,150mg|200mg|50mg|400mg,,,claude_draft,high,False,
+albendazole,albendazole,,other,other,False,antiparasitic,1334,400mg|200mg|200mg/5ml|400mg/5ml,,,claude_draft,high,False,
+gabapentin,gabapentin,,other,other,False,cns_neuro_psychiatric,1322,300mg|400mg|100mg|200mg,,,claude_draft,medium,True,Borderline: Used for nerve pain (neuropathic) and seizures
+nortriptyline,nortriptyline,,other,other,False,cns_neuro_psychiatric,1170,10mg|25mg|5mg|50mg,,,claude_draft,high,False,
+voglibose,voglibose,,other,other,False,antidiabetic,1058,0.3mg|0.2mg|2mg,,,claude_draft,high,False,
+olmesartan,olmesartan,olmesartan medoxomil,other,other,False,cardiovascular,1021,20mg|40mg|10mg|50mg,,,claude_draft,high,False,
+betahistine,betahistine,,other,other,False,cns_neuro_psychiatric,1004,16mg|8mg|24mg|48mg,,,claude_draft,medium,True,Borderline: Vertigo
+alprazolam,alprazolam,,other,other,False,cns_neuro_psychiatric,956,0.25mg|0.5mg|1mg|1.5mg,,,claude_draft,high,False,
+cilnidipine,cilnidipine,,other,other,False,cardiovascular,871,10mg|5mg|20mg|40mg,,,claude_draft,high,False,
+methylprednisolone,methylprednisolone,,other,other,False,corticosteroid_immunosuppressant,867,4mg|8mg|16mg|2mg,,,claude_draft,high,False,
+teneligliptin,teneligliptin,,other,other,False,antidiabetic,858,20mg|10mg|40mg,,,claude_draft,high,False,
+tricholine_citrate,tricholine citrate,,other,other,False,hepatobiliary_gi_other,839,275mg|275mg/5ml|0.55gm|0.275gm,,,claude_draft,medium,True,Borderline: Liver / digestive syrup ingredient
+vildagliptin,vildagliptin,,other,other,False,antidiabetic,837,50mg|100mg|1000mg|0.2mg,,,claude_draft,high,False,
+olanzapine,olanzapine,,other,other,False,cns_neuro_psychiatric,803,5mg|10mg|2.5mg|7.5mg,,,claude_draft,high,False,
+ursodeoxycholic_acid,ursodeoxycholic acid,,other,other,False,hepatobiliary_gi_other,793,300mg|150mg|450mg|600mg,,,claude_draft,medium,True,Borderline: Liver / gallstone drug; digestive but not antacid
+losartan,losartan,,other,other,False,cardiovascular,784,50mg|25mg|100mg|8mg,,,claude_draft,high,False,
+gliclazide,gliclazide,,other,other,False,antidiabetic,777,80mg|60mg|40mg|30mg,,,claude_draft,high,False,
+atenolol,atenolol,,other,other,False,cardiovascular,772,50mg|25mg|100mg|12.5mg,,,claude_draft,high,False,
+febuxostat,febuxostat,,other,other,False,musculoskeletal_gout_bone,738,40mg|80mg|120mg|20mg,,,claude_draft,high,False,
+ivermectin,ivermectin,,other,other,False,antiparasitic,722,6mg|12mg|1.5mg|3mg,,,claude_draft,high,False,
+piracetam,piracetam,,other,other,False,cns_neuro_psychiatric,714,800mg|400mg|500mg/5ml|500mg,,,claude_draft,high,False,
+propranolol,propranolol,,other,other,False,cardiovascular,708,20mg|40mg|10mg|80mg,,,claude_draft,high,False,
+clopidogrel,clopidogrel,,other,other,False,antithrombotic,705,75mg|150mg|300mg,,,claude_draft,high,False,
+diacerein,diacerein,,other,other,False,musculoskeletal_gout_bone,692,50mg|20mg|75mg|80mg,,,claude_draft,medium,True,Borderline: Osteoarthritis (joint) drug
+tranexamic_acid,tranexamic acid,,other,other,False,hematology,675,500mg|250mg|1000mg|10mg,,,claude_draft,medium,True,Borderline: Heavy menstrual bleeding
+progesterone,progesterone,,other,other,False,hormonal_reproductive,667,naturalmicronized|200mg|300mg|100mg,,,claude_draft,high,False,
+chlorthalidone,chlorthalidone,,other,other,False,cardiovascular,656,12.5mg|6.25mg|25mg|6.5mg,,,claude_draft,high,False,
+ramipril,ramipril,,other,other,False,cardiovascular,643,5mg|2.5mg|10mg|1.25mg,,,claude_draft,high,False,
+fenofibrate,fenofibrate,,other,other,False,lipid_lowering,637,160mg|145mg|200mg|67mg,,,claude_draft,high,False,
+glucosamine,glucosamine,glucosamine sulfate potassium chloride,other,other,False,musculoskeletal_gout_bone,634,750mg|500mg|1500mg|250mg,,,claude_draft,medium,True,Borderline: Osteoarthritis supplement
+amitriptyline,amitriptyline,,other,other,False,cns_neuro_psychiatric,615,25mg|10mg|12.5mg|75mg,,,claude_draft,high,False,
+vitamin_b6,vitamin b6,,other,other,False,supplement_vitamin,595,pyridoxine,,,claude_draft,high,False,
+chlordiazepoxide,chlordiazepoxide,,other,other,False,cns_neuro_psychiatric,575,5mg|10mg|25mg|1mg,,,claude_draft,high,False,
+dapagliflozin,dapagliflozin,,other,other,False,antidiabetic,575,10mg|5mg,,,claude_draft,high,False,
+terbinafine,terbinafine,,other,other,False,antifungal,570,250mg|500mg|125mg|1000mg,,,claude_draft,high,False,
+citicoline,citicoline,,other,other,False,cns_neuro_psychiatric,564,500mg|500mg/5ml|1000mg|250mg,,,claude_draft,high,False,
+etizolam,etizolam,,other,other,False,cns_neuro_psychiatric,510,0.5mg|0.25mg|1mg|1.5mg,,,claude_draft,high,False,
+risperidone,risperidone,,other,other,False,cns_neuro_psychiatric,494,2mg|3mg|4mg|1mg,,,claude_draft,high,False,
+divalproex,divalproex,,other,other,False,cns_neuro_psychiatric,481,500mg|250mg|750mg|1000mg,,,claude_draft,high,False,
+trihexyphenidyl,trihexyphenidyl,,other,other,False,cns_neuro_psychiatric,476,2mg|5mg|1mg|0.25mg,,,claude_draft,high,False,
+levetiracetam,levetiracetam,,other,other,False,cns_neuro_psychiatric,475,500mg|250mg|750mg|1000mg,,,claude_draft,high,False,
+flunarizine,flunarizine,,other,other,False,cardiovascular,472,10mg|5mg|40mg|20mg,,,claude_draft,medium,True,Borderline: Migraine / vertigo
+fluoxetine,fluoxetine,,other,other,False,cns_neuro_psychiatric,461,20mg|40mg|60mg|10mg,,,claude_draft,high,False,
+cinnarizine,cinnarizine,,other,other,False,cardiovascular,423,20mg|25mg|75mg|15mg,,,claude_draft,medium,True,Borderline: Vertigo / motion sickness
+tamsulosin,tamsulosin,,other,other,False,urology,421,0.4mg|0.2mg|0.5mg|400mcg,,,claude_draft,high,False,
+paroxetine,paroxetine,,other,other,False,cns_neuro_psychiatric,413,12.5mg|25mg|37.5mg|20mg,,,claude_draft,high,False,
+torasemide,torasemide,,other,other,False,cardiovascular,398,10mg|20mg|5mg|100mg,,,claude_draft,high,False,
+lumefantrine,lumefantrine,,other,other,False,antimalarial,397,480mg|240mg|120mg|120mg/5ml,,,claude_draft,high,False,
+sildenafil,sildenafil,,other,other,False,urology,397,100mg|50mg|25mg|20mg,,,claude_draft,high,False,
+sertraline,sertraline,,other,other,False,cns_neuro_psychiatric,388,50mg|100mg|25mg|200mg,,,claude_draft,high,False,
+sodium_valproate,sodium valproate,,other,other,False,cns_neuro_psychiatric,370,200mg|333mg|500mg|300mg,,,claude_draft,high,False,
+duloxetine,duloxetine,,other,other,False,cns_neuro_psychiatric,363,20mg|30mg|40mg|60mg,,,claude_draft,high,False,
+amisulpride,amisulpride,,other,other,False,cns_neuro_psychiatric,362,100mg|200mg|50mg|400mg,,,claude_draft,high,False,
+quetiapine,quetiapine,,other,other,False,cns_neuro_psychiatric,361,100mg|50mg|200mg|25mg,,,claude_draft,high,False,
+dutasteride,dutasteride,,other,other,False,urology,360,0.5mg|0.50mg,,,claude_draft,high,False,
+artemether,artemether,,other,other,False,antimalarial,351,80mg|40mg|20mg|40mg/5ml,,,claude_draft,high,False,
+ethamsylate,ethamsylate,,other,other,False,hematology,341,250mg|500mg,,,claude_draft,medium,True,Borderline: Bleeding
+thyroxine,thyroxine,,other,other,False,hormonal_reproductive,317,100mcg|50mcg|25mcg|75mcg,,,claude_draft,high,False,
+pioglitazone,pioglitazone,,other,other,False,antidiabetic,313,15mg|30mg|7.5mg|45mg,,,claude_draft,high,False,
+sitagliptin,sitagliptin,,other,other,False,antidiabetic,303,50mg|100mg|25mg,,,claude_draft,high,False,
+disodium_hydrogen_citrate,disodium hydrogen citrate,,other,other,False,urology,278,1.4gm|1.4gm/5ml|1.37gm/5ml|1.37gm,,,claude_draft,high,False,
+valproic_acid,valproic acid,,other,other,False,cns_neuro_psychiatric,269,87mg|145mg|58mg|500mg,,,claude_draft,high,False,
+oxcarbazepine,oxcarbazepine,,other,other,False,cns_neuro_psychiatric,256,300mg|150mg|600mg|450mg,,,claude_draft,high,False,
+isotretinoin,isotretinoin,,other,other,False,dermatology_other,245,20mg|10mg|5mg|30mg,,,claude_draft,high,False,
+isoxsuprine,isoxsuprine,,other,other,False,cardiovascular,241,40mg|10mg|20mg,,,claude_draft,medium,True,Borderline: Vasodilator (circulation)
+haloperidol,haloperidol,,other,other,False,cns_neuro_psychiatric,240,5mg|10mg|1.5mg|0.25mg,,,claude_draft,high,False,
+norethisterone,norethisterone,,other,other,False,hormonal_reproductive,237,5mg|10mg|15mg|50mg,,,claude_draft,high,False,
+nebivolol,nebivolol,,other,other,False,cardiovascular,232,5mg|2.5mg|10mg,,,claude_draft,high,False,
+acyclovir,acyclovir,,other,other,False,antiviral,229,400mg|800mg|200mg|1200mg,,,claude_draft,high,False,
+aripiprazole,aripiprazole,,other,other,False,cns_neuro_psychiatric,229,10mg|15mg|5mg|20mg,,,claude_draft,high,False,
+silodosin,silodosin,,other,other,False,urology,224,8mg|4mg|8gm|2mg,,,claude_draft,high,False,
+flupenthixol,flupenthixol,,other,other,False,cns_neuro_psychiatric,222,0.5mg|1mg|3mg|50mg,,,claude_draft,high,False,
+lorazepam,lorazepam,,other,other,False,cns_neuro_psychiatric,217,2mg|1mg|3mg|0.5mg,,,claude_draft,high,False,
+trifluoperazine,trifluoperazine,,other,other,False,cns_neuro_psychiatric,206,1mg|5mg|10mg|2.5mg,,,claude_draft,high,False,
+clobazam,clobazam,,other,other,False,cns_neuro_psychiatric,205,10mg|5mg|20mg|2.5mg,,,claude_draft,high,False,
+tadalafil,tadalafil,,other,other,False,urology,205,10mg|20mg|5mg|2.5mg,,,claude_draft,high,False,
+zolpidem,zolpidem,,other,other,False,cns_neuro_psychiatric,204,10mg|5mg|12.5mg|6.25mg,,,claude_draft,high,False,
+mirtazapine,mirtazapine,,other,other,False,cns_neuro_psychiatric,196,15mg|7.5mg|30mg|45mg,,,claude_draft,high,False,
+carvedilol,carvedilol,,other,other,False,cardiovascular,193,3.125mg|6.25mg|12.5mg|25mg,,,claude_draft,high,False,
+clomiphene,clomiphene,,other,other,False,hormonal_reproductive,192,50mg|25mg|100mg|300mg,,,claude_draft,high,False,
+folic_acid,folic acid,,other,other,False,supplement_vitamin,182,1.5mg|5mg|0.75mg|1mg,,,claude_draft,high,False,
+nitroglycerin,nitroglycerin,,other,other,False,cardiovascular,182,2.6mg|6.4mg|2.5mg|0.5mg,,,claude_draft,high,False,
+flavoxate,flavoxate,,other,other,False,urology,181,200mg,,,claude_draft,high,False,
+quinine,quinine,,other,other,False,antimalarial,176,300mg|100mg|600mg|150mg,,,claude_draft,high,False,
+vitamin_d3,vitamin d3,,other,other,False,supplement_vitamin,176,1000iu|60000iu|250iu|2000iu,,,claude_draft,high,False,
+carbamazepine,carbamazepine,,other,other,False,cns_neuro_psychiatric,170,200mg|400mg|300mg|100mg,,,claude_draft,high,False,
+enalapril,enalapril,,other,other,False,cardiovascular,169,5mg|10mg|2.5mg|20mg,,,claude_draft,high,False,
+baclofen,baclofen,,other,other,False,cns_neuro_psychiatric,167,10mg|20mg|25mg|30mg,,,claude_draft,medium,True,"Borderline: Muscle spasticity (muscle relaxant, but neurological)"
+glibenclamide,glibenclamide,,other,other,False,antidiabetic,167,5mg|2.5mg|1.25mg|10mg,,,claude_draft,high,False,
+letrozole,letrozole,,other,other,False,hormonal_reproductive,167,2.5mg|5mg,,,claude_draft,high,False,
+clozapine,clozapine,,other,other,False,cns_neuro_psychiatric,164,100mg|50mg|25mg|200mg,,,claude_draft,high,False,
+ezetimibe,ezetimibe,,other,other,False,lipid_lowering,163,10mg|5mg|20mg,,,claude_draft,high,False,
+lisinopril,lisinopril,,other,other,False,cardiovascular,163,5mg|10mg|2.5mg|20mg,,,claude_draft,high,False,
+imipramine,imipramine,,other,other,False,cns_neuro_psychiatric,162,25mg|75mg|50mg|10mg,,,claude_draft,high,False,
+ketoconazole,ketoconazole,,other,other,False,antifungal,162,200mg|400mg|100mg,,,claude_draft,high,False,
+bisoprolol,bisoprolol,,other,other,False,cardiovascular,161,5mg|2.5mg|10mg|1.25mg,,,claude_draft,high,False,
+desvenlafaxine,desvenlafaxine,,other,other,False,cns_neuro_psychiatric,161,50mg|100mg|25mg|500mg,,,claude_draft,high,False,
+allopurinol,allopurinol,,other,other,False,musculoskeletal_gout_bone,159,100mg|300mg|250mg|200mg,,,claude_draft,high,False,
+diazepam,diazepam,,other,other,False,cns_neuro_psychiatric,156,5mg|2mg|10mg|2.5mg,,,claude_draft,high,False,
+dosulepin,dosulepin,,other,other,False,cns_neuro_psychiatric,154,25mg|75mg|50mg|100mg,,,claude_draft,high,False,
+ethinyl_estradiol,ethinyl estradiol,,other,other,False,hormonal_reproductive,151,0.03mg|0.035mg|0.02mg|0.05mg,,,claude_draft,high,False,
+lamotrigine,lamotrigine,,other,other,False,cns_neuro_psychiatric,149,50mg|100mg|25mg|200mg,,,claude_draft,high,False,
+tacrolimus,tacrolimus,,other,other,False,corticosteroid_immunosuppressant,149,1mg|0.5mg|2mg|5mg,,,claude_draft,high,False,
+rivaroxaban,rivaroxaban,,other,other,False,antithrombotic,145,10mg|15mg|20mg|2.5mg,,,claude_draft,high,False,
+isosorbide_mononitrate,isosorbide mononitrate,,other,other,False,cardiovascular,138,20mg|30mg|60mg|10mg,,,claude_draft,high,False,
+mycophenolate,mycophenolate,mycophenolate mofetil|mycophenolate sodium,other,other,False,corticosteroid_immunosuppressant,138,500mg|360mg|250mg|180mg,,,claude_draft,high,False,
+repaglinide,repaglinide,,other,other,False,antidiabetic,137,1mg|0.5mg|2mg|0.3mg,,,claude_draft,high,False,
+benidipine,benidipine,,other,other,False,cardiovascular,135,4mg|8mg,,,claude_draft,high,False,
+prednisolone,prednisolone,,other,other,False,corticosteroid_immunosuppressant,134,10mg|5mg|20mg|1%w/v,,,claude_draft,high,False,
+spironolactone,spironolactone,,other,other,False,cardiovascular,134,50mg|25mg|100mg,,,claude_draft,high,False,
+topiramate,topiramate,,other,other,False,cns_neuro_psychiatric,134,50mg|25mg|100mg|200mg,,,claude_draft,high,False,
+diltiazem,diltiazem,,other,other,False,cardiovascular,131,30mg|60mg|90mg|120mg,,,claude_draft,high,False,
+clotrimazole,clotrimazole,,other,other,False,antifungal,130,100mg|200mg|20mg|250mg,,,claude_draft,high,False,
+sevelamer,sevelamer,,other,other,False,hepatobiliary_gi_other,130,400mg|800mg,,,claude_draft,high,False,
+finasteride,finasteride,,other,other,False,urology,129,1mg|5mg|2.5mg|2mg,,,claude_draft,high,False,
+methotrexate,methotrexate,,other,other,False,corticosteroid_immunosuppressant,126,7.5mg|2.5mg|5mg|10mg,,,claude_draft,high,False,
+melitracen,melitracen,,other,other,False,cns_neuro_psychiatric,124,10mg|150mg|1mg,,,claude_draft,high,False,
+chlorpromazine,chlorpromazine,,other,other,False,cns_neuro_psychiatric,123,50mg|100mg|200mg|25mg,,,claude_draft,high,False,
+donepezil,donepezil,,other,other,False,cns_neuro_psychiatric,122,5mg|10mg|23mg|11.5mg,,,claude_draft,high,False,
+orlistat,orlistat,,other,other,False,hepatobiliary_gi_other,122,120mg|60mg|27mg,,,claude_draft,high,False,
+alpha_lipoic_acid,alpha lipoic acid,,other,other,False,supplement_vitamin,121,100mg|200mg|300mg|150mg,,,claude_draft,high,False,
+silymarin,silymarin,,other,other,False,supplement_vitamin,119,140mg|70mg|35mg|35mg/5ml,,,claude_draft,high,False,
+azilsartan,azilsartan,azilsartan medoxomil,other,other,False,cardiovascular,117,40mg|80mg|20mg,,,claude_draft,high,False,
+levo_carnitine,levo-carnitine,,other,other,False,supplement_vitamin,116,500mg|1000mg|330mg|50mg,,,claude_draft,high,False,
+nitazoxanide,nitazoxanide,,other,other,False,antiparasitic,115,500mg|100mg|100mg/5ml|125mg,,,claude_draft,medium,True,Borderline: Antiprotozoal / antiviral
+venlafaxine,venlafaxine,,other,other,False,cns_neuro_psychiatric,114,37.5mg|75mg|150mg|25mg,,,claude_draft,high,False,
+fluvoxamine,fluvoxamine,,other,other,False,cns_neuro_psychiatric,113,100mg|50mg|150mg|25mg,,,claude_draft,high,False,
+lithium,lithium,lithium carbonate,other,other,False,cns_neuro_psychiatric,113,300mg|400mg|450mg|250mg,,,claude_draft,high,False,
+nicorandil,nicorandil,,other,other,False,cardiovascular,113,5mg|10mg|20mg,,,claude_draft,high,False,
+chloroquine,chloroquine,,other,other,False,antimalarial,111,250mg|500mg|50mg|100mg,,,claude_draft,high,False,
+phenytoin,phenytoin,,other,other,False,cns_neuro_psychiatric,109,100mg|300mg|50mg|200mg,,,claude_draft,high,False,
+brivaracetam,brivaracetam,,other,other,False,cns_neuro_psychiatric,107,50mg|100mg|25mg|75mg,,,claude_draft,high,False,
+ivabradine,ivabradine,,other,other,False,cardiovascular,107,5mg|7.5mg|10mg|15mg,,,claude_draft,high,False,
+temozolomide,temozolomide,,other,other,False,oncology,105,250mg|100mg|20mg|2.5mg,,,claude_draft,high,False,
+nitrazepam,nitrazepam,,other,other,False,cns_neuro_psychiatric,102,10mg|5mg|20mg|2.5mg,,,claude_draft,high,False,
+hydroxychloroquine,hydroxychloroquine,,other,other,False,antimalarial,100,200mg|400mg|300mg,,,claude_draft,medium,True,Borderline: Malaria / arthritis
+clomipramine,clomipramine,,other,other,False,cns_neuro_psychiatric,99,25mg|50mg|75mg|10mg,,,claude_draft,high,False,
+lamivudine,lamivudine,,other,other,False,antiviral,96,150mg|300mg|100mg|40mg,,,claude_draft,high,False,
+glipizide,glipizide,,other,other,False,antidiabetic,90,5mg|2.5mg|10mg|80mg,,,claude_draft,high,False,
+rutoside,rutoside,,other,other,False,cardiovascular,90,100mg|200mg|150mg,,,claude_draft,high,False,
+dapoxetine,dapoxetine,,other,other,False,urology,88,30mg|60mg,,,claude_draft,high,False,
+nifedipine,nifedipine,,other,other,False,cardiovascular,88,20mg|10mg|5mg|30mg,,,claude_draft,high,False,
+s_amlodipine,s-amlodipine,,other,other,False,cardiovascular,88,2.5mg|5mg|1.25mg,,,claude_draft,high,False,
+artesunate,artesunate,,other,other,False,antimalarial,87,50mg|60mg|100mg|200mg,,,claude_draft,high,False,
+coenzyme_q10,coenzyme q10,,other,other,False,supplement_vitamin,84,50mg|100mg|30mg|75mg,,,claude_draft,high,False,
+favipiravir,favipiravir,,other,other,False,antiviral,84,400mg|200mg|800mg,,,claude_draft,high,False,
+betamethasone,betamethasone,,other,other,False,corticosteroid_immunosuppressant,81,0.5mg|1mg,,,claude_draft,high,False,
+melatonin,melatonin,,other,other,False,cns_neuro_psychiatric,81,3mg|10mg|5mg|3mg/5ml,,,claude_draft,high,False,
+misoprostol,misoprostol,,other,other,False,hormonal_reproductive,81,200mcg|100mcg|600mcg|25mcg,,,claude_draft,medium,True,"Borderline: Ulcer prevention in NSAID users, but mostly obstetric use"
+trimetazidine,trimetazidine,,other,other,False,cardiovascular,81,35mg|20mg|60mg|80mg,,,claude_draft,high,False,
+estradiol,estradiol,,other,other,False,hormonal_reproductive,78,2mg|1mg|4mg|0.5mg,,,claude_draft,high,False,
+sodium_citrate,sodium citrate,,other,other,False,hepatobiliary_gi_other,78,57.03mg/5ml|57.03mg|50mg|57mg,,,claude_draft,medium,True,Borderline: Urinary alkaliniser / sometimes in cough syrups
+magnesium,magnesium,magnesium bisglycinate|magnesium citrate,other,other,False,supplement_vitamin,77,250mg|200mg|250mg/5ml|200mg/5ml,,,claude_draft,high,False,
+thioridazine,thioridazine,,other,other,False,cns_neuro_psychiatric,77,25mg|50mg|100mg|10mg,,,claude_draft,high,False,
+lacosamide,lacosamide,,other,other,False,cns_neuro_psychiatric,76,100mg|50mg|200mg|150mg,,,claude_draft,high,False,
+mifepristone,mifepristone,,other,other,False,hormonal_reproductive,76,200mg|25mg|10mg|250mg,,,claude_draft,high,False,
+acarbose,acarbose,,other,other,False,antidiabetic,75,50mg|25mg|100mg,,,claude_draft,high,False,
+griseofulvin,griseofulvin,,other,other,False,antifungal,75,250mg|500mg|125mg|375mg,,,claude_draft,high,False,
+ranolazine,ranolazine,,other,other,False,cardiovascular,75,500mg|1000mg|750mg|100mg,,,claude_draft,high,False,
+l_ornithine_l_aspartate,l-ornithine l-aspartate,,other,other,False,supplement_vitamin,74,150mg|250mg|500mg|10mg,,,claude_draft,high,False,
+memantine,memantine,,other,other,False,cns_neuro_psychiatric,74,10mg|5mg,,,claude_draft,high,False,
+calcium,calcium,calcium acetate,other,other,False,supplement_vitamin,73,500mg|1250mg|250mg|667mg,,,claude_draft,high,False,
+simvastatin,simvastatin,,other,other,False,lipid_lowering,73,10mg|20mg|5mg|40mg,,,claude_draft,high,False,
+solifenacin,solifenacin,,other,other,False,urology,73,5mg|10mg,,,claude_draft,high,False,
+dabigatran,dabigatran,dabigatran etexilate,other,other,False,antithrombotic,71,110mg|150mg|75mg,,,claude_draft,high,False,
+diethylcarbamazine,diethylcarbamazine,,other,other,False,antiparasitic,71,150mg|100mg|300mg|250mg,,,claude_draft,high,False,
+alfuzosin,alfuzosin,,other,other,False,urology,69,10mg,,,claude_draft,high,False,
+calcium_dobesilate,calcium dobesilate,,other,other,False,cardiovascular,68,500mg|250mg|100mg,,,claude_draft,high,False,
+imatinib,imatinib,imatinib mesylate,other,other,False,oncology,68,400mg|100mg,,,claude_draft,high,False,
+medroxyprogesterone,medroxyprogesterone,medroxyprogesterone acetate,other,other,False,hormonal_reproductive,68,10mg|2.5mg|5mg|30mg,,,claude_draft,high,False,
+formoterol,formoterol,,other,other,False,respiratory_other,67,6mcg|12mcg|200mg,,,claude_draft,high,False,
+leflunomide,leflunomide,,other,other,False,corticosteroid_immunosuppressant,67,10mg|20mg|100mg|5mg,,,claude_draft,high,False,
+pramipexole,pramipexole,,other,other,False,cns_neuro_psychiatric,67,0.25mg|0.5mg|0.125mg|1mg,,,claude_draft,high,False,
+tenofovir,tenofovir,tenofovir alafenamide|tenofovir disoproxil fumarate,other,other,False,antiviral,65,300mg|25mg|10mg,,,claude_draft,high,False,
+valsartan,valsartan,,other,other,False,cardiovascular,65,80mg|160mg|40mg|26mg,,,claude_draft,high,False,
+citalopram,citalopram,,other,other,False,cns_neuro_psychiatric,64,20mg|10mg|40mg|5mg,,,claude_draft,high,False,
+allylestrenol,allylestrenol,,other,other,False,hormonal_reproductive,63,5mg|25mg,,,claude_draft,high,False,
+phenobarbitone,phenobarbitone,,other,other,False,cns_neuro_psychiatric,62,30mg|60mg|50mg|3mg,,,claude_draft,high,False,
+mesalazine,mesalazine,,other,other,False,hepatobiliary_gi_other,61,1200mg|400mg|800mg|500mg,,,claude_draft,medium,True,Borderline: Inflammatory bowel disease
+dimenhydrinate,dimenhydrinate,,other,other,False,vestibular_antiemetic_other,59,40mg|50mg|15.625mg/5ml,,,claude_draft,medium,True,Borderline: Motion sickness / nausea / vertigo
+levamisole,levamisole,,other,other,False,antiparasitic,59,150mg|50mg|40mg,,,claude_draft,high,False,
+levonorgestrel,levonorgestrel,,other,other,False,hormonal_reproductive,59,0.15mg|1.5mg|0.25mg|0.10mg,,,claude_draft,high,False,
+mirabegron,mirabegron,,other,other,False,urology,59,50mg|25mg,,,claude_draft,high,False,
+capecitabine,capecitabine,,other,other,False,oncology,58,500mg|400mg|150mg,,,claude_draft,high,False,
+prazosin,prazosin,,other,other,False,cardiovascular,58,5mg|2.5mg|1mg|10mg,,,claude_draft,high,False,
+indapamide,indapamide,,other,other,False,cardiovascular,57,1.5mg|2.5mg|1.25mg,,,claude_draft,high,False,
+taurine,taurine,,other,other,False,supplement_vitamin,57,500mg,,,claude_draft,high,False,
+dehydroepiandrosterone,dehydroepiandrosterone,,other,other,False,hormonal_reproductive,56,micronized,,,claude_draft,high,False,
+diloxanide,diloxanide,,other,other,False,antiparasitic,56,250mg|500mg|125mg|375mg,,,claude_draft,medium,True,Borderline: Anti-amoebic (antiprotozoal)
+budesonide,budesonide,,other,other,False,corticosteroid_immunosuppressant,55,200mcg|400mcg|100mcg|3mg,,,claude_draft,high,False,
+ginkgo_biloba,ginkgo biloba,,other,other,False,supplement_vitamin,55,60mg|40mg|120mg|30mg,,,claude_draft,high,False,
+lenalidomide,lenalidomide,,other,other,False,oncology,55,10mg|25mg|5mg|15mg,,,claude_draft,high,False,
+alpha_ketoanalogue,alpha ketoanalogue,,other,other,False,supplement_vitamin,54,200mg|400mg|381mg,,,claude_draft,high,False,
+ciclosporin,ciclosporin,,other,other,False,corticosteroid_immunosuppressant,54,50mg|100mg|25mg,,,claude_draft,high,False,
+procyclidine,procyclidine,,other,other,False,cns_neuro_psychiatric,54,5mg|2.5mg|25mg,,,claude_draft,high,False,
+arteether,arteether,,other,other,False,antimalarial,53,80mg|40mg|20mg/5ml|20mg,,,claude_draft,high,False,
+azathioprine,azathioprine,,other,other,False,corticosteroid_immunosuppressant,53,50mg,,,claude_draft,high,False,
+myo_inositol,myo-inositol,,other,other,False,supplement_vitamin,53,600mg|550mg|1gm|1000mg,,,claude_draft,high,False,
+trioxasalen,trioxasalen,,other,other,False,dermatology_other,53,25mg|5mg|10mg,,,claude_draft,high,False,
+voriconazole,voriconazole,,other,other,False,antifungal,52,200mg|50mg,,,claude_draft,high,False,
+gefitinib,gefitinib,,other,other,False,oncology,51,250mg,,,claude_draft,high,False,
+disulfiram,disulfiram,,other,other,False,cns_neuro_psychiatric,50,250mg|500mg,,,claude_draft,high,False,
+nepafenac,nepafenac,,other,other,False,cns_neuro_psychiatric,50,0.1%w/v|0.3%w/v|1mg,,,claude_draft,high,False,
+l_methyl_folate,l-methyl folate,l-methyl folate calcium,other,other,False,supplement_vitamin,49,1mg|0.5mg|7.5mg|500mcg,,,claude_draft,high,False,
+furosemide,furosemide,,other,other,False,cardiovascular,48,20mg|40mg|100mg,,,claude_draft,high,False,
+prasugrel,prasugrel,,other,other,False,antithrombotic,48,10mg|5mg|60mg,,,claude_draft,high,False,
+ticagrelor,ticagrelor,,other,other,False,antithrombotic,48,90mg|60mg,,,claude_draft,high,False,
+dienogest,dienogest,,other,other,False,hormonal_reproductive,47,2mg,,,claude_draft,high,False,
+ferrous_ascorbate,ferrous ascorbate,,other,other,False,supplement_vitamin,47,100mg|30mg|60mg|50mg/5ml,,,claude_draft,high,False,
+abiraterone,abiraterone,abiraterone acetate,other,other,False,oncology,46,250mg|500mg,,,claude_draft,high,False,
+dexamethasone,dexamethasone,,other,other,False,corticosteroid_immunosuppressant,46,0.5mg|4mg|8mg|0.1%w/v,,,claude_draft,high,False,
+labetalol,labetalol,,other,other,False,cardiovascular,46,100mg|50mg|200mg,,,claude_draft,high,False,
+acenocoumarol,acenocoumarol,,other,other,False,antithrombotic,45,1mg|2mg|4mg|3mg,,,claude_draft,high,False,
+anastrozole,anastrozole,,other,other,False,hormonal_reproductive,45,1mg,,,claude_draft,high,False,
+cilostazol,cilostazol,,other,other,False,antithrombotic,45,50mg|100mg,,,claude_draft,high,False,
+danazol,danazol,,other,other,False,hormonal_reproductive,45,100mg|200mg|50mg,,,claude_draft,high,False,
+obeticholic_acid,obeticholic acid,,other,other,False,hepatobiliary_gi_other,44,10mg|5mg,,,claude_draft,high,False,
+tolterodine,tolterodine,,other,other,False,urology,44,2mg|4mg|1mg,,,claude_draft,high,False,
+doxepin,doxepin,,other,other,False,cns_neuro_psychiatric,43,25mg|10mg|75mg|6mg,,,claude_draft,high,False,
+primaquine,primaquine,,other,other,False,antimalarial,43,15mg|7.5mg|2.5mg|45mg,,,claude_draft,high,False,
+atomoxetine,atomoxetine,,other,other,False,cns_neuro_psychiatric,42,18mg|25mg|10mg|40mg,,,claude_draft,high,False,
+dasatinib,dasatinib,,other,other,False,oncology,42,50mg|70mg|20mg|100mg,,,claude_draft,high,False,
+fluticasone,fluticasone,fluticasone furoate|fluticasone propionate,other,other,False,corticosteroid_immunosuppressant,42,250mcg|100mcg|500mcg|50mcg,,,claude_draft,high,False,
+sofosbuvir,sofosbuvir,,other,other,False,antiviral,42,400mg,,,claude_draft,high,False,
+tamoxifen,tamoxifen,,other,other,False,oncology,42,10mg|20mg|40mg,,,claude_draft,high,False,
+methylergometrine,methylergometrine,,other,other,False,hormonal_reproductive,41,0.125mg|0.2mg,,,claude_draft,high,False,
+azelnidipine,azelnidipine,,other,other,False,cardiovascular,40,8mg|16mg,,,claude_draft,high,False,
+erlotinib,erlotinib,,other,other,False,oncology,40,150mg|100mg,,,claude_draft,high,False,
+loteprednol,loteprednol,loteprednol etabonate,other,other,False,corticosteroid_immunosuppressant,40,0.5%w/v|0.2%w/v|5mg|1%w/v,,,claude_draft,high,False,
+pyrimethamine,pyrimethamine,,other,other,False,antimalarial,40,25mg|12.5mg|37.5mg|50mg,,,claude_draft,high,False,
+moxonidine,moxonidine,,other,other,False,cardiovascular,39,0.3mg|0.2mg,,,claude_draft,high,False,
+zidovudine,zidovudine,,other,other,False,antiviral,39,300mg|100mg|60mg,,,claude_draft,high,False,
+linagliptin,linagliptin,,other,other,False,antidiabetic,38,5mg|2.5mg,,,claude_draft,high,False,
+perindopril,perindopril,perindopril erbumine,other,other,False,cardiovascular,38,4mg|8mg|2mg,,,claude_draft,high,False,
+stavudine,stavudine,,other,other,False,antiviral,38,30mg|40mg|10mg,,,claude_draft,high,False,
+oxaceprol,oxaceprol,,other,other,False,musculoskeletal_gout_bone,37,200mg|600mg,,,claude_draft,high,False,
+ropinirole,ropinirole,,other,other,False,cns_neuro_psychiatric,37,1mg|0.5mg|0.25mg|2mg,,,claude_draft,high,False,
+sorbitol,sorbitol,,other,other,False,hepatobiliary_gi_other,37,7.15gm|3.575gm|2gm|15gm,,,claude_draft,medium,True,Borderline: Laxative or excipient
+sulphadoxine,sulphadoxine,,other,other,False,antimalarial,37,500mg|750mg|250mg|1000mg,,,claude_draft,high,False,
+chondroitin,chondroitin,,other,other,False,musculoskeletal_gout_bone,36,200mg|400mg|100mg|600mg,,,claude_draft,medium,True,Borderline: Osteoarthritis supplement
+irbesartan,irbesartan,,other,other,False,cardiovascular,36,150mg|300mg|100mg,,,claude_draft,high,False,
+cabergoline,cabergoline,,other,other,False,hormonal_reproductive,35,0.5mg|0.25mg|1mg,,,claude_draft,high,False,
+cerebroprotein_hydrolysate,cerebroprotein hydrolysate,,other,other,False,cns_neuro_psychiatric,35,90mg|120mg|60mg,,,claude_draft,high,False,
+desogestrel,desogestrel,,other,other,False,hormonal_reproductive,35,0.15mg|0.075mg|50mg,,,claude_draft,high,False,
+modafinil,modafinil,,other,other,False,cns_neuro_psychiatric,35,100mg|200mg|50mg,,,claude_draft,high,False,
+alendronic_acid,alendronic acid,,other,other,False,musculoskeletal_gout_bone,34,70mg|10mg|35mg,,,claude_draft,high,False,
+benfotiamine,benfotiamine,,other,other,False,supplement_vitamin,34,7.5mg|150mg|100mg|50mg,,,claude_draft,high,False,
+bupropion,bupropion,,other,other,False,cns_neuro_psychiatric,34,150mg|300mg|100mg,,,claude_draft,high,False,
+eplerenone,eplerenone,,other,other,False,cardiovascular,34,25mg|50mg,,,claude_draft,high,False,
+everolimus,everolimus,,other,other,False,corticosteroid_immunosuppressant,34,10mg|5mg|0.25mg|0.5mg,,,claude_draft,high,False,
+lurasidone,lurasidone,,other,other,False,cns_neuro_psychiatric,34,80mg|40mg|20mg,,,claude_draft,high,False,
+mebendazole,mebendazole,,other,other,False,antiparasitic,34,100mg|100mg/5ml|500mg|200mg,,,claude_draft,high,False,
+sunitinib,sunitinib,,other,other,False,oncology,34,25mg|12.5mg|50mg,,,claude_draft,high,False,
+trazodone,trazodone,,other,other,False,cns_neuro_psychiatric,34,25mg|50mg|100mg,,,claude_draft,high,False,
+sulfasalazine,sulfasalazine,,other,other,False,hepatobiliary_gi_other,33,500mg|1000mg,,,claude_draft,medium,True,Borderline: Inflammatory bowel disease / arthritis
+tolvaptan,tolvaptan,,other,other,False,cardiovascular,33,15mg|30mg,,,claude_draft,high,False,
+cyproterone,cyproterone,,other,other,False,hormonal_reproductive,32,2mg,,,claude_draft,high,False,
+methoxsalen,methoxsalen,,other,other,False,dermatology_other,32,10mg|20mg,,,claude_draft,high,False,
+acetazolamide,acetazolamide,,other,other,False,cardiovascular,31,250mg|500mg|20mg,,,claude_draft,high,False,
+loxapine,loxapine,,other,other,False,cns_neuro_psychiatric,31,25mg|10mg|50mg,,,claude_draft,high,False,
+thalidomide,thalidomide,,other,other,False,oncology,31,100mg|50mg|200mg,,,claude_draft,high,False,
+tofacitinib,tofacitinib,,other,other,False,corticosteroid_immunosuppressant,31,5mg|11mg|10mg,,,claude_draft,high,False,
+vortioxetine,vortioxetine,,other,other,False,cns_neuro_psychiatric,31,10mg|5mg|20mg,,,claude_draft,high,False,
+bromocriptine,bromocriptine,,other,other,False,hormonal_reproductive,30,2.5mg|1.25mg|0.8mg|5mg,,,claude_draft,high,False,
+ritodrine,ritodrine,,other,other,False,hormonal_reproductive,30,10mg|20mg|150mg|40mg,,,claude_draft,high,False,
+valacyclovir,valacyclovir,,other,other,False,antiviral,30,1000mg|500mg,,,claude_draft,high,False,
+citric_acid,citric acid,,other,other,False,hepatobiliary_gi_other,29,334mg/5ml|57.03mg|22mg|55mg,,,claude_draft,medium,True,Borderline: Excipient / urinary alkaliniser
+epalrestat,epalrestat,,other,other,False,antidiabetic,29,150mg|50mg|75mg,,,claude_draft,high,False,
+levodopa,levodopa,,other,other,False,cns_neuro_psychiatric,29,100mg|250mg|50mg|150mg,,,claude_draft,high,False,
+bicalutamide,bicalutamide,,other,other,False,oncology,28,50mg,,,claude_draft,high,False,
+drospirenone,drospirenone,,other,other,False,hormonal_reproductive,28,3mg|4mg,,,claude_draft,high,False,
+entecavir,entecavir,,other,other,False,antiviral,28,0.5mg|1mg,,,claude_draft,high,False,
+megestrol,megestrol,,other,other,False,hormonal_reproductive,28,160mg|40mg|80mg,,,claude_draft,high,False,
+perampanel,perampanel,,other,other,False,cns_neuro_psychiatric,28,4mg|2mg|6mg|8mg,,,claude_draft,high,False,
+sumatriptan,sumatriptan,,other,other,False,cns_neuro_psychiatric,28,85mg|25mg|50mg|100mg,,,claude_draft,medium,True,Borderline: Migraine pain
+amiodarone,amiodarone,,other,other,False,cardiovascular,27,100mg|200mg,,,claude_draft,high,False,
+carbidopa,carbidopa,,other,other,False,cns_neuro_psychiatric,27,25mg|10mg|12.5mg|37.5mg,,,claude_draft,high,False,
+hydroxyurea,hydroxyurea,,other,other,False,oncology,27,500mg|1000mg|500mcg,,,claude_draft,high,False,
+lovastatin,lovastatin,,other,other,False,lipid_lowering,27,20mg|10mg,,,claude_draft,high,False,
+rivastigmine,rivastigmine,,other,other,False,cns_neuro_psychiatric,27,1.5mg|3mg|4.5mg|6mg,,,claude_draft,high,False,
+valganciclovir,valganciclovir,,other,other,False,antiviral,27,450mg,,,claude_draft,high,False,
+vilazodone,vilazodone,,other,other,False,cns_neuro_psychiatric,27,40mg|20mg,,,claude_draft,high,False,
+fluorometholone,fluorometholone,,other,other,False,corticosteroid_immunosuppressant,26,0.1%w/v,,,claude_draft,high,False,
+iloperidone,iloperidone,,other,other,False,cns_neuro_psychiatric,26,4mg|6mg|2mg|1mg,,,claude_draft,high,False,
+pirfenidone,pirfenidone,,other,other,False,respiratory_other,26,200mg|801mg|400mg|267mg,,,claude_draft,high,False,
+remogliflozin,remogliflozin,remogliflozin etabonate,other,other,False,antidiabetic,26,100mg,,,claude_draft,high,False,
+ritonavir,ritonavir,,other,other,False,antiviral,26,100mg|50mg|33.3mg|25mg,,,claude_draft,high,False,
+rizatriptan,rizatriptan,,other,other,False,cns_neuro_psychiatric,26,5mg|10mg,,,claude_draft,medium,True,Borderline: Migraine pain
+acitretin,acitretin,,other,other,False,dermatology_other,25,25mg|10mg|20mg,,,claude_draft,high,False,
+calcium_carbonate,calcium carbonate,,other,other,False,supplement_vitamin,25,1250mg|500mg|1000mg|80mg/5ml,,,claude_draft,medium,True,"Borderline: Antacid in some products, calcium supplement in most"
+pimozide,pimozide,,other,other,False,cns_neuro_psychiatric,25,4mg|2mg|10mg,,,claude_draft,high,False,
+pitavastatin,pitavastatin,,other,other,False,lipid_lowering,25,2mg|4mg|1mg,,,claude_draft,high,False,
+salmeterol,salmeterol,,other,other,False,respiratory_other,25,50mcg|50mg,,,claude_draft,high,False,
+calcitriol,calcitriol,,other,other,False,supplement_vitamin,24,0.25mcg|500iu|0.25mg|200iu,,,claude_draft,high,False,
+isosorbide_dinitrate,isosorbide dinitrate,,other,other,False,cardiovascular,24,20mg|10mg|5mg|40mg,,,claude_draft,high,False,
+lenvatinib,lenvatinib,,other,other,False,oncology,24,4mg|10mg,,,claude_draft,high,False,
+opipramol,opipramol,,other,other,False,cns_neuro_psychiatric,24,50mg|100mg|25mg,,,claude_draft,high,False,
+terazosin,terazosin,,other,other,False,urology,24,2mg|1mg|5mg,,,claude_draft,high,False,
+apixaban,apixaban,,other,other,False,antithrombotic,23,2.5mg|5mg,,,claude_draft,high,False,
+dydrogesterone,dydrogesterone,,other,other,False,hormonal_reproductive,23,10mg|100mg|5mg|2.5mg,,,claude_draft,high,False,
+emtricitabine,emtricitabine,,other,other,False,antiviral,23,200mg,,,claude_draft,high,False,
+ibandronic_acid,ibandronic acid,,other,other,False,musculoskeletal_gout_bone,23,150mg|50mg,,,claude_draft,high,False,
+methylphenidate,methylphenidate,,other,other,False,cns_neuro_psychiatric,23,10mg|20mg|5mg|18mg,,,claude_draft,high,False,
+primidone,primidone,,other,other,False,cns_neuro_psychiatric,23,50mg|25mg|12.5mg|100mg,,,claude_draft,high,False,
+rosiglitazone,rosiglitazone,,other,other,False,antidiabetic,23,2mg|4mg|8mg|1mg,,,claude_draft,high,False,
+ulipristal,ulipristal,ulipristal acetate,other,other,False,hormonal_reproductive,23,5mg|30mg,,,claude_draft,high,False,
+metolazone,metolazone,,other,other,False,cardiovascular,22,2.5mg|5mg|1.25mg,,,claude_draft,high,False,
+midodrine,midodrine,,other,other,False,cardiovascular,22,2.5mg|5mg|10mg,,,claude_draft,high,False,
+triamcinolone,triamcinolone,triamcinolone acetonide,other,other,False,corticosteroid_immunosuppressant,22,4mg|40mg|40mg/1ml|8mg,,,claude_draft,high,False,
+mefloquine,mefloquine,,other,other,False,antimalarial,21,250mg|300mg,,,claude_draft,high,False,
+metadoxine,metadoxine,,other,other,False,supplement_vitamin,21,500mg|250mg,,,claude_draft,high,False,
+probenecid,probenecid,,other,other,False,musculoskeletal_gout_bone,21,500mg|250mg,,,claude_draft,high,False,
+zinc,zinc,zinc acetate|zinc bisglycinate,other,other,False,supplement_vitamin,21,15mg|50mg|10mg|20mg,,,claude_draft,high,False,
+amoxapine,amoxapine,,other,other,False,cns_neuro_psychiatric,20,50mg|100mg,,,claude_draft,high,False,
+candesartan,candesartan,,other,other,False,cardiovascular,20,8mg|4mg|16mg,,,claude_draft,high,False,
+empagliflozin,empagliflozin,,other,other,False,antidiabetic,20,25mg|10mg|12.5mg|5mg,,,claude_draft,high,False,
+miglitol,miglitol,,other,other,False,antidiabetic,20,25mg|50mg,,,claude_draft,high,False,
+oseltamivir,oseltamivir,oseltamivir phosphate,other,other,False,antiviral,20,75mg|12mg/ml|30mg,,,claude_draft,high,False,
+ribavirin,ribavirin,,other,other,False,antiviral,20,200mg|100mg|50mg/5ml,,,claude_draft,high,False,
+carbimazole,carbimazole,,other,other,False,hormonal_reproductive,19,10mg|5mg|20mg,,,claude_draft,high,False,
+clonidine,clonidine,,other,other,False,cardiovascular,19,100mcg|150mcg|100mg,,,claude_draft,high,False,
+fenticonazole,fenticonazole,,other,other,False,antifungal,19,600mg,,,claude_draft,high,False,
+pomalidomide,pomalidomide,,other,other,False,oncology,19,2mg|4mg|1mg,,,claude_draft,high,False,
+racemethionine,racemethionine,,other,other,False,hepatobiliary_gi_other,19,50mg|12.5mg|10mg|65mg,,,claude_draft,high,False,
+apremilast,apremilast,,other,other,False,corticosteroid_immunosuppressant,18,30mg|10mg|20mg,,,claude_draft,high,False,
+biotin,biotin,,other,other,False,supplement_vitamin,18,5mg|10mg,,,claude_draft,high,False,
+blonanserin,blonanserin,,other,other,False,cns_neuro_psychiatric,18,2mg|8mg|4mg|3mg,,,claude_draft,high,False,
+buspirone,buspirone,,other,other,False,cns_neuro_psychiatric,18,10mg|5mg|15mg,,,claude_draft,high,False,
+famciclovir,famciclovir,,other,other,False,antiviral,18,500mg|250mg,,,claude_draft,high,False,
+warfarin,warfarin,,other,other,False,antithrombotic,18,5mg|2mg|1mg|3mg,,,claude_draft,high,False,
+choline,choline,,other,other,False,supplement_vitamin,17,275mg/5ml|275mg,,,claude_draft,high,False,
+daclatasvir,daclatasvir,,other,other,False,antiviral,17,60mg|30mg,,,claude_draft,high,False,
+enzalutamide,enzalutamide,,other,other,False,oncology,17,40mg|80mg,,,claude_draft,high,False,
+eszopiclone,eszopiclone,,other,other,False,cns_neuro_psychiatric,17,2mg|1mg|3mg,,,claude_draft,high,False,
+magnesium_valproate,magnesium valproate,,other,other,False,cns_neuro_psychiatric,17,200mg|400mg|300mg|500mg,,,claude_draft,high,False,
+deferasirox,deferasirox,,other,other,False,hematology,16,500mg|250mg|400mg|100mg,,,claude_draft,high,False,
+diosmin,diosmin,,other,other,False,cardiovascular,16,450mg|900mg|300mg|500mg,,,claude_draft,high,False,
+enclomiphene,enclomiphene,,other,other,False,hormonal_reproductive,16,50mg|100mg|25mg,,,claude_draft,high,False,
+meclizine,meclizine,,other,other,False,vestibular_antiemetic_other,16,25mg|50mg,,,claude_draft,medium,True,Borderline: Motion sickness / vertigo
+molnupiravir,molnupiravir,,other,other,False,antiviral,16,200mg,,,claude_draft,high,False,
+saxagliptin,saxagliptin,,other,other,False,antidiabetic,16,5mg|2.5mg,,,claude_draft,high,False,
+d_chiro_inositol,d-chiro inositol,,other,other,False,supplement_vitamin,15,13.8mg|25mg,,,claude_draft,high,False,
+darifenacin,darifenacin,,other,other,False,urology,15,7.5mg|15mg,,,claude_draft,high,False,
+digoxin,digoxin,,other,other,False,cardiovascular,15,0.25mg|3mg|1%w/v,,,claude_draft,high,False,
+efavirenz,efavirenz,,other,other,False,antiviral,15,600mg|200mg,,,claude_draft,high,False,
+nateglinide,nateglinide,,other,other,False,antidiabetic,15,60mg|120mg,,,claude_draft,high,False,
+oxazepam,oxazepam,,other,other,False,cns_neuro_psychiatric,15,15mg|30mg|10mg,,,claude_draft,high,False,
+pyrantel_pamoate,pyrantel pamoate,,other,other,False,antiparasitic,15,250mg|25mg|50mg|100mg,,,claude_draft,high,False,
+sacubitril,sacubitril,,other,other,False,cardiovascular,15,24mg|49mg|97mg,,,claude_draft,high,False,
+vinpocetine,vinpocetine,,other,other,False,cns_neuro_psychiatric,15,5mg|10mg,,,claude_draft,high,False,
+ademetionine,ademetionine,,other,other,False,supplement_vitamin,14,400mg|200mg,,,claude_draft,high,False,
+amiloride,amiloride,,other,other,False,cardiovascular,14,5mg|2.5mg,,,claude_draft,high,False,
+armodafinil,armodafinil,,other,other,False,cns_neuro_psychiatric,14,150mg|50mg|250mg|200mg,,,claude_draft,high,False,
+axitinib,axitinib,,other,other,False,oncology,14,5mg|1mg,,,claude_draft,high,False,
+bethanechol,bethanechol,,other,other,False,dermatology_other,14,25mg|50mg|10mg,,,claude_draft,high,False,
+cinacalcet,cinacalcet,,other,other,False,hepatobiliary_gi_other,14,30mg|60mg|90mg,,,claude_draft,high,False,
+ledipasvir,ledipasvir,,other,other,False,antiviral,14,90mg,,,claude_draft,high,False,
+morphine,morphine,,other,other,False,cns_neuro_psychiatric,14,10mg|30mg|20mg|60mg,ethylmorphine,True,claude_draft,high,False,
+paliperidone,paliperidone,,other,other,False,cns_neuro_psychiatric,14,6mg|3mg|9mg|1.5mg,,,claude_draft,high,False,
+potassium_citrate,potassium citrate,,other,other,False,urology,14,1100mg/5ml|1100mg|1080mg|540mg,,,claude_draft,high,False,
+raloxifene,raloxifene,,other,other,False,musculoskeletal_gout_bone,14,60mg,,,claude_draft,high,False,
+roflumilast,roflumilast,,other,other,False,respiratory_other,14,500mcg,,,claude_draft,high,False,
+sirolimus,sirolimus,,other,other,False,corticosteroid_immunosuppressant,14,1mg|2mg,,,claude_draft,high,False,
+verapamil,verapamil,,other,other,False,cardiovascular,14,80mg|40mg|120mg|240mg,,,claude_draft,high,False,
+ziprasidone,ziprasidone,,other,other,False,cns_neuro_psychiatric,14,40mg|20mg|80mg|60mg,,,claude_draft,high,False,
+iron,iron,,other,other,False,supplement_vitamin,13,30mg|60mg|15mg|32.8mg,,,claude_draft,high,False,
+ornithine,ornithine,,other,other,False,supplement_vitamin,13,150mg|250mg,,,claude_draft,high,False,
+proanthocyanidin,proanthocyanidin,,other,other,False,supplement_vitamin,13,75mg|100mg,,,claude_draft,high,False,
+triclofos,triclofos,,other,other,False,cns_neuro_psychiatric,13,500mg/5ml|500mg,,,claude_draft,high,False,
+zonisamide,zonisamide,,other,other,False,cns_neuro_psychiatric,13,100mg|50mg|25mg,,,claude_draft,high,False,
+amantadine,amantadine,,other,other,False,cns_neuro_psychiatric,12,100mg|50mg|129mg|193mg,,,claude_draft,high,False,
+ergotamine,ergotamine,,other,other,False,cns_neuro_psychiatric,12,1mg,,,claude_draft,medium,True,Borderline: Migraine pain
+glycopyrrolate,glycopyrrolate,,other,other,False,dermatology_other,12,25mcg|50mcg|1mg|2mg,,,claude_draft,high,False,
+human_insulin_soluble_insulin,human insulin/soluble insulin,,other,other,False,antidiabetic,12,30%|50%|25%,,,claude_draft,high,False,
+insulin_isophane_nph,insulin isophane/nph,,other,other,False,antidiabetic,12,70%|50%|75%,,,claude_draft,high,False,
+posaconazole,posaconazole,,other,other,False,antifungal,12,100mg|40mg|40mg/ml,,,claude_draft,high,False,
+pyridostigmine,pyridostigmine,,other,other,False,cns_neuro_psychiatric,12,60mg|180mg|30mg,,,claude_draft,high,False,
+ticlopidine,ticlopidine,,other,other,False,antithrombotic,12,250mg|100mg,,,claude_draft,high,False,
+zaleplon,zaleplon,,other,other,False,cns_neuro_psychiatric,12,10mg|5mg,,,claude_draft,high,False,
+centchroman,centchroman,,other,other,False,hormonal_reproductive,11,60mg|30mg,,,claude_draft,high,False,
+ibrutinib,ibrutinib,,other,other,False,oncology,11,140mg,,,claude_draft,high,False,
+lapatinib,lapatinib,,other,other,False,oncology,11,250mg,,,claude_draft,high,False,
+lopinavir,lopinavir,,other,other,False,antiviral,11,200mg|133.3mg|100mg,,,claude_draft,high,False,
+methyl_sulfonyl_methane,methyl sulfonyl methane,,other,other,False,supplement_vitamin,11,200mg|250mg|500mg,,,claude_draft,high,False,
+milnacipran,milnacipran,,other,other,False,cns_neuro_psychiatric,11,25mg|50mg,,,claude_draft,high,False,
+nimodipine,nimodipine,,other,other,False,cardiovascular,11,30mg,,,claude_draft,high,False,
+risedronate,risedronate,,other,other,False,musculoskeletal_gout_bone,11,35mg|150mg|75mg,,,claude_draft,high,False,
+tofisopam,tofisopam,,other,other,False,cns_neuro_psychiatric,11,50mg|100mg,,,claude_draft,high,False,
+velpatasvir,velpatasvir,,other,other,False,antiviral,11,100mg,,,claude_draft,high,False,
+ambrisentan,ambrisentan,,other,other,False,cardiovascular,10,5mg|10mg,,,claude_draft,high,False,
+baricitinib,baricitinib,,other,other,False,corticosteroid_immunosuppressant,10,4mg|2mg|1mg,,,claude_draft,high,False,
+buclizine,buclizine,,other,other,False,vestibular_antiemetic_other,10,12mg/5ml|6mg/5ml|25mg|50mg,,,claude_draft,medium,True,Borderline: Antihistamine used as appetite stimulant / nausea
+calcium_citrate_malate,calcium citrate malate,,other,other,False,supplement_vitamin,10,250mg|1000mg|1250mg,,,claude_draft,high,False,
+clofazimine,clofazimine,,other,other,False,antiviral,10,50mg|100mg,,,claude_draft,medium,True,Borderline: Leprosy (antibacterial)
+collagen_peptide,collagen peptide,,other,other,False,supplement_vitamin,10,40mg|140mg,,,claude_draft,high,False,
+cyclophosphamide,cyclophosphamide,,other,other,False,oncology,10,50mg|20mg,,,claude_draft,high,False,
+dipyridamole,dipyridamole,,other,other,False,antithrombotic,10,100mg|200mg|75mg|40mg,,,claude_draft,high,False,
+lecithin,lecithin,,other,other,False,supplement_vitamin,10,525mg|500mg|125mg/5ml|1250mg,,,claude_draft,high,False,
+tianeptine,tianeptine,,other,other,False,cns_neuro_psychiatric,10,12.5mg|37.5mg,,,claude_draft,high,False,
+tiotropium,tiotropium,,other,other,False,respiratory_other,10,18mcg|9mcg,,,claude_draft,medium,True,Borderline: Inhaler
+zinc_sulfate,zinc sulfate,,other,other,False,supplement_vitamin,10,5mg|137.232mg|6mg|137.5mg,,,claude_draft,high,False,
+abacavir,abacavir,,other,other,False,antiviral,9,600mg|300mg,,,claude_draft,high,False,
+afatinib,afatinib,afatinib dimaleate,other,other,False,oncology,9,30mg|20mg|40mg|50mg,,,claude_draft,high,False,
+atazanavir,atazanavir,,other,other,False,antiviral,9,300mg|200mg,,,claude_draft,high,False,
+bosentan,bosentan,,other,other,False,cardiovascular,9,62.5mg|125mg,,,claude_draft,high,False,
+clinidipine,clinidipine,,other,other,False,cardiovascular,9,10mg|5mg|20mg,,,claude_draft,high,False,
+cyclandelate,cyclandelate,,other,other,False,cardiovascular,9,400mg|200mg,,,claude_draft,high,False,
+docosahexanoic_acid,docosahexanoic acid,,other,other,False,supplement_vitamin,9,dha,,,claude_draft,high,False,
+eslicarbazepine,eslicarbazepine,,other,other,False,cns_neuro_psychiatric,9,800mg|400mg|600mg|200mg,,,claude_draft,high,False,
+hydralazine,hydralazine,,other,other,False,cardiovascular,9,37.5mg|25mg,,,claude_draft,high,False,
+l_arginine,l-arginine,,other,other,False,supplement_vitamin,9,100mg|1000mg|1500mg|500mg,,,claude_draft,high,False,
+naltrexone,naltrexone,,other,other,False,cns_neuro_psychiatric,9,50mg,,,claude_draft,high,False,
+nevirapine,nevirapine,,other,other,False,antiviral,9,200mg|400mg,,,claude_draft,high,False,
+oxybutynin,oxybutynin,,other,other,False,urology,9,5mg|2.5mg,,,claude_draft,high,False,
+rasagiline,rasagiline,,other,other,False,cns_neuro_psychiatric,9,0.5mg|1mg,,,claude_draft,high,False,
+rimonabant,rimonabant,,other,other,False,dermatology_other,9,20mg,,,claude_draft,high,False,
+riociguat,riociguat,,other,other,False,cardiovascular,9,1mg|0.5mg|1.5mg|2mg,,,claude_draft,high,False,
+s_metoprolol,s-metoprolol,s-metoprolol succinate|s-metoprolol tartrate,other,other,False,cardiovascular,9,25mg|23.75mg|47.5mg|11.88mg,,,claude_draft,high,False,
+stanozolol,stanozolol,,other,other,False,hormonal_reproductive,9,2mg|20mg,,,claude_draft,high,False,
+vitamin_c,vitamin c,,other,other,False,supplement_vitamin,9,100mg|500mg|1000mg|400mg,,,claude_draft,high,False,
+zopiclone,zopiclone,,other,other,False,cns_neuro_psychiatric,9,7.5mg|10mg,,,claude_draft,high,False,
+acamprosate,acamprosate,,other,other,False,cns_neuro_psychiatric,8,333mg,,,claude_draft,high,False,
+cabozantinib,cabozantinib,,other,other,False,oncology,8,40mg|20mg|60mg,,,claude_draft,high,False,
+calcium_citrate,calcium citrate,,other,other,False,supplement_vitamin,8,1000mg|250mg|1250mg|100mg,,,claude_draft,high,False,
+colostrum,colostrum,,other,other,False,supplement_vitamin,8,500mg|1000mg,,,claude_draft,high,False,
+darunavir,darunavir,,other,other,False,antiviral,8,600mg|300mg|400mg|800mg,,,claude_draft,high,False,
+doxazosin,doxazosin,,other,other,False,cardiovascular,8,2mg|4mg|1mg,,,claude_draft,high,False,
+gemfibrozil,gemfibrozil,,other,other,False,lipid_lowering,8,300mg|900mg|600mg,,,claude_draft,high,False,
+glutathione,glutathione,,other,other,False,supplement_vitamin,8,50mg|500mg|250mg,,,claude_draft,high,False,
+hesperidin,hesperidin,,other,other,False,supplement_vitamin,8,50mg|100mg,,,claude_draft,high,False,
+lysine,lysine,,other,other,False,supplement_vitamin,8,150mg|100mg|200mg|375mg,,,claude_draft,high,False,
+melphalan,melphalan,,other,other,False,oncology,8,2mg|5mg,,,claude_draft,high,False,
+nintedanib,nintedanib,,other,other,False,oncology,8,100mg|150mg,,,claude_draft,high,False,
+pentoxifylline,pentoxifylline,,other,other,False,cardiovascular,8,400mg,,,claude_draft,high,False,
+selegiline,selegiline,,other,other,False,cns_neuro_psychiatric,8,5mg|10mg,,,claude_draft,high,False,
+tegaserod,tegaserod,,other,other,False,dermatology_other,8,6mg|2mg,,,claude_draft,high,False,
+univestin,univestin,,other,other,False,supplement_vitamin,8,250mg|500mg,,,claude_draft,high,False,
+vitamin_b3,vitamin b3,,other,other,False,supplement_vitamin,8,nicotinicacid,,,claude_draft,high,False,
+zinc_carnosine,zinc carnosine,,other,other,False,supplement_vitamin,8,75mg|50mg|37.5mg,,,claude_draft,high,False,
+alpha_glycerylphosphorylcholine,alpha glycerylphosphorylcholine,,other,other,False,cns_neuro_psychiatric,7,250mg|400mg|200mg,,,claude_draft,high,False,
+asenapine,asenapine,,other,other,False,cns_neuro_psychiatric,7,10mg|5mg|100mg,,,claude_draft,high,False,
+beclometasone,beclometasone,,other,other,False,corticosteroid_immunosuppressant,7,200mcg|100mcg|200mg,,,claude_draft,high,False,
+bempedoic_acid,bempedoic acid,,other,other,False,lipid_lowering,7,180mg,,,claude_draft,high,False,
+buprenorphine,buprenorphine,,other,other,False,cns_neuro_psychiatric,7,0.2mg|2mg|0.4mg|1mg,,,claude_draft,high,False,
+captopril,captopril,,other,other,False,cardiovascular,7,25mg|12.5mg,,,claude_draft,high,False,
+chlorambucil,chlorambucil,,other,other,False,oncology,7,5mg|2mg,,,claude_draft,high,False,
+colchicine,colchicine,,other,other,False,musculoskeletal_gout_bone,7,0.5mg,,,claude_draft,high,False,
+conjugated_estrogens,conjugated estrogens,,other,other,False,hormonal_reproductive,7,0.625mg|5mg|50mcg|1.25mg,,,claude_draft,high,False,
+desmopressin,desmopressin,,other,other,False,hormonal_reproductive,7,0.1mg|0.2mg|0.06mg|120mcg,,,claude_draft,high,False,
+efonidipine,efonidipine,,other,other,False,cardiovascular,7,40mg|20mg|10mg,,,claude_draft,high,False,
+eicosapentaenoic_acid,eicosapentaenoic acid,,other,other,False,supplement_vitamin,7,180mg|330mg,,,claude_draft,high,False,
+etoposide,etoposide,,other,other,False,oncology,7,50mg|100mg,,,claude_draft,high,False,
+exemestane,exemestane,,other,other,False,hormonal_reproductive,7,25mg,,,claude_draft,high,False,
+flutamide,flutamide,,other,other,False,oncology,7,250mg,,,claude_draft,high,False,
+hydrocortisone,hydrocortisone,,other,other,False,corticosteroid_immunosuppressant,7,10mg|20mg|5mg,,,claude_draft,high,False,
+idebenone,idebenone,,other,other,False,cns_neuro_psychiatric,7,45mg,,,claude_draft,high,False,
+iguratimod,iguratimod,,other,other,False,corticosteroid_immunosuppressant,7,25mg,,,claude_draft,high,False,
+insulin_lispro,insulin lispro,,other,other,False,antidiabetic,7,50%|25%,,,claude_draft,high,False,
+insulin_lispro_protamine,insulin lispro protamine,,other,other,False,antidiabetic,7,50%|75%,,,claude_draft,high,False,
+mercaptopurine,mercaptopurine,,other,other,False,oncology,7,50mg,,,claude_draft,high,False,
+minoxidil,minoxidil,,other,other,False,dermatology_other,7,5mg|2.5mg|10mg,,,claude_draft,high,False,
+pazopanib,pazopanib,,other,other,False,oncology,7,400mg|200mg,,,claude_draft,high,False,
+penicillamine,penicillamine,,other,other,False,musculoskeletal_gout_bone,7,250mg|150mg,,,claude_draft,high,False,
+pidotimod,pidotimod,,other,other,False,supplement_vitamin,7,800mg|400mg,,,claude_draft,high,False,
+pyridoxamine_dihydrochloride,pyridoxamine dihydrochloride,,other,other,False,supplement_vitamin,7,50mg|42.5mg,,,claude_draft,high,False,
+quinapril,quinapril,,other,other,False,cardiovascular,7,10mg|20mg|5mg,,,claude_draft,high,False,
+sorafenib,sorafenib,,other,other,False,oncology,7,200mg,,,claude_draft,high,False,
+teriflunomide,teriflunomide,,other,other,False,corticosteroid_immunosuppressant,7,14mg|7mg,,,claude_draft,high,False,
+testosterone,testosterone,,other,other,False,hormonal_reproductive,7,40mg,,,claude_draft,high,False,
+thiamine,thiamine,,other,other,False,supplement_vitamin,7,vitaminb1,,,claude_draft,high,False,
+vitamin_e,vitamin e,,other,other,False,supplement_vitamin,7,400mg|50mg|200mg|150mg,,,claude_draft,high,False,
+almotriptan,almotriptan,,other,other,False,cns_neuro_psychiatric,6,6.25mg|12.5mg,,,claude_draft,high,False,
+alogliptin,alogliptin,,other,other,False,antidiabetic,6,12.5mg|25mg,,,claude_draft,high,False,
+cyanocobalamin,cyanocobalamin,,other,other,False,supplement_vitamin,6,3mcg|2.5mcg|7.5mcg|500mcg,,,claude_draft,high,False,
+miconazole,miconazole,,other,other,False,antifungal,6,100mg|200mg,,,claude_draft,high,False,
+zinc_gluconate,zinc gluconate,,other,other,False,supplement_vitamin,6,20mg|7.5mg,,,claude_draft,high,False,
+calcium_gluconate,calcium gluconate,,other,other,False,supplement_vitamin,5,500mg|300mg,,,claude_draft,high,False,
+dolutegravir,dolutegravir,,other,other,False,antiviral,5,50mg,,,claude_draft,high,False,
+indacaterol,indacaterol,,other,other,False,respiratory_other,5,150mcg|110mcg,,,claude_draft,high,False,
+ipratropium,ipratropium,,other,other,False,respiratory_other,5,40mcg,,,claude_draft,high,False,
+ganciclovir,ganciclovir,,other,other,False,antiviral,4,250mg|500mg,,,claude_draft,high,False,
+praziquantel,praziquantel,,other,other,False,antiparasitic,4,600mg|50mg,,,claude_draft,high,False,
+sodium_feredetate,sodium feredetate,,other,other,False,supplement_vitamin,4,231mg,,,claude_draft,high,False,
+vitamin_a,vitamin a,,other,other,False,supplement_vitamin,4,25000iu|2500iu|50000iu|100000iu,,,claude_draft,high,False,
+seratrodast,seratrodast,,other,other,False,respiratory_other,3,80mg,,,claude_draft,high,False,
+sertaconazole,sertaconazole,,other,other,False,antifungal,3,500mg,,,claude_draft,high,False,
+niclosamide,niclosamide,,other,other,False,antiparasitic,2,500mg|1000mg,,,claude_draft,high,False,
+piperazine,piperazine,,other,other,False,antiparasitic,2,750mg,,,claude_draft,high,False,
+raltegravir,raltegravir,,other,other,False,antiviral,2,400mg,,,claude_draft,high,False,
+dapsone,dapsone,,other,other,False,antibacterial_leprosy_other,1,100mg,,,claude_draft,medium,True,Borderline: Leprosy / skin infection (antibacterial)
+nirmatrelvir,nirmatrelvir,,other,other,False,antiviral,1,150mg,,,claude_draft,high,False,
+vitamin_b12,vitamin b12,,other,other,False,supplement_vitamin,1,1500mcg,,,claude_draft,high,False,
+vitamin_b2,vitamin b2,,other,other,False,supplement_vitamin,1,5mg,,,claude_draft,high,False,
+zafirlukast,zafirlukast,,other,other,False,respiratory_other,1,10mg,,,claude_draft,medium,True,Borderline: Asthma / allergy
+povidone_iodine,povidone-iodine,povidone iodine,other,other,False,antiseptic,0,,,,claude_draft,medium,True,Antiseptic (gargle / skin); not a tablet or syrup active in the source file

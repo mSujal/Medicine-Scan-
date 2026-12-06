@@ -11,15 +11,15 @@ import torch.nn.functional as F
 from PIL import Image
 from torchvision import transforms
 
+from src.vision_branch.loading import device
 from src.vision_branch.siamese import SiameseNetwork
+from src.vision_branch.transforms import INPUT_SIZE, NORM, eval_transform
+from src.vision_branch.weights import load_weights
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-NORM = transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
-
-FULL_TF = transforms.Compose([transforms.Resize((224, 224)), transforms.ToTensor(), NORM])
+FULL_TF = eval_transform()
 PATCH_TF = transforms.Compose([
-    transforms.RandomResizedCrop(224, scale=(0.4, 0.9), ratio=(0.6, 1.6)),
+    transforms.RandomResizedCrop(INPUT_SIZE, scale=(0.4, 0.9), ratio=(0.6, 1.6)),
     transforms.ToTensor(),
     NORM,
 ])
@@ -39,13 +39,12 @@ class ImageNetBaseline(torch.nn.Module):
 
 
 def load_model(path: str) -> torch.nn.Module:
-    model = SiameseNetwork().to(device)
-    model.load_state_dict(torch.load(path, map_location=device))
-    model.eval()
-    return model
+    return load_weights(SiameseNetwork(pretrained=False), path, device)
 
 
 @torch.no_grad()
+
+
 def embed(model, img: Image.Image, tf) -> np.ndarray:
     x = tf(img).unsqueeze(0).to(device)
     e = model.forward_one(x).cpu().numpy().flatten()
@@ -78,7 +77,6 @@ def score(queries, index_emb, index_labels):
 def evaluate(model, train_df, val_df, eval_seeds, n_patches):
     has_face = "face" in train_df.columns
 
-    # ---- index from training images only ----
     emb, labels, faces = [], [], []
     for _, row in train_df.iterrows():
         img = Image.open(row["path"]).convert("RGB")
@@ -87,7 +85,6 @@ def evaluate(model, train_df, val_df, eval_seeds, n_patches):
         faces.append(str(row["face"]) if has_face else "")
     index_emb, index_labels, index_faces = np.array(emb), np.array(labels), np.array(faces)
 
-    # ---- deterministic parts: full + opposite-face ----
     full_q, misses, opp_hits1, opp_hits3, n_opp = [], [], 0, 0, 0
     val_imgs = []
     for _, row in val_df.iterrows():
@@ -110,7 +107,6 @@ def evaluate(model, train_df, val_df, eval_seeds, n_patches):
 
     f1, f3, nf = score(full_q, index_emb, index_labels)
 
-    # ---- random patches: one result per eval seed ----
     patch = []
     for seed in eval_seeds:
         random.seed(seed)
@@ -162,7 +158,7 @@ def main():
 
     rows, summary = [], []
     for name, path in jobs:
-        # choose split: model's own config first, else CLI defaults
+
         train_csv, val_csv = args.train_csv, args.val_csv
         if path:
             cfg_path = Path(path).with_suffix(".config.json")
@@ -205,7 +201,6 @@ def main():
     sdf.to_csv(out_dir / "summary_per_model.csv", index=False)
     pd.DataFrame(rows).to_csv(out_dir / "patch_by_eval_seed.csv", index=False)
 
-    # ---- aggregate across models in the same group ----
     print("\n" + "=" * 78)
     print("Per group (mean +- std across models, i.e. across training/split seeds)")
     print("=" * 78)
@@ -214,7 +209,6 @@ def main():
         print(f"{g:<22}{len(d):>3}  {pm(d['full_top1']):>16}{pm(d['full_top3']):>16}"
               f"{pm(d['patch_top1']):>16}{pm(d['opp_top1']):>14}")
     print(f"\nSaved CSVs to {out_dir}/")
-
 
 if __name__ == "__main__":
     main()

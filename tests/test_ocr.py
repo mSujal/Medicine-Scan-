@@ -34,7 +34,7 @@ def get_paddle_ocr_reader(languages):
     global _paddle_reader
     if _paddle_reader is None:
         print("Initializing PaddleOCR")
-        # Map language list (e.g., ['ne', 'en'] -> 'ne', ['en'] -> 'en')
+
         lang = "ne" if "ne" in languages else (languages[0] if languages else "en")
         _paddle_reader = PaddleOCR(
             lang=lang,
@@ -55,7 +55,6 @@ def run_paddle_ocr(reader, image_path):
     except Exception as e:
         print(f"PADDLEOCR failed: {e}")
         return ""
-
 
 if __name__ == "__main__":
     ap = argparse.ArgumentParser()

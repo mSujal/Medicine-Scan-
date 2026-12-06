@@ -1,19 +1,7 @@
 #!/usr/bin/env python3
-"""
-Standalone parallel micro-rotation OCR test.
-
-Runs EasyOCR at multiple small angles in parallel, votes by
-database ingredient matches (not OCR confidence).
-
-Usage:
-    python tests/parallel_test.py back.jpg
-    python tests/parallel_test.py back.jpg --angles "-5,-3,0,3,5"
-    python tests/parallel_test.py back.jpg --variants flat,clahe --workers 4
-"""
 from __future__ import annotations
 
 import argparse
-import os
 import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -23,18 +11,18 @@ import cv2
 import easyocr
 import numpy as np
 import pandas as pd
-import torch
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 
-from src.config import load_config
+from src.config import load_config, resolve_path
+from src.pipeline import _adapt_ref_db
 from src.preprocess import prepare_foil, get_ocr_variants, get_hard_variants
 from src.text_branch.matcher import extract_composition
+from src.vision_branch.loading import device
 
 
 def rotate_image(img: np.ndarray, angle: float) -> np.ndarray:
-    """Rotate image by arbitrary angle (degrees), no crop."""
     h, w = img.shape[:2]
     center = (w // 2, h // 2)
     M = cv2.getRotationMatrix2D(center, angle, 1.0)
@@ -50,7 +38,6 @@ def rotate_image(img: np.ndarray, angle: float) -> np.ndarray:
 
 
 def read_easyocr(reader, img: np.ndarray, min_conf: float) -> tuple[str, float]:
-    """Run EasyOCR; return (joined text, length-weighted mean confidence)."""
     try:
         res = reader.readtext(
             img, detail=1, paragraph=False,
@@ -68,7 +55,6 @@ def read_easyocr(reader, img: np.ndarray, min_conf: float) -> tuple[str, float]:
 
 
 def run_ocr_task(args: tuple) -> dict:
-    """Single OCR task for parallel execution."""
     reader, variant_name, variant_img, angle, min_conf, ref_db, cfg = args
     rotated = rotate_image(variant_img, angle) if angle != 0 else variant_img
     text, conf = read_easyocr(reader, rotated, min_conf)
@@ -96,46 +82,38 @@ def main():
     ap.add_argument("--verbose", action="store_true", help="Print all runs")
     args = ap.parse_args()
 
-    # Load config
     cfg = load_config(args.config)
-    ocfg = cfg.get("ocr", {})
+    ocfg = (cfg or {}).get("ocr") or {}
 
-    # Load reference DB
-    ref_path = Path("data/reference_db.csv")
-    ref_db = pd.read_csv(ref_path) if ref_path.exists() else pd.DataFrame()
+    ref_path = resolve_path(cfg, "reference_db")
+    ref_db = _adapt_ref_db(pd.read_csv(ref_path)) if ref_path.is_file() else pd.DataFrame()
     if ref_db.empty:
-        print("WARNING: data/reference_db.csv missing or empty")
+        print(f"WARNING: {ref_path} missing or empty")
         return 1
 
-    # Parse args
     angles = [float(a.strip()) for a in args.angles.split(",")]
     variant_names = [v.strip() for v in args.variants.split(",")]
 
-    # Load image & preprocess
     print(f"Loading {args.image}...")
     img = Image.open(args.image).convert("RGB")
     rgb, info = prepare_foil(img)
     print(f"  Prep: crop_found={info['crop_found']} glare={info['glare']*100:.1f}% "
           f"sharpness={info['sharpness']:.0f} size={rgb.shape[1]}x{rgb.shape[0]}")
 
-    # Get OCR variants
     variants = get_ocr_variants(rgb)
     if args.hard:
         variants.update(get_hard_variants(variants["flat"]))
 
-    # Filter requested variants
     variants = {k: v for k, v in variants.items() if k in variant_names}
     if not variants:
         print(f"ERROR: No matching variants. Available: {list(get_ocr_variants(rgb).keys())}")
         return 1
 
-    # Initialize EasyOCR reader
     languages = ocfg.get("languages", ["en"])
-    gpu = torch.cuda.is_available()
+    gpu = device.type == "cuda"
     print(f"Initializing EasyOCR (languages={languages}, gpu={gpu})...")
     reader = easyocr.Reader(languages, gpu=gpu)
 
-    # Build task list
     tasks = []
     for vname, vimg in variants.items():
         for angle in angles:
@@ -144,7 +122,6 @@ def main():
     print(f"\nRunning {len(tasks)} OCR tasks ({len(variants)} variants × {len(angles)} angles) "
           f"on {args.workers} workers...")
 
-    # Parallel execution
     start = time.perf_counter()
     results = []
     with ThreadPoolExecutor(max_workers=args.workers) as executor:
@@ -153,15 +130,12 @@ def main():
             results.append(fut.result())
     elapsed = time.perf_counter() - start
 
-    # Sort for consistent output
     results.sort(key=lambda r: (r["variant"], r["angle"]))
 
-    # Voting: score by ingredient count (primary) + agreement (secondary)
     print(f"\n{'='*70}")
     print(f"RESULTS (completed in {elapsed:.1f}s)")
     print(f"{'='*70}")
 
-    # Group by angle for voting
     by_angle = {}
     for r in results:
         by_angle.setdefault(r["angle"], []).append(r)
@@ -173,7 +147,6 @@ def main():
             ing_str = ", ".join(sorted(r["ingredients"])) if r["ingredients"] else "(none)"
             print(f"{angle:>6.1f} | {r['variant']:<8} | {r['num_ingredients']:>3} | {r['conf']:.3f} | {ing_str}")
 
-    # Find best by ingredient count
     best = max(results, key=lambda r: (r["num_ingredients"], r["conf"]))
 
     print(f"\n{'='*70}")
@@ -183,7 +156,6 @@ def main():
     print(f"Category: {best['category']}")
     print(f"Text: {best['text'][:200]}{'...' if len(best['text']) > 200 else ''}")
 
-    # Voting across angles (per variant)
     print(f"\n{'='*70}")
     print("VOTING BY ANGLE (sum of ingredients across variants)")
     print(f"{'='*70}")
@@ -198,7 +170,6 @@ def main():
     best_angle = max(angle_scores, key=angle_scores.get)
     print(f"\n→ Best angle by voting: {best_angle:.1f}° ({angle_scores[best_angle]} ingredients)")
 
-    # Consensus ingredients (appear in >= 2 runs at best angle)
     best_runs = by_angle[best_angle]
     vote_counter = {}
     for r in best_runs:
@@ -216,7 +187,6 @@ def main():
             print(f"  {r['text']}")
 
     return 0
-
 
 if __name__ == "__main__":
     sys.exit(main())

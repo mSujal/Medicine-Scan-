@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image
 
 UPSCALE = 2.5
-MAX_SIDE = 3200
+MAX_SIDE = 1600
 MIN_CROP_SIDE = 200
 
 
@@ -115,15 +115,18 @@ def _warp_quad(rgb: np.ndarray, quad: np.ndarray) -> np.ndarray | None:
 
 
 def crop_foil(img: Image.Image) -> tuple[np.ndarray, bool]:
+    """Skip foil detection and return the full image.
+
+    Reason: our test images are phone photos of medicine packs where the pack
+    fills most of the frame. Foil detection was finding background edges,
+    hands, glare boundaries, and text-line separators — then warping to those,
+    destroying the image. On our data, "no crop" is strictly better.
+
+    If you need perspective correction for a specific use case, add a separate
+    function and call it explicitly, don't have it fire by default.
+    """
     rgb = np.asarray(img.convert("RGB"))
-    quad = _find_foil_quad(rgb)
-    if quad is not None:
-        warped = _warp_quad(rgb, quad)
-        if warped is not None:
-            return warped, True
     return rgb, False
-
-
 def upscale(rgb: np.ndarray, factor: float = UPSCALE, max_side: int = MAX_SIDE) -> np.ndarray:
     long_side = max(rgb.shape[:2])
     s = min(factor, max_side / long_side)

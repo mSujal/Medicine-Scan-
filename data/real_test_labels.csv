@@ -1,0 +1,8 @@
+path,pack_id,truth_brand,truth_ingredients,truth_usage,condition,source,product_form
+data/raw/real/allegra_front_1.jpg,allegra_1,allegra,fexofenadine,allergy,clean,real,strip
+data/raw/real/flexon_front_1.jpg,flexon_1,flexon,ibuprofen;paracetamol,fever_pain,clean,real,strip
+data/raw/real/arsildx_front_1.jpg,arsildx_1,arsildx,dextromethorphan;phenylephrine;chlorpheniramine,cough_cold,clean,real,bottle
+data/raw/real/aryadine_front_1.jpg,aryadine_1,aryadine,povidone-iodine,out_of_scope,clean,real,bottle
+data/raw/real/set_front_1.jpg,set_1,set,cetirizine,allergy,clean,real,strip
+data/raw/not_medicine/face_1.jpg,non_med_face_1,none,none,not_medicine,clean,real,other
+data/raw/not_medicine/wrapper_3.jpg,non_med_wrapper_3,none,none,not_medicine,clean,real,other

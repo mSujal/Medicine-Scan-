@@ -11,13 +11,12 @@ from torch import nn, optim
 from torch.utils.data import DataLoader, Dataset
 from torchvision import transforms
 
+from src.vision_branch.loading import device
 from src.vision_branch.siamese import SiameseNetwork
+from src.vision_branch.transforms import INPUT_SIZE, NORM
 
-device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-NORM = transforms.Normalize(mean=[0.485, 0.456, 0.406], std=[0.229, 0.224, 0.225])
-
-NUM_WORKERS = 2
+NUM_WORKERS = 4
 DEFAULT_FREEZE = 10
 MIN_IMGS_FOR_VAL = 3
 SPLIT_SEED = 42
@@ -25,8 +24,7 @@ OPPOSITE = {"front": "back", "back": "front"}
 
 
 class MedicineDataset(Dataset):
-
-    def __init__(self, df, n_patches=3, p_cross_face=0.3, size=224):
+    def __init__(self, df, n_patches=3, p_cross_face=0.3, size=INPUT_SIZE):
         self.df = df.reset_index(drop=True)
         self.n_views = 1 + n_patches
         self.p_cross_face = p_cross_face
@@ -52,10 +50,8 @@ class MedicineDataset(Dataset):
         ])
 
     def __len__(self):
-        # x2 = one positive and one negative pair per view
         return len(self.df) * self.n_views * 2
 
-    # ---- sampling helpers ----
     def _pick_negative(self, cls, face=None):
         g = self.by_class[cls]
         if face is not None and self.has_face:
@@ -80,6 +76,7 @@ class MedicineDataset(Dataset):
                 cand = g_other[g_other["face"] == face]
                 if len(cand):
                     return cand.iloc[random.randrange(len(cand))]
+
         return g_other.iloc[random.randrange(len(g_other))]
 
     def _load(self, path, as_patch):
@@ -102,14 +99,14 @@ class MedicineDataset(Dataset):
             target = 1.0
         else:
             other = random.choice([c for c in self.classes if c != row1["class_id"]])
-            row2 = self._pick_negative(other, face1)  # same-face negative
+            row2 = self._pick_negative(other, face1)
             target = -1.0
         patch2 = random.random() > 1 / self.n_views
 
         t1 = self._load(row1["path"], patch1)
         t2 = self._load(row2["path"], patch2)
         if t1 is None or t2 is None:
-            # skip unreadable files instead of training on black images
+
             return self.__getitem__(random.randrange(len(self)))
         return t1, t2, torch.tensor(target)
 
@@ -117,9 +114,19 @@ class MedicineDataset(Dataset):
 def split_df(df: pd.DataFrame, seed: int = SPLIT_SEED, min_imgs: int = MIN_IMGS_FOR_VAL):
     df = df.reset_index(drop=True)
     rng = random.Random(seed)
+    use_pack = "pack_id" in df.columns and df["pack_id"].notna().any()
     val_idx = []
     for _, g in df.groupby("class_id"):
-        if len(g) >= min_imgs:
+        if len(g) < min_imgs:
+            continue
+        if use_pack:
+            key = g["pack_id"].where(g["pack_id"].notna(), g["path"]).astype(str)
+            packs = sorted(key.unique())
+            if len(packs) < 2:
+                continue
+            chosen = rng.choice(packs)
+            val_idx.extend(g.index[key == chosen])
+        else:
             val_idx.append(rng.choice(list(g.index)))
     val_df = df.loc[val_idx].reset_index(drop=True)
     train_df = df.drop(val_idx).reset_index(drop=True)
@@ -188,7 +195,6 @@ def main():
 
     model = SiameseNetwork().to(device)
 
-    # Freeze the early backbone layers (if requested).
     if args.freeze > 0:
         for p in model.backbone[: args.freeze].parameters():
             p.requires_grad = False
@@ -199,7 +205,6 @@ def main():
     trainable = [p for p in model.parameters() if p.requires_grad]
     print(f"Trainable parameters: {sum(p.numel() for p in trainable):,}")
 
-    # ---- resolved config ----
     config = {
         "n_patches": args.n_patches,
         "freeze": args.freeze,
@@ -227,7 +232,7 @@ def main():
     for epoch in range(epochs):
         model.train()
         if args.freeze > 0:
-            # keep BatchNorm statistics of frozen layers fixed too
+
             model.backbone[: args.freeze].eval()
 
         total_loss = 0.0
@@ -254,7 +259,6 @@ def main():
     )
     out_path.with_suffix(".config.json").write_text(json.dumps(config, indent=2))
     print(f"Model saved to {out_path}")
-
 
 if __name__ == "__main__":
     main()
