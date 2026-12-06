@@ -1,8 +1,0 @@
-path,truth_usage,truth_brand,pred_status,pred_usage,pred_brand,confidence,abstain_reason
-data/raw/real/allegra_front_1.jpg,allergy,allegra,abstain,uncertain,uncertain,0.1,no_ingredients_from_text
-data/raw/real/flexon_front_1.jpg,fever_pain,flexon,abstain,uncertain,uncertain,0.0,no_ingredients_from_text
-data/raw/real/arsildx_front_1.jpg,cough_cold,arsildx,success,cough_cold,arsildx,0.802,
-data/raw/real/aryadine_front_1.jpg,out_of_scope,aryadine,abstain,uncertain,uncertain,0.0,no_ingredients_from_text
-data/raw/real/set_front_1.jpg,allergy,set,abstain,uncertain,uncertain,0.0,no_ingredients_from_text
-data/raw/not_medicine/face_1.jpg,not_medicine,none,abstain,uncertain,uncertain,0.0,no_ingredients_from_text
-data/raw/not_medicine/wrapper_3.jpg,not_medicine,none,abstain,uncertain,uncertain,0.0,no_ingredients_from_text

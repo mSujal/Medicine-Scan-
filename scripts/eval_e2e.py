@@ -37,7 +37,7 @@ from pathlib import Path
 
 import pandas as pd
 
-from src.category_map import CANONICAL, canonical_category
+from src.category_map import canonical_category
 from src.config import PROJECT_ROOT, load_config
 
 

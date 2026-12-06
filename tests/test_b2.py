@@ -4,7 +4,7 @@ import pytest
 from src import pipeline
 from src.decision import (
     _key, _union_usage_labels, make_decision,
-    _UNSUPPORTED_CATEGORIES, _is_supported,
+    _UNSUPPORTED_CATEGORIES, _is_supported, resolve_composition,
 )
 
 
@@ -66,6 +66,7 @@ def test_adapt_brand_db_is_a_noop_on_old_schema():
     out = pipeline._adapt_brand_db(old)
     pd.testing.assert_frame_equal(out, old)
 
+
 REF = pd.DataFrame([
     {"ingredient": "paracetamol",      "category": "fever_pain",  "usage": "fever_pain",
      "aliases": "acetaminophen",       "supported": True},
@@ -96,6 +97,7 @@ def test_union_usage_without_primaries_falls_back_to_frequency():
 def test_union_usage_empty_when_usage_column_absent():
     ref_no_usage = REF.drop(columns=["usage"])
     assert _union_usage_labels(["paracetamol"], ref_no_usage) == []
+
 
 BRANDS = pd.DataFrame([
     {"brand": "decold", "ingredient": "paracetamol",
@@ -162,5 +164,15 @@ def test_is_supported_handles_nan_and_strings():
     assert _is_supported("no") is False
 
 
-def test_antibiotic_is_currently_unsupported():
-    assert "antibiotic" in _UNSUPPORTED_CATEGORIES
+def test_antibiotic_is_now_supported():
+    # Antibiotics are a supported category as of the Dec 2025 update.
+    # See src/decision.py: _UNSUPPORTED_CATEGORIES.
+    assert "antibiotic" not in _UNSUPPORTED_CATEGORIES
+
+    # And the resolver should map known antibiotics to the "antibiotic" category.
+    ref = pd.DataFrame([
+        {"ingredient": "metronidazole", "category": "antibiotic",
+         "aliases": "", "usage": "antibiotic", "supported": True},
+    ])
+    out = resolve_composition(["metronidazole"], ref)
+    assert out == {"metronidazole": "antibiotic"}

@@ -27,7 +27,7 @@ from PIL import Image
 
 from src.config import PROJECT_ROOT, load_config
 from src.preprocess import get_ocr_variants, prepare_foil
-from src.text_branch.ocr import _collect, _read, get_easyocr_reader
+from src.text_branch.ocr import _collect, get_easyocr_reader
 
 
 def _find_images(dirs: list[str], pattern: str) -> list[Path]:

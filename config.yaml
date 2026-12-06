@@ -1,5 +1,7 @@
+# UNUSED — see cleanup commit
 seed: 42
 
+# UNUSED — see cleanup commit
 categories:
   - Fever / Pain relief
   - Cough / Cold
@@ -7,11 +9,15 @@ categories:
   - Allergy
 
 ocr:
+  # UNUSED — see cleanup commit
   primary_engine: tesseract
+  # UNUSED — see cleanup commit
   secondary_engine: easyocr
+  # UNUSED — see cleanup commit
   psm: 11
   languages: [en]
 
+  # UNUSED — see cleanup commit
   parallel_voting:
     enabled: false
     angles: [-10, -5, -3, 0, 3, 5, 10]
@@ -20,6 +26,7 @@ ocr:
     min_conf: 0.10
     hard_mode: false
 
+# UNUSED — see cleanup commit
 preprocess:
   clahe: false
   upscale: true
@@ -28,13 +35,16 @@ preprocess:
 
 matcher:
   min_ratio: 80
+  # UNUSED — see cleanup commit
   min_len: 4
   max_ngram: 3
 
+# UNUSED — see cleanup commit
 embedder:
   name: mobilenetv2
   input_size: 224
 
+# UNUSED — see cleanup commit
 fusion:
   w_text: 0.7
   w_img: 0.3

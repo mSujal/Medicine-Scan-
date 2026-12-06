@@ -34,3 +34,6 @@ results/front_embeddings.npz
 
 # Coding agents 
 AGENTS.md
+
+# Local archive (not committed)
+archive/
